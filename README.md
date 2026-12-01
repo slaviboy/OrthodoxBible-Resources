@@ -9,21 +9,21 @@ batch only when its size and SHA-256 are exactly those of the index it ships (`r
 
 | Folder | Content |
 |---|---|
-| `bibles/` | Twenty-four Bible editions as verified packs (`.obpack`: a ZIP with `pack-manifest.json` holding each file's SHA-256, `edition.json`, `books.json`, `verses.jsonl`, `headings.jsonl`, `footnotes.jsonl`) |
+| `bibles/` | Twenty Bible editions as verified packs (`.obpack`: a ZIP with `pack-manifest.json` holding each file's SHA-256, `edition.json`, `books.json`, `verses.jsonl`, `headings.jsonl`, `footnotes.jsonl`) |
 | `commentary/` | St. John Chrysostom, *Homilies on the Gospel of St. Matthew* (`.obcomm`) |
 | `illustrations/dore/images/` | 237 of Gustave Doré's 241 Bible engravings, WebP, 1080 px wide |
 | `illustrations/dore/thumbs/` | The same plates, 360 px wide |
 | `illustrations/dore/provenance/` | One record per plate: the Wikimedia Commons file, its original's URL, size and SHA-1, the rendition used and its SHA-256, the licence as Commons states it, the crop and the processing, and each image's SHA-256 |
 | `release.json` | The index of the current release: every batch's name, size, SHA-256, kind and files |
 
-## Release `content-v4`
+## Release `content-v3`
 
 | Batch | Holds | Size |
 |---|---|---|
 | `bible-bg-synodal.zip` | Библия (Синодално издание) | 2.0 MB |
 | `bible-ru-synodal.zip` | Синодальный перевод (1876), 77 книг | 2.1 MB |
 | `bible-cu-elizabeth.zip` | Елизаветинская Библия (1757), церковнославянский | 1.9 MB |
-| `bible-fr-darby.zip` … `bible-uk-kulish-puluj.zip` | Seventeen non-official Bibles in further languages (below) | 0.4–2.3 MB each |
+| `bible-fr-darby.zip` … `bible-pl-gdanska.zip` | Thirteen non-official Bibles in further languages (below) | 1.5–2.3 MB each |
 | `bible-grc-patriarchal-1904.zip` | Η Καινή Διαθήκη – Πατριαρχικό Κείμενο (1904) | 0.5 MB |
 | `bible-grc-lxx-omn.zip` | Η Παλαιά Διαθήκη κατά τους Ο΄ | 1.7 MB |
 | `bible-en-webbe.zip` | World English Bible, British Edition, with Deuterocanon | 2.0 MB |
@@ -37,12 +37,11 @@ Each plate is in its batch twice: `<id>_1080.webp` and `<id>_360.webp`. A ZIP ho
 uncompressed (the files inside are compressed already), in a fixed order with fixed times, so building it again gives
 the same bytes. A release is never changed once an app version names it; new content gets a new tag.
 
-`content-v4` adds non-official public-domain Bibles for Romanian, Serbian, Ukrainian and Armenian, whose official
-texts are under their publishers' copyright. `content-v3` added thirteen Bibles in further languages, marked in the app as non-official translations not
+`content-v3` adds thirteen Bibles in further languages, marked in the app as non-official translations not
 approved by an Orthodox Church, and an `official` flag in the editions' metadata (which rebuilt the five official
 packs). `content-v2` added the complete Russian Synodal translation (77 books, in place of eBible.org's 66-book text) and the
 Church Slavonic Elizabeth Bible; its other batches are byte for byte those of `content-v1`, which stays published
-for app versions that name it, as do `content-v2` and `content-v3`.
+for app versions that name it, as does `content-v2`.
 
 ## Non-official editions
 
@@ -64,10 +63,6 @@ Church and none is approved by one; the app says so wherever editions are listed
 | `bible-hu-karoli.zip` | Károli Biblia (revised), Hungarian | CrossWire via getBible.net `karoli` | Public domain |
 | `bible-nb-1930.zip` | Bibelen 1930 (Det Norske Bibelselskap), Norwegian | CrossWire via getBible.net `bibelselskap` | Public domain |
 | `bible-pl-gdanska.zip` | Biblia Gdańska (1881), Polish | CrossWire via getBible.net `polgdanska` | Public domain |
-| `bible-ro-biblia-libera.zip` | Biblia Liberă, New Testament, Romanian | eBible.org `ronbl` | Public domain |
-| `bible-sr-danicic-karadzic.zip` | Свето писмо (Даничић–Караџић), Serbian | eBible.org `srp1868` | Public domain |
-| `bible-uk-kulish-puluj.zip` | Біблія (Куліш–Пулюй, 1905), Ukrainian | eBible.org `ukr1871` | Public domain |
-| `bible-hy-western-1853.zip` | New Testament in Western Armenian (1853) | CrossWire via getBible.net `westernarmenian` | Public domain |
 
 ## Rights and attribution
 

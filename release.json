@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
-  "tag": "content-v4",
-  "baseUrl": "https://github.com/slaviboy/OrthodoxBible-Resources/releases/download/content-v4/",
+  "tag": "content-v3",
+  "baseUrl": "https://github.com/slaviboy/OrthodoxBible-Resources/releases/download/content-v3/",
   "assets": [
     {
       "name": "bible-ar-vandyck.zip",
@@ -139,15 +139,6 @@
       ]
     },
     {
-      "name": "bible-hy-western-1853.zip",
-      "size": 424982,
-      "sha256": "604d57231bb8e7b6bfff89263a5716067cb7ef8708ef3934b9d4fb6e080f2324",
-      "kind": "edition",
-      "files": [
-        "hy-western-1853.obpack"
-      ]
-    },
-    {
       "name": "bible-it-diodati.zip",
       "size": 2321433,
       "sha256": "6f23cb4778f8e20fa6bafda6cd496b0d6bdee9402cfabbe36575a8c0c0021379",
@@ -184,39 +175,12 @@
       ]
     },
     {
-      "name": "bible-ro-biblia-libera.zip",
-      "size": 452100,
-      "sha256": "47fbe535c4505c945880abafdbb8485bd48ddef8ef83b6b18280db2d23f57fe6",
-      "kind": "edition",
-      "files": [
-        "ro-biblia-libera.obpack"
-      ]
-    },
-    {
       "name": "bible-ru-synodal.zip",
       "size": 2050227,
       "sha256": "7b45ad702a0f5070d3f80c2bbff789a744b632e5d4dfc5bc660b2274ca802b5d",
       "kind": "edition",
       "files": [
         "ru-synodal.obpack"
-      ]
-    },
-    {
-      "name": "bible-sr-danicic-karadzic.zip",
-      "size": 1711435,
-      "sha256": "1c4397ccb7fb427292e85e9fa7c7d35c376fa6261880495fcee14d01328520bc",
-      "kind": "edition",
-      "files": [
-        "sr-danicic-karadzic.obpack"
-      ]
-    },
-    {
-      "name": "bible-uk-kulish-puluj.zip",
-      "size": 1806922,
-      "sha256": "8d47f8a885b1ebcee2aff6abe17d823374aa5b109608d391a68a2e664859e1a6",
-      "kind": "edition",
-      "files": [
-        "uk-kulish-puluj.obpack"
       ]
     },
     {
