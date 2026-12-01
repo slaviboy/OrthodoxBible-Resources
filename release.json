@@ -1,12 +1,12 @@
 {
   "formatVersion": 1,
-  "tag": "content-v3",
-  "baseUrl": "https://github.com/slaviboy/OrthodoxBible-Resources/releases/download/content-v3/",
+  "tag": "content-v5",
+  "baseUrl": "https://github.com/slaviboy/OrthodoxBible-Resources/releases/download/content-v5/",
   "assets": [
     {
       "name": "bible-ar-vandyck.zip",
-      "size": 1763395,
-      "sha256": "2c3f87365dfa9f77acf9f942d9d59ea523f54fe6f0798028ee9eed6736c65fa7",
+      "size": 1763493,
+      "sha256": "c5d07bd3e19ebf83ecdfd8d52c313d4cfa97e9658c2208649dab2708ad6cd309",
       "kind": "edition",
       "files": [
         "ar-vandyck.obpack"
@@ -14,8 +14,8 @@
     },
     {
       "name": "bible-bg-synodal.zip",
-      "size": 2034054,
-      "sha256": "1b6467ab4945ff87592406f17034635ebb79cc38fb3c7af21e04dd9c36f84468",
+      "size": 2034146,
+      "sha256": "f1c70961aa5f6a180fa8e18f21d6f281d03b458781d61b026883621e8935f581",
       "kind": "edition",
       "files": [
         "bg-synodal.obpack"
@@ -23,8 +23,8 @@
     },
     {
       "name": "bible-cs-kralicka.zip",
-      "size": 1601836,
-      "sha256": "a008ae87cb5ff04583e7b97124b548a30fcf8a3b94bb83e77e1dada0d20b6f17",
+      "size": 1601930,
+      "sha256": "938e77e5c161b8de6eca14d565dc145f619cf35e34637e4f94a168e826ec38c5",
       "kind": "edition",
       "files": [
         "cs-kralicka.obpack"
@@ -32,8 +32,8 @@
     },
     {
       "name": "bible-cu-elizabeth.zip",
-      "size": 1869103,
-      "sha256": "6f6792a7f5208ab12e90b481ab2e7ab588b45f52bc6e67db40aadc7c784464ba",
+      "size": 1869206,
+      "sha256": "762ca561a8935053295bfb2f2398f9123a79396e869543f3dc3744e83f875231",
       "kind": "edition",
       "files": [
         "cu-elizabeth.obpack"
@@ -41,8 +41,8 @@
     },
     {
       "name": "bible-da-1931.zip",
-      "size": 1468608,
-      "sha256": "d8abeb508b3a1e4e76f33f8c8e3988a2b0863f4e8923c9938e56f1069dcd6324",
+      "size": 1468675,
+      "sha256": "8db3600b743fc5d3d34fa872dbfb87c6e99b593f622f77853db57a1c666d461b",
       "kind": "edition",
       "files": [
         "da-1931.obpack"
@@ -50,8 +50,8 @@
     },
     {
       "name": "bible-de-luther-1545.zip",
-      "size": 1541058,
-      "sha256": "77cdaea6d404df7cd1aba34267cb4441b762c214e1f583df6bccea0988c43c3a",
+      "size": 1541156,
+      "sha256": "faad411c2332eb2c856fa92680376f614eb51e1320fb2c169c37c538ca83adfe",
       "kind": "edition",
       "files": [
         "de-luther-1545.obpack"
@@ -59,8 +59,8 @@
     },
     {
       "name": "bible-de-luther-1912.zip",
-      "size": 1553623,
-      "sha256": "8c71be618864131973d658aaf7dbb43aa57dbb32e98a61d6ba24fa8c311f7991",
+      "size": 1553719,
+      "sha256": "a925eb6cd607a4ec10531ff2fff058e2e87a9f102367ab67fa8595addd7f0eb9",
       "kind": "edition",
       "files": [
         "de-luther-1912.obpack"
@@ -68,8 +68,8 @@
     },
     {
       "name": "bible-en-brenton.zip",
-      "size": 1578295,
-      "sha256": "09c0b55829c472eb8c99ec62575d881855b64f4d8b5729b66f765c54259ead02",
+      "size": 1578367,
+      "sha256": "6515bcbd90ff10a9f490f00dac2da62375cc8b6fc38625a80858e75f2df12b1e",
       "kind": "edition",
       "files": [
         "en-brenton.obpack"
@@ -77,8 +77,8 @@
     },
     {
       "name": "bible-en-webbe.zip",
-      "size": 2011369,
-      "sha256": "389f085f7a45fc9e931293d17a8bb88f82def58a49bb838720401f6b4b2f1b29",
+      "size": 2011446,
+      "sha256": "6059d62b24f2d94d76c2666c0c548de19f81b0497b1282e6b754f6ac35c77684",
       "kind": "edition",
       "files": [
         "en-webbe.obpack"
@@ -86,8 +86,8 @@
     },
     {
       "name": "bible-es-rv1909.zip",
-      "size": 1536684,
-      "sha256": "41dba4158153c3f25d481a9290768581d1b867367144cd20291914aeaf1f5055",
+      "size": 1536786,
+      "sha256": "b75b3541c79c70a3e827ecd58b477de340a46c3a4b22df212c1a6434d93b0cea",
       "kind": "edition",
       "files": [
         "es-rv1909.obpack"
@@ -95,8 +95,8 @@
     },
     {
       "name": "bible-fi-1776.zip",
-      "size": 1776609,
-      "sha256": "a22b2bbf7ace9e82541e411fab9472fa499b3da0adbf66ad334788b66df4aa91",
+      "size": 1776695,
+      "sha256": "5e72ffff1c9b8343ad2ac849958313e8ac0e4fad2f8c4bb2b9338322874d04ab",
       "kind": "edition",
       "files": [
         "fi-1776.obpack"
@@ -104,17 +104,26 @@
     },
     {
       "name": "bible-fr-darby.zip",
-      "size": 1870598,
-      "sha256": "162b6b21b28c53ad0085f72828d73899c5dddfc2255a3bca3ebb00a1df2421dd",
+      "size": 1870687,
+      "sha256": "1a3deabc2d52915c4fa8ae8c9eb307e1109aaa42db401d791b6e4817d8e6d7d4",
       "kind": "edition",
       "files": [
         "fr-darby.obpack"
       ]
     },
     {
+      "name": "bible-grc-lxx-brenton.zip",
+      "size": 1784326,
+      "sha256": "5d7f79c38692817b4eb195f55ef3f1a03bb92c1bb16a9e2328967cd83de486c5",
+      "kind": "edition",
+      "files": [
+        "grc-lxx-brenton.obpack"
+      ]
+    },
+    {
       "name": "bible-grc-lxx-omn.zip",
-      "size": 1732287,
-      "sha256": "ad4e662eafc4268829869eedb518dfe468bd043335b0917ee5c61045b714a40f",
+      "size": 1732340,
+      "sha256": "93637c68e5408803664a5670ddfc6b645e60a8f724fd02b9997b1f29582b92ea",
       "kind": "edition",
       "files": [
         "grc-lxx-omn.obpack"
@@ -122,8 +131,8 @@
     },
     {
       "name": "bible-grc-patriarchal-1904.zip",
-      "size": 478904,
-      "sha256": "eb8d0dadc3427e54580bc08f75f6a6bf0481352627ff457a3fe94311df01a3e8",
+      "size": 478981,
+      "sha256": "f4f89b58d3e798c79fbc7009fb9de7e0f69e4579b4df60b83121a965cbef3950",
       "kind": "edition",
       "files": [
         "grc-patriarchal-1904.obpack"
@@ -131,8 +140,8 @@
     },
     {
       "name": "bible-hu-karoli.zip",
-      "size": 1632577,
-      "sha256": "5f5445e6ccd233706a37a14e82a1ce7337b3d1ad80c21d88f6036c2946596835",
+      "size": 1632675,
+      "sha256": "bf7ecaee5fb7490df046fcdfbcbc00adb91aa24a1325856c71b1b53bac0841ae",
       "kind": "edition",
       "files": [
         "hu-karoli.obpack"
@@ -140,8 +149,8 @@
     },
     {
       "name": "bible-it-diodati.zip",
-      "size": 2321433,
-      "sha256": "6f23cb4778f8e20fa6bafda6cd496b0d6bdee9402cfabbe36575a8c0c0021379",
+      "size": 2321531,
+      "sha256": "aa066ab5d64100ecfef6cc350991a907e90d1af2e28ff626822fa4a840d79b9c",
       "kind": "edition",
       "files": [
         "it-diodati.obpack"
@@ -149,8 +158,8 @@
     },
     {
       "name": "bible-nb-1930.zip",
-      "size": 1457721,
-      "sha256": "1354b964946c5b83f69d393af864f0a98863d40e0ecee0a271468718cbadaccc",
+      "size": 1457791,
+      "sha256": "0e29a9b3e9bda81f1dd64279d9a40eeefbdc4ad576ef2c47c10ae77d706112db",
       "kind": "edition",
       "files": [
         "nb-1930.obpack"
@@ -158,8 +167,8 @@
     },
     {
       "name": "bible-nl-statenvertaling.zip",
-      "size": 1891248,
-      "sha256": "40ada363b564d6bd789a7f04f954528b7d2c7e1c7a77cacfdcbd45f93d99afcc",
+      "size": 1891332,
+      "sha256": "989bb217d7e7167b96bfe6f0c83d54d6c72554d11a35a1683f5564501bbbdd86",
       "kind": "edition",
       "files": [
         "nl-statenvertaling.obpack"
@@ -167,26 +176,44 @@
     },
     {
       "name": "bible-pl-gdanska.zip",
-      "size": 1586894,
-      "sha256": "ed85863dd1e601192aa6672ebfb0da63bcbaf356b173c7cce2b172d15dc18300",
+      "size": 1586983,
+      "sha256": "53bd1b1ea6ff7da6ff9f580067a39113c74c4ea3492aa76af9209491731c7145",
       "kind": "edition",
       "files": [
         "pl-gdanska.obpack"
       ]
     },
     {
+      "name": "bible-ro-synodal-1914.zip",
+      "size": 1748413,
+      "sha256": "51192bfc337face2d07399b371ba26ca3106efeeede29b5f6a44433965b50e3e",
+      "kind": "edition",
+      "files": [
+        "ro-synodal-1914.obpack"
+      ]
+    },
+    {
       "name": "bible-ru-synodal.zip",
-      "size": 2050227,
-      "sha256": "7b45ad702a0f5070d3f80c2bbff789a744b632e5d4dfc5bc660b2274ca802b5d",
+      "size": 2050348,
+      "sha256": "e691940256d3194ba94261350cec2e71afdcabaab2ffaa7f57007f1b5ee681e1",
       "kind": "edition",
       "files": [
         "ru-synodal.obpack"
       ]
     },
     {
+      "name": "bible-sr-danicic-karadzic.zip",
+      "size": 1711645,
+      "sha256": "51e8ce4d21fa7069b482501371a8e55ec7741892fa36ecc3d0671a0c1c6925bc",
+      "kind": "edition",
+      "files": [
+        "sr-danicic-karadzic.obpack"
+      ]
+    },
+    {
       "name": "commentary-chrysostom-matthew.zip",
-      "size": 934790,
-      "sha256": "1d39aee239f33e595ab87faef294119b9a8aa81ea61ba4f19ee5569ca2e1c854",
+      "size": 934822,
+      "sha256": "78e46a12d8f5a14f86b14ba70225ed4ced4cda4db3cd4d7bc542b3fd6b508569",
       "kind": "commentary",
       "files": [
         "chrysostom-matthew.obcomm"
