@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_070",
+  "plate": 70,
+  "title": "Naomi and Her Daughters-in-Law",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:068.Naomi and Her Daughters-in-Law.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A068.Naomi_and_Her_Daughters-in-Law.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/41/068.Naomi_and_Her_Daughters-in-Law.jpg",
+  "originalSize": [
+    2340,
+    2922
+  ],
+  "originalSha1": "9a8121895121b3a22b1abd5eb72a64ea9b0b4f2f",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/068.Naomi_and_Her_Daughters-in-Law.jpg/1920px-068.Naomi_and_Her_Daughters-in-Law.jpg",
+  "renditionSha256": "3f3d8f79b104d0b08f885f9c90c590634fa5e08ba45873246a1400ccfa604663",
+  "commonsUploaded": "2010-07-10T08:48:06Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_070.webp",
+      "width": 1080,
+      "height": 1349,
+      "sha256": "774f54a3301df8927c2189db5beb2206136dfdbf9bee0cbb80b9ea371ac64325"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_070.webp",
+      "width": 360,
+      "height": 450,
+      "sha256": "8c79e76e7eb4a0de1c2cab205765e32dab378b19f5d3e826b16d79c1578f972e"
+    }
+  }
+}

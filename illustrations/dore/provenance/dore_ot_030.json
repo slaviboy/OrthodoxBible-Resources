@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_030",
+  "plate": 30,
+  "title": "The Child Moses on the Nile",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:030.The Child Moses on the Nile.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A030.The_Child_Moses_on_the_Nile.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/79/030.The_Child_Moses_on_the_Nile.jpg",
+  "originalSize": [
+    2622,
+    2087
+  ],
+  "originalSha1": "3e2d1359e41bf7e98f97832d5fa186f2d2b34390",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/030.The_Child_Moses_on_the_Nile.jpg/1920px-030.The_Child_Moses_on_the_Nile.jpg",
+  "renditionSha256": "b587dd41ef36d1adc0a7fb12c5617df1bb575e8ee2e0edc166a74bcbaae938d2",
+  "commonsUploaded": "2010-07-10T16:51:12Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_030.webp",
+      "width": 1080,
+      "height": 860,
+      "sha256": "b104d45ce2fe164d0b28cc581c6e36b38a75ca2cb049de553d7d411b7a490cbe"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_030.webp",
+      "width": 360,
+      "height": 287,
+      "sha256": "798f55c7e4b0475ef3efd983f4d2fc4c2729e18b1a89fa062e50c3691d2debba"
+    }
+  }
+}

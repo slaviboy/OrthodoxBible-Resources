@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_204",
+  "plate": 204,
+  "title": "The Agony in the Garden",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94131570).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131570%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131570%29.jpg",
+  "originalSize": [
+    4705,
+    6311
+  ],
+  "originalSha1": "5b2921606a7255d8f99159b25e7bf2f3fb7e5f09",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131570%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131570%29.jpg",
+  "renditionSha256": "56741ce4462ab40224de70dbb433985125e5370eb21fcc95709198322f0fa283",
+  "commonsUploaded": "2023-04-13T14:41:09Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/208/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    336,
+    872,
+    3088,
+    4264
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_204.webp",
+      "width": 1080,
+      "height": 1331,
+      "sha256": "f34c0d2528ba1799bba674c1b5d7027a03e015066cf89f00111fad284ed3cfb1"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_204.webp",
+      "width": 360,
+      "height": 444,
+      "sha256": "cf8ce48bd3e8af60d90d41ec76b172d40a4f228fcfea3d224053402902eb4dd5"
+    }
+  }
+}

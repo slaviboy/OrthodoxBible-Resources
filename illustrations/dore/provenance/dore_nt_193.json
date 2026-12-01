@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_193",
+  "plate": 193,
+  "title": "The Return of the Prodigal Son",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94131483).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131483%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131483%29.jpg",
+  "originalSize": [
+    6304,
+    4705
+  ],
+  "originalSha1": "b121325688e105321bb2bb63d49f2b9fdde7e91f",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131483%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131483%29.jpg",
+  "renditionSha256": "fce276b124de47c82c82ad9b1ee40c5f05f5eecfcacae8b4cbc15f9d07a281a0",
+  "commonsUploaded": "2026-01-27T13:00:18Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/190/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    776,
+    208,
+    3280,
+    2248
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_193.webp",
+      "width": 1080,
+      "height": 880,
+      "sha256": "0979f27538c80c69a8786767ada440170d3c1ffe3f72cb0782b0fa1ee751a866"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_193.webp",
+      "width": 360,
+      "height": 293,
+      "sha256": "8222e7cc9beda4a9e2be1fbce38b6bf71abad6088c276137e0cc18e0cb9a9533"
+    }
+  }
+}

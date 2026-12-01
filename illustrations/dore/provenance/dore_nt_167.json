@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_167",
+  "plate": 167,
+  "title": "John the Baptist Preaching in the Wilderness",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94130865).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894130865%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/76/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894130865%29.jpg",
+  "originalSize": [
+    4645,
+    6245
+  ],
+  "originalSha1": "60b47c9b8dae2e0ff3289338b36c6a98863b3f0b",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894130865%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894130865%29.jpg",
+  "renditionSha256": "b1d229961c9c8d68bf0a13efab0b2e772e9ed2e74ed512a49eefdf18ff93b081",
+  "commonsUploaded": "2023-04-13T14:17:29Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/22/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    336,
+    784,
+    3112,
+    4200
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_167.webp",
+      "width": 1080,
+      "height": 1329,
+      "sha256": "99d4322da97768927d9063c9a80273227c181d192ce4c30b125b3b131e79442d"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_167.webp",
+      "width": 360,
+      "height": 443,
+      "sha256": "13c29255d667761df7ad1d0e46311f5e37d021820190717cf47ba35d06670fe7"
+    }
+  }
+}

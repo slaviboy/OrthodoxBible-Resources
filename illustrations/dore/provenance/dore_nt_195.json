@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_195",
+  "plate": 195,
+  "title": "Lazarus at the Rich Man's House",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94131523).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131523%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131523%29.jpg",
+  "originalSize": [
+    4705,
+    6311
+  ],
+  "originalSha1": "e833fac2314abc08aaa530739695eaa1befd6cd7",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131523%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131523%29.jpg",
+  "renditionSha256": "c27c41a5f34d79965144273763fa00c53c662ea4a2e7f7fa0470954dcb704f6c",
+  "commonsUploaded": "2023-04-13T14:40:02Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/198/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    344,
+    728,
+    3072,
+    4112
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_195.webp",
+      "width": 1080,
+      "height": 1340,
+      "sha256": "152baf82cc667f24abe6adf7dcfca7d3a919bbb9d1035825e3432e2fd907565d"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_195.webp",
+      "width": 360,
+      "height": 447,
+      "sha256": "6470a29fec99c0c7fe5fc53ce178f5ff64fa3b8af9f514358db89fe7908670c4"
+    }
+  }
+}

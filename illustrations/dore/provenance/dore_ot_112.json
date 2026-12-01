@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_112",
+  "plate": 112,
+  "title": "The Rebuilding of the Temple Is Begun",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:105.The Rebuilding of the Temple Is Begun.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A105.The_Rebuilding_of_the_Temple_Is_Begun.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9e/105.The_Rebuilding_of_the_Temple_Is_Begun.jpg",
+  "originalSize": [
+    2328,
+    2934
+  ],
+  "originalSha1": "4908ddf158d2a17f08457c1caeda153a252e93c2",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/105.The_Rebuilding_of_the_Temple_Is_Begun.jpg/1920px-105.The_Rebuilding_of_the_Temple_Is_Begun.jpg",
+  "renditionSha256": "79aa248a9e1c809cfaf710b773db460a6a3e69ca8e96d2e5be383367a0def427",
+  "commonsUploaded": "2010-06-24T13:52:09Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_112.webp",
+      "width": 1080,
+      "height": 1361,
+      "sha256": "2b7064d35b31892790b03d5e3b7477adfeb5b57993935ae4f424b3835763fd00"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_112.webp",
+      "width": 360,
+      "height": 454,
+      "sha256": "74fb75e2447535edf2097b03e5eab63782cbf33addfc0fb5c95ca34aac824c26"
+    }
+  }
+}

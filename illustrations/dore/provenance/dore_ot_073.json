@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_073",
+  "plate": 73,
+  "title": "Samuel Blesses Saul",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:070A.Samuel Blesses Saul.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A070A.Samuel_Blesses_Saul.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/070A.Samuel_Blesses_Saul.jpg",
+  "originalSize": [
+    2314,
+    2880
+  ],
+  "originalSha1": "f66527ee1d02503ff6cc386e421c7854d4bc5313",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/070A.Samuel_Blesses_Saul.jpg/1920px-070A.Samuel_Blesses_Saul.jpg",
+  "renditionSha256": "188bde64f9eec088c05b10ceedf488176b143a465b370e76c7b33c89c6b14b21",
+  "commonsUploaded": "2010-07-10T08:37:15Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_073.webp",
+      "width": 1080,
+      "height": 1344,
+      "sha256": "48ea2727af301d27bfc0f50c9c8995d6130810a8ba3828649ad5751b17d9b6e9"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_073.webp",
+      "width": 360,
+      "height": 448,
+      "sha256": "df96c30c394f1638230f17fb4513898cb5aaa8cf2120949ba0b7f91c3add83f9"
+    }
+  }
+}

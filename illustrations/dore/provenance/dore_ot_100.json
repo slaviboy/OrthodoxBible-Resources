@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_100",
+  "plate": 100,
+  "title": "Elijah Ascends to Heaven in a Chariot of Fire",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:095.Elijah Ascends to Heaven in a Chariot of Fire.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A095.Elijah_Ascends_to_Heaven_in_a_Chariot_of_Fire.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9a/095.Elijah_Ascends_to_Heaven_in_a_Chariot_of_Fire.jpg",
+  "originalSize": [
+    2284,
+    2907
+  ],
+  "originalSha1": "202c503d3c69939c910159ed23957e8325c7ce18",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/095.Elijah_Ascends_to_Heaven_in_a_Chariot_of_Fire.jpg/1920px-095.Elijah_Ascends_to_Heaven_in_a_Chariot_of_Fire.jpg",
+  "renditionSha256": "983890bbc7c8c266c506b95684bd4e6140fb5229009b08d8632b442688dd2dfd",
+  "commonsUploaded": "2010-06-25T12:46:46Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_100.webp",
+      "width": 1080,
+      "height": 1375,
+      "sha256": "5023f3f511d4343d3c35292db9809ede4f7c47d250b0ab4fd9cb667582a23fe9"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_100.webp",
+      "width": 360,
+      "height": 458,
+      "sha256": "710108b87489887741c798e38023f4e1d793f3d7e71cb28f154b02534326ae37"
+    }
+  }
+}

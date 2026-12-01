@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_093",
+  "plate": 93,
+  "title": "The Disobedient Prophet Is Slain by a Lion",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:088.The Disobedient Prophet Is Slain by a Lion.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A088.The_Disobedient_Prophet_Is_Slain_by_a_Lion.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0d/088.The_Disobedient_Prophet_Is_Slain_by_a_Lion.jpg",
+  "originalSize": [
+    2277,
+    2926
+  ],
+  "originalSha1": "4cc0e852abb43c5a66883c71d3fba74f217a0aad",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/088.The_Disobedient_Prophet_Is_Slain_by_a_Lion.jpg/1920px-088.The_Disobedient_Prophet_Is_Slain_by_a_Lion.jpg",
+  "renditionSha256": "c01f4dc68aa453ba064f8d61b49d564e841f62f3c794084cd467cd47d26454d0",
+  "commonsUploaded": "2010-06-26T08:41:57Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_093.webp",
+      "width": 1080,
+      "height": 1388,
+      "sha256": "08efc9c0e9c6463d7a76545e9cdb695215e2dcca5c2e7cd1160d1ef7bd8b1e39"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_093.webp",
+      "width": 360,
+      "height": 463,
+      "sha256": "c3c7e6af343210dfc8e995e0d9d3cd10e9cdff906b00c3438a743ffcab0a4aba"
+    }
+  }
+}

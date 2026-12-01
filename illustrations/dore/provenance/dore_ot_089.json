@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_089",
+  "plate": 89,
+  "title": "The Judgment of Solomon",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:084.The Judgment of Solomon.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A084.The_Judgment_of_Solomon.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/61/084.The_Judgment_of_Solomon.jpg",
+  "originalSize": [
+    2364,
+    2910
+  ],
+  "originalSha1": "bd2b5c0ad17ad2af764038bbfba0f8b7194b43e2",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/084.The_Judgment_of_Solomon.jpg/1920px-084.The_Judgment_of_Solomon.jpg",
+  "renditionSha256": "00cb56bbc80a53e1ad8aedfbd2d83184e135cb78e8efbd47aae6caa0012b8130",
+  "commonsUploaded": "2010-06-26T08:30:06Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_089.webp",
+      "width": 1080,
+      "height": 1329,
+      "sha256": "14ef9ff335c05feb7010cb4d3337a5d4fc39512354b6edd3d1d8ee5167997353"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_089.webp",
+      "width": 360,
+      "height": 443,
+      "sha256": "aeb382f08356fe4c5a699221e8218b8fd2635d61c2c741466a80c410c7af9162"
+    }
+  }
+}

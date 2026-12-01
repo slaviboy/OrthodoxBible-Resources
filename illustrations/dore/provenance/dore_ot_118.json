@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_118",
+  "plate": 118,
+  "title": "The Angel Raphael and the Family of Tobit",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:111.The Angel Raphael and the Family of Tobit.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A111.The_Angel_Raphael_and_the_Family_of_Tobit.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/47/111.The_Angel_Raphael_and_the_Family_of_Tobit.jpg",
+  "originalSize": [
+    2358,
+    2838
+  ],
+  "originalSha1": "ecfe4d6b262fcee7b87d70930f1434d0058dcb98",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/111.The_Angel_Raphael_and_the_Family_of_Tobit.jpg/1920px-111.The_Angel_Raphael_and_the_Family_of_Tobit.jpg",
+  "renditionSha256": "e4a2c1d963f795e9cfddea6a990504cf352c01fb4ced59e44632f41eda500b36",
+  "commonsUploaded": "2010-06-24T13:33:13Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_118.webp",
+      "width": 1080,
+      "height": 1300,
+      "sha256": "26ee39ceac830b3e9b25c33f788fd2a6b619dee67a72e4c82dea2dbaa6c3eadf"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_118.webp",
+      "width": 360,
+      "height": 433,
+      "sha256": "bf392a8d1f7195810b9ff7c63661f1945913f669b431de0a3a6cb9710abadfc8"
+    }
+  }
+}

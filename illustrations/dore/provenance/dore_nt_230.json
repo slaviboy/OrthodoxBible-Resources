@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_230",
+  "plate": 230,
+  "title": "Peter Preaches in the House of Cornelius",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94131941).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131941%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/39/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131941%29.jpg",
+  "originalSize": [
+    4705,
+    6297
+  ],
+  "originalSha1": "160ee1da208a788917fe8912a24926d29ea26768",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131941%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131941%29.jpg",
+  "renditionSha256": "2bd7c63c10b7d260e4968e9eb8e6dcd543e4884061bfc59ad070a0644c362314",
+  "commonsUploaded": "2023-04-13T14:54:04Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/312/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    384,
+    840,
+    3144,
+    4256
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_230.webp",
+      "width": 1080,
+      "height": 1337,
+      "sha256": "eb18f1e1baa910b0999ea71cd8384febac2c2364f56e70570ffde5e041564d3f"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_230.webp",
+      "width": 360,
+      "height": 446,
+      "sha256": "3d02f6b3f437d2bd6d464341304efe93d956ca2f010d2eeb4e999b8ebc42f762"
+    }
+  }
+}

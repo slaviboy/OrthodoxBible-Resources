@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_152",
+  "plate": 152,
+  "title": "The Death of Eleazar",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:144.The Death of Eleazar.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A144.The_Death_of_Eleazar.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/80/144.The_Death_of_Eleazar.jpg",
+  "originalSize": [
+    2340,
+    2916
+  ],
+  "originalSha1": "095a013079af88994bfc0b52540454ec794f3049",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/144.The_Death_of_Eleazar.jpg/1920px-144.The_Death_of_Eleazar.jpg",
+  "renditionSha256": "b985c6ecca5de6b5d4bcae444652f2de85be781e600bc4a1c8dc5303e57bebab",
+  "commonsUploaded": "2010-06-22T13:24:38Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_152.webp",
+      "width": 1080,
+      "height": 1346,
+      "sha256": "422eb5c29e202164bc4298a1269b2a20f488803cd0deb6628465cca8026490a5"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_152.webp",
+      "width": 360,
+      "height": 449,
+      "sha256": "fe484eb388a87b93a07afb228fb68131e1c38a3f29a9be4fd04bb8fd6ea02907"
+    }
+  }
+}

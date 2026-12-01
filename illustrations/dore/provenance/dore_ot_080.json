@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_080",
+  "plate": 80,
+  "title": "Saul and the Witch of Endor",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:075.Saul and the Witch of Endor.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A075.Saul_and_the_Witch_of_Endor.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/075.Saul_and_the_Witch_of_Endor.jpg",
+  "originalSize": [
+    2310,
+    2925
+  ],
+  "originalSha1": "1f0c4a99b2df1582eabca8cff6a746140f8c44a2",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/075.Saul_and_the_Witch_of_Endor.jpg/1920px-075.Saul_and_the_Witch_of_Endor.jpg",
+  "renditionSha256": "bd5f8a1fe2759fdeaf21929119e73bde7477a05ce11e30f217693f55148a5356",
+  "commonsUploaded": "2010-06-26T12:38:58Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_080.webp",
+      "width": 1080,
+      "height": 1367,
+      "sha256": "13ff81312bf676ced5177778aff5c290a5bde785757096098b4d75850a8abd9a"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_080.webp",
+      "width": 360,
+      "height": 456,
+      "sha256": "5f5f532abf03c2aca16c3c4179d170e7895ae07c24b83fc9635ecc3da617d392"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_065",
+  "plate": 65,
+  "title": "Samson and Delilah",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:063.Samson and Delilah.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A063.Samson_and_Delilah.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e9/063.Samson_and_Delilah.jpg",
+  "originalSize": [
+    2335,
+    2901
+  ],
+  "originalSha1": "b3f36432b554dd2f3166c1287c9f33ebc05bc74e",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/063.Samson_and_Delilah.jpg/1920px-063.Samson_and_Delilah.jpg",
+  "renditionSha256": "360f9642869619adee23ea1d8ce74206270d35582e7f60f7a423fe34ac8ffce6",
+  "commonsUploaded": "2010-07-10T08:29:53Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_065.webp",
+      "width": 1080,
+      "height": 1342,
+      "sha256": "4b2886b67563990129783f1a7057a1deff300f16c1db25770fdced707057534d"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_065.webp",
+      "width": 360,
+      "height": 447,
+      "sha256": "efa6b16b674d9c662db94a554d4dece8b45c3349a4b4d4995bfd51639b9b3096"
+    }
+  }
+}

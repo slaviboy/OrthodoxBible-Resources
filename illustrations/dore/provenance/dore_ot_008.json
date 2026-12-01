@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_008",
+  "plate": 8,
+  "title": "A Dove Is Sent Forth from the Ark",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:008.A Dove Is Sent Forth from the Ark.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A008.A_Dove_Is_Sent_Forth_from_the_Ark.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d4/008.A_Dove_Is_Sent_Forth_from_the_Ark.jpg",
+  "originalSize": [
+    2342,
+    2919
+  ],
+  "originalSha1": "4c85a884d1ac76cc6eb30f32cde5d9bace76dc4b",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/008.A_Dove_Is_Sent_Forth_from_the_Ark.jpg/1920px-008.A_Dove_Is_Sent_Forth_from_the_Ark.jpg",
+  "renditionSha256": "db75a2a9477170d5085a87ce135626c3e388f4c1a7b188afa18b831ca203080b",
+  "commonsUploaded": "2010-07-11T08:39:33Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_008.webp",
+      "width": 1080,
+      "height": 1346,
+      "sha256": "3aef203005f523bf74fc3ff2ab3f24eb539b5aa4041f56c81070b98ee1382809"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_008.webp",
+      "width": 360,
+      "height": 449,
+      "sha256": "cec0a347faaf52094f63f98e098ff7eaf2ba948a7a5c1e5f8835a8dbba1abba9"
+    }
+  }
+}

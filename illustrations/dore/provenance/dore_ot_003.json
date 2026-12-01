@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_003",
+  "plate": 3,
+  "title": "Adam and Eve Are Driven out of Eden",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:003.Adam and Eve Are Driven out of Eden.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A003.Adam_and_Eve_Are_Driven_out_of_Eden.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/003.Adam_and_Eve_Are_Driven_out_of_Eden.jpg",
+  "originalSize": [
+    2324,
+    2919
+  ],
+  "originalSha1": "8f4731f4de4f7e46d44f72928c7999977a79c948",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/003.Adam_and_Eve_Are_Driven_out_of_Eden.jpg/1920px-003.Adam_and_Eve_Are_Driven_out_of_Eden.jpg",
+  "renditionSha256": "62ee47255ef2fe7063eb63a6def8d2e5d9569f84ec8245bf52423649da59a1e3",
+  "commonsUploaded": "2010-07-11T08:23:43Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_003.webp",
+      "width": 1080,
+      "height": 1357,
+      "sha256": "b530bd7c982ae70125f18ce72c57acbb485d05a2409fdd95a969996c676c061f"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_003.webp",
+      "width": 360,
+      "height": 452,
+      "sha256": "6b39f7bfa9b65b3709fd2ca968ad54756ed9790859928a746ad2b7e2683d41c9"
+    }
+  }
+}

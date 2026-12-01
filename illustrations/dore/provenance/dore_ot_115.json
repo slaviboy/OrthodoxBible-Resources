@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_115",
+  "plate": 115,
+  "title": "Nehemiah Views the Ruins of Jerusalem's Walls",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:108.Nehemiah Views the Ruins of Jerusalem's Walls.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A108.Nehemiah_Views_the_Ruins_of_Jerusalem%27s_Walls.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/53/108.Nehemiah_Views_the_Ruins_of_Jerusalem%27s_Walls.jpg",
+  "originalSize": [
+    2351,
+    2922
+  ],
+  "originalSha1": "e4f86f17bd29ed8d17bf36197d39c772190339cc",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/108.Nehemiah_Views_the_Ruins_of_Jerusalem%27s_Walls.jpg/1920px-108.Nehemiah_Views_the_Ruins_of_Jerusalem%27s_Walls.jpg",
+  "renditionSha256": "007d9c0587716c37ee448910136bdfb3598bdd07c0131a56a227a36ebc00983e",
+  "commonsUploaded": "2010-06-24T14:00:32Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_115.webp",
+      "width": 1080,
+      "height": 1342,
+      "sha256": "cfde0bc070df7271f8d92f5f96f580b07de9ffea729d0481b92bdce2165e2052"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_115.webp",
+      "width": 360,
+      "height": 447,
+      "sha256": "ff863ac13e0a6d2baf14593972f8ffdb8fe0139acc505fbfe07dd29086c1dbe7"
+    }
+  }
+}

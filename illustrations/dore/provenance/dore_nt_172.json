@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_172",
+  "plate": 172,
+  "title": "Christ in the Synagogue",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94131383).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131383%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/74/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131383%29.jpg",
+  "originalSize": [
+    4705,
+    6311
+  ],
+  "originalSha1": "75a4681db1933fa43795904dc9e452758cc2b3e5",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131383%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131383%29.jpg",
+  "renditionSha256": "e713484e9d61acdef9b3514601db3164efbdd698620196e27d4cc1c369277284",
+  "commonsUploaded": "2023-04-13T14:35:00Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/154/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    376,
+    888,
+    3096,
+    4248
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_172.webp",
+      "width": 1080,
+      "height": 1334,
+      "sha256": "dbced2a155209d84f97453d7310c66f9c2e4b222845435fad67297675c94f63a"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_172.webp",
+      "width": 360,
+      "height": 445,
+      "sha256": "3f7145e5c93296ca59b8dcdbe3f5066acbf95f3ec366878d41038e12618254e4"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_226",
+  "plate": 226,
+  "title": "Peter and John at the Beautiful Gate",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94131865).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131865%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131865%29.jpg",
+  "originalSize": [
+    4705,
+    6297
+  ],
+  "originalSha1": "3944d9f78274a25c5d9335f73b1581965807c306",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131865%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131865%29.jpg",
+  "renditionSha256": "2e5356a47cd4ae099a1e186e5ac0b95087105fe50b834361ee98e32a1df48907",
+  "commonsUploaded": "2023-04-13T14:52:28Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/298/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    448,
+    904,
+    3136,
+    4280
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_226.webp",
+      "width": 1080,
+      "height": 1356,
+      "sha256": "fdf014f92f9a42a6a45ba3f7e3f672c044909b7b583d9e8be1ce347cbcb89a5a"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_226.webp",
+      "width": 360,
+      "height": 452,
+      "sha256": "11fff3da55f364912f5c80faf178f9b90cf9c4e9ecff6de7ac53352af7b294f4"
+    }
+  }
+}

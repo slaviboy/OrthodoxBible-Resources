@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_109",
+  "plate": 109,
+  "title": "The Plague of Jerusalem",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:102A.The Plague of Jerusalem.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A102A.The_Plague_of_Jerusalem.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6a/102A.The_Plague_of_Jerusalem.jpg",
+  "originalSize": [
+    2293,
+    2933
+  ],
+  "originalSha1": "9b1df0f80363e30c177292801a465012f5f69f65",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/102A.The_Plague_of_Jerusalem.jpg/1920px-102A.The_Plague_of_Jerusalem.jpg",
+  "renditionSha256": "2aeefbe77268594c1907c36b94647f19d5a441d03c9c4277795899c885f93df6",
+  "commonsUploaded": "2010-06-24T18:56:48Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_109.webp",
+      "width": 1080,
+      "height": 1382,
+      "sha256": "d84dab01ce52edf4ebbf14014c0c6dcac1d85da25f1a3908139d3d0696ea7299"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_109.webp",
+      "width": 360,
+      "height": 461,
+      "sha256": "a481c95927db4717c1b71f3e6c9554b1e9ea2d3be388c11916c874957fd3edee"
+    }
+  }
+}

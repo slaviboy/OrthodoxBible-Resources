@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_060",
+  "plate": 60,
+  "title": "Jephthah's Daughter Comes to Meet Her Father",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:058.Jephthah's Daughter Comes to Meet Her Father.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A058.Jephthah%27s_Daughter_Comes_to_Meet_Her_Father.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5a/058.Jephthah%27s_Daughter_Comes_to_Meet_Her_Father.jpg",
+  "originalSize": [
+    2339,
+    2926
+  ],
+  "originalSha1": "19c13f0065c57f09a9ce654f4f88b8a005f9fa31",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/058.Jephthah%27s_Daughter_Comes_to_Meet_Her_Father.jpg/1920px-058.Jephthah%27s_Daughter_Comes_to_Meet_Her_Father.jpg",
+  "renditionSha256": "a0e04287f0c4fd765e55c778572d844005751065a14ab61f0f4c8a697060f7f0",
+  "commonsUploaded": "2010-07-10T10:41:48Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_060.webp",
+      "width": 1080,
+      "height": 1351,
+      "sha256": "d7787019c6e5bcf0c30333d06543a498c8f84cfc0260da8878bebfc827b8bbe2"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_060.webp",
+      "width": 360,
+      "height": 450,
+      "sha256": "03254076a0585f77b41e80f859c27cb36140a6587e297ab6dc5158ce63bdf160"
+    }
+  }
+}

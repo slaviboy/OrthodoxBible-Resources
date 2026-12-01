@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_209",
+  "plate": 209,
+  "title": "Jesus Is Mocked",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94131259).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131259%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131259%29.jpg",
+  "originalSize": [
+    4645,
+    6308
+  ],
+  "originalSha1": "48cd93fa4870970811b744345760aed5aee23dd5",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131259%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131259%29.jpg",
+  "renditionSha256": "d44f17dfcf121071db3e41b5fe01db3c81f8830fcf42fca251d34ed233d25e9a",
+  "commonsUploaded": "2023-04-13T14:28:52Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/104/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    296,
+    736,
+    3096,
+    4192
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_209.webp",
+      "width": 1080,
+      "height": 1333,
+      "sha256": "54680e6395cdacf9b7e1bf12ebef926a4e03845de0c71d118b7fa8624578e51e"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_209.webp",
+      "width": 360,
+      "height": 444,
+      "sha256": "04fada2b8bf0ec2ec3f9e708f41d8e98e78e3681600f4af08cf85f73e3df85dd"
+    }
+  }
+}

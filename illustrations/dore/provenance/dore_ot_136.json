@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_136",
+  "plate": 136,
+  "title": "Daniel among the Exiles",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:128.Daniel among the Exiles.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A128.Daniel_among_the_Exiles.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/128.Daniel_among_the_Exiles.jpg",
+  "originalSize": [
+    2368,
+    2928
+  ],
+  "originalSha1": "437a158ba41485627313404d08946a8cd90c8cfd",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/128.Daniel_among_the_Exiles.jpg/1920px-128.Daniel_among_the_Exiles.jpg",
+  "renditionSha256": "ef8c649d04f6345018cc3c404adb37eb51106a0d2f6e2f4bfd7c549f737cd6ea",
+  "commonsUploaded": "2010-06-22T17:53:56Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_136.webp",
+      "width": 1080,
+      "height": 1335,
+      "sha256": "fe160a03020565162954e2c9bdf2163d62df5df9dffdfd8b5cbf09c8d78b7c21"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_136.webp",
+      "width": 360,
+      "height": 445,
+      "sha256": "b4563beefdda24e1e8e76f0eb61435bae1ce4477e6627f27cc708eada9f6f61e"
+    }
+  }
+}

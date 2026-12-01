@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_078",
+  "plate": 78,
+  "title": "David and Jonathan",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:073A.David and Jonathan.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A073A.David_and_Jonathan.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9d/073A.David_and_Jonathan.jpg",
+  "originalSize": [
+    2313,
+    2914
+  ],
+  "originalSha1": "fa9303c25c232f2d9441588535d7c15b695510dd",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/073A.David_and_Jonathan.jpg/1920px-073A.David_and_Jonathan.jpg",
+  "renditionSha256": "205ef8abda63d382ec5420578ae344d4f6bbad1fe644bb0a0ad5a717e1b88ea9",
+  "commonsUploaded": "2010-06-26T12:31:02Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_078.webp",
+      "width": 1080,
+      "height": 1361,
+      "sha256": "57ffd940a5b6bcc7afb237403d8c44c1d585d1440bdc2411288d0197bd05ef16"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_078.webp",
+      "width": 360,
+      "height": 454,
+      "sha256": "d6276d897eb7fb1f48a0dadf053bf13d874082879f2a3be015d9439b560ba052"
+    }
+  }
+}

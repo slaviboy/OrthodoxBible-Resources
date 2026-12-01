@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_147",
+  "plate": 147,
+  "title": "Micah Exhorts the Israelites to Repent",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:139.Micah Exhorts the Israelites to Repent.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A139.Micah_Exhorts_the_Israelites_to_Repent.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/29/139.Micah_Exhorts_the_Israelites_to_Repent.jpg",
+  "originalSize": [
+    2673,
+    2131
+  ],
+  "originalSha1": "c014656a5680c066f35e59f1850a40742b21fdd5",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/139.Micah_Exhorts_the_Israelites_to_Repent.jpg/1920px-139.Micah_Exhorts_the_Israelites_to_Repent.jpg",
+  "renditionSha256": "3f719ee36e420b9532c21a38b6d30f74ccee7723131b49f640dcf5cd683fffd8",
+  "commonsUploaded": "2010-06-22T13:37:58Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_147.webp",
+      "width": 1080,
+      "height": 861,
+      "sha256": "a37cf347e16b21309a1d48d81614e3cf6f8924986cc9f08ad4a199b400dc7e7e"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_147.webp",
+      "width": 360,
+      "height": 287,
+      "sha256": "7b7069bfeafaafba2fe26204a113fa6409135a9103971ba608db69eedca02876"
+    }
+  }
+}

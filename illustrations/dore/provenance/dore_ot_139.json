@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_139",
+  "plate": 139,
+  "title": "Daniel in the Lions' Den",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:131.Daniel in the Lions' Den.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A131.Daniel_in_the_Lions%27_Den.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/131.Daniel_in_the_Lions%27_Den.jpg",
+  "originalSize": [
+    2292,
+    2904
+  ],
+  "originalSha1": "408786250faf3e0ef70f22a5dbcbf9789bce21bd",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/131.Daniel_in_the_Lions%27_Den.jpg/1920px-131.Daniel_in_the_Lions%27_Den.jpg",
+  "renditionSha256": "d08583af4aa8f72c5331e85845b5b2884d1dcd5de48c32f1616984aa98713712",
+  "commonsUploaded": "2010-06-22T18:06:58Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_139.webp",
+      "width": 1080,
+      "height": 1369,
+      "sha256": "af246260fc5045854d531f6f4a6b66e4b03ba0194f8e215d8f4b4b2af10bcd93"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_139.webp",
+      "width": 360,
+      "height": 456,
+      "sha256": "0aec35d25392d78a174348b82a4c831e8f2a8af1692311182727bcfcf40f2fc1"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_149",
+  "plate": 149,
+  "title": "Mattathias and the Apostate",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:141.Mattathias and the Apostate.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A141.Mattathias_and_the_Apostate.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a3/141.Mattathias_and_the_Apostate.jpg",
+  "originalSize": [
+    2288,
+    2871
+  ],
+  "originalSha1": "5d7e60bed71a31a5cebd8c29246b9125b5af1980",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/141.Mattathias_and_the_Apostate.jpg/1920px-141.Mattathias_and_the_Apostate.jpg",
+  "renditionSha256": "7a111196a98ff35d8097853f6d7bb4546c3baa26ad530bbfff681ffc270aabf7",
+  "commonsUploaded": "2023-12-06T13:09:19Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_149.webp",
+      "width": 1080,
+      "height": 1355,
+      "sha256": "0d4a37075403d32ca7b6bf933f02b53048e10532dc5102e89d37685dca38edc6"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_149.webp",
+      "width": 360,
+      "height": 452,
+      "sha256": "ed81663b38c06c2195eb9e0c6b08db7bdf9ad50191195f78d3c1d247df9ea943"
+    }
+  }
+}

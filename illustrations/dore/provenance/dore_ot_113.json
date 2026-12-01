@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_113",
+  "plate": 113,
+  "title": "Artaxerxes Grants Freedom to the Jews",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:106.Artaxerxes Grants Freedom to the Jews.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A106.Artaxerxes_Grants_Freedom_to_the_Jews.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fb/106.Artaxerxes_Grants_Freedom_to_the_Jews.jpg",
+  "originalSize": [
+    2290,
+    2871
+  ],
+  "originalSha1": "a59d516354633c0e069bf593c7d6c0614eb6a938",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/106.Artaxerxes_Grants_Freedom_to_the_Jews.jpg/1920px-106.Artaxerxes_Grants_Freedom_to_the_Jews.jpg",
+  "renditionSha256": "481091af9ca2108864dddde5fd29daefa3a9bc5b2284933e862b9b0620910dcc",
+  "commonsUploaded": "2010-06-24T13:54:59Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_113.webp",
+      "width": 1080,
+      "height": 1354,
+      "sha256": "5c1091821d8a61187ccbeebbdbec9613f0dca7ebbd16e20f2006219adf27716f"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_113.webp",
+      "width": 360,
+      "height": 451,
+      "sha256": "1ff1d03bc169069a58e4fdf2a5cc99f967279de108e1f17124d3f36721d82ed0"
+    }
+  }
+}

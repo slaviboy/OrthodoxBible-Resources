@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_221",
+  "plate": 221,
+  "title": "Jesus and Two Disciples Go to Emmaus",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94131624).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131624%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131624%29.jpg",
+  "originalSize": [
+    4705,
+    6311
+  ],
+  "originalSha1": "79a99f2cfcd06ce17bf0d553d6c74d19c438be6b",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131624%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131624%29.jpg",
+  "renditionSha256": "2779b2dbd0c7c81a66f7155e36adc55958fb312ca8f12d4cc776b09c4be6cf60",
+  "commonsUploaded": "2023-04-13T14:43:32Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/220/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    408,
+    800,
+    3176,
+    4176
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_221.webp",
+      "width": 1080,
+      "height": 1317,
+      "sha256": "64fc2d88775489fd902bf8f3edf12eb4c18089819b56446bfae9d1edf0b540ac"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_221.webp",
+      "width": 360,
+      "height": 439,
+      "sha256": "a0918ec7209211d361184be23306438b7bcf5db0e57e694405a611f0617bdcc4"
+    }
+  }
+}

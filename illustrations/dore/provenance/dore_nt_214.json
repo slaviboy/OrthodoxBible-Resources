@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_214",
+  "plate": 214,
+  "title": "The Cross Is Lifted Up",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94131760).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131760%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131760%29.jpg",
+  "originalSize": [
+    4640,
+    6303
+  ],
+  "originalSha1": "ddf93d154e29b7221e38fd54f02650c4aeed5a61",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131760%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131760%29.jpg",
+  "renditionSha256": "47f72174094a7aa4cdbf11a5610f2bc8dbdd5c80ec5a925a160bb45540fe4ebe",
+  "commonsUploaded": "2023-04-13T14:49:17Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/270/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    336,
+    856,
+    3136,
+    4304
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_214.webp",
+      "width": 1080,
+      "height": 1330,
+      "sha256": "26771355b938b2f3c589219d31dc43ffaaa3247c517da8fecb71936298455d3c"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_214.webp",
+      "width": 360,
+      "height": 443,
+      "sha256": "0b078fbfe39a966224519e930e83e7849f3cc84acdc7e39e2b6ed1d352f1ecb7"
+    }
+  }
+}

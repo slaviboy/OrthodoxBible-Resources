@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_117",
+  "plate": 117,
+  "title": "Tobias and the Angel",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:110.Tobias and the Angel.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A110.Tobias_and_the_Angel.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/db/110.Tobias_and_the_Angel.jpg",
+  "originalSize": [
+    2304,
+    2898
+  ],
+  "originalSha1": "8c8c767e895bd8a3b217239762434ae6f55f93ce",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/110.Tobias_and_the_Angel.jpg/1920px-110.Tobias_and_the_Angel.jpg",
+  "renditionSha256": "ccb2a87fb2a04390995140c47cb2e2bc6b56c78e42dc564900f1f76bddc8d69e",
+  "commonsUploaded": "2010-06-24T13:29:44Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_117.webp",
+      "width": 1080,
+      "height": 1358,
+      "sha256": "ffbd4148273621d5ec2d2846b066838e132902e98d7e98073f35cc10524821c1"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_117.webp",
+      "width": 360,
+      "height": 453,
+      "sha256": "7f0279e1658c7d52270cf5b1bead184353c4f96add747118e8e6e656d710137b"
+    }
+  }
+}

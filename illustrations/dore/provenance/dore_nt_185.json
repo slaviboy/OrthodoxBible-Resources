@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_185",
+  "plate": 185,
+  "title": "Jesus Walking on the Sea",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94131112).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131112%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131112%29.jpg",
+  "originalSize": [
+    6304,
+    4645
+  ],
+  "originalSha1": "4e8a764d73775fbc0068d017decbbef6600bafbe",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131112%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131112%29.jpg",
+  "renditionSha256": "b13c26b1b12bc5153a8281c07e038008c5b5aec1090d6742bb8028ac563a1eae",
+  "commonsUploaded": "2026-01-23T21:01:46Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/58/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    680,
+    216,
+    3216,
+    2256
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_185.webp",
+      "width": 1080,
+      "height": 869,
+      "sha256": "33c6f83c8c9cf4fe5d21a8e76bf4fbf5dc04addd777935f6661c2ce798dd87b3"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_185.webp",
+      "width": 360,
+      "height": 290,
+      "sha256": "f1fae9679275fab06ec3ff3dddfb18e042eb98c792225cb6a49d89dad496f596"
+    }
+  }
+}

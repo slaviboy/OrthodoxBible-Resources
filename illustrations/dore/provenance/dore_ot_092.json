@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_092",
+  "plate": 92,
+  "title": "King Solomon in Old Age",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:087.King Solomon in Old Age.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A087.King_Solomon_in_Old_Age.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/39/087.King_Solomon_in_Old_Age.jpg",
+  "originalSize": [
+    2367,
+    2921
+  ],
+  "originalSha1": "9c3d401d2428ecddbc0a31eaabdf7e143e6baa3d",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/087.King_Solomon_in_Old_Age.jpg/1920px-087.King_Solomon_in_Old_Age.jpg",
+  "renditionSha256": "133bbd9c23de278c03dbe7ecbc602a13bf34421b2b98547e6d94371f7e89f5a9",
+  "commonsUploaded": "2010-06-26T08:38:54Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_092.webp",
+      "width": 1080,
+      "height": 1333,
+      "sha256": "093fe403c804eba1f02acb45d523707789e4088ed42eb529a6ce0e444011c55b"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_092.webp",
+      "width": 360,
+      "height": 444,
+      "sha256": "fa771b0c89ee58b796b717e193454aaeb96496b1fdc7689b989ac9b85256a314"
+    }
+  }
+}

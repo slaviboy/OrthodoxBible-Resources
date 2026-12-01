@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_144",
+  "plate": 144,
+  "title": "The Prophet Amos",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:136.The Prophet Amos.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A136.The_Prophet_Amos.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cf/136.The_Prophet_Amos.jpg",
+  "originalSize": [
+    2334,
+    2949
+  ],
+  "originalSha1": "d5b358a451cd0d6e671467623eec7c80887f5741",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/136.The_Prophet_Amos.jpg/1920px-136.The_Prophet_Amos.jpg",
+  "renditionSha256": "8c0543adf1a0e81fde1566bff13600032880d896bffad18cce57f7bbdab80e29",
+  "commonsUploaded": "2010-06-22T17:36:04Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_144.webp",
+      "width": 1080,
+      "height": 1365,
+      "sha256": "b5e034e9634d4e0f856e509ec555932615e6f78c5a56a6f1b8006910a5c349f4"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_144.webp",
+      "width": 360,
+      "height": 455,
+      "sha256": "5f8508698cc86498ee27f07968cbf5365867c5c623990c76c757f3110e26a199"
+    }
+  }
+}

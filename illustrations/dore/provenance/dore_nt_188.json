@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_188",
+  "plate": 188,
+  "title": "Jesus Healing the Lunatic",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94131175).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131175%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131175%29.jpg",
+  "originalSize": [
+    4645,
+    6308
+  ],
+  "originalSha1": "45ef171286f48eb9670e4bbf694297196a472462",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131175%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131175%29.jpg",
+  "renditionSha256": "45986b1148481f18b5ecfb19dd48a0a87badce5a8eaae76038160d342b9f4c35",
+  "commonsUploaded": "2023-04-13T14:24:18Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/72/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    280,
+    760,
+    3056,
+    4200
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_188.webp",
+      "width": 1080,
+      "height": 1338,
+      "sha256": "46dcbe5c731ac8432eedd840829d2988e9075dde0c0f7902c4931cae9234bf9a"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_188.webp",
+      "width": 360,
+      "height": 446,
+      "sha256": "b531ff11863da077946b4af7ba1686d67235de796734b2a76f05976b33b8d2cf"
+    }
+  }
+}

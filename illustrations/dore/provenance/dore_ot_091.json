@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_091",
+  "plate": 91,
+  "title": "Solomon Receives the Queen of Sheba",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:086.Solomon Receives the Queen of Sheba.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A086.Solomon_Receives_the_Queen_of_Sheba.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7d/086.Solomon_Receives_the_Queen_of_Sheba.jpg",
+  "originalSize": [
+    2347,
+    2943
+  ],
+  "originalSha1": "4e21b8d510d5ca8c838d634cfd5adc1129ddb624",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/086.Solomon_Receives_the_Queen_of_Sheba.jpg/1920px-086.Solomon_Receives_the_Queen_of_Sheba.jpg",
+  "renditionSha256": "3b3d4708d01cad15363581f97e1557edced78ad8eb4624f355c63174b7a53d78",
+  "commonsUploaded": "2010-06-26T08:36:08Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_091.webp",
+      "width": 1080,
+      "height": 1355,
+      "sha256": "4d4f79eceb19fb6c4e021d8f2292e64089de4c3716b61278fbd866980b810384"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_091.webp",
+      "width": 360,
+      "height": 452,
+      "sha256": "631f33145da03bc3841381bbc31bd1b0ba52c617f190b547195bae091c4f5f3a"
+    }
+  }
+}

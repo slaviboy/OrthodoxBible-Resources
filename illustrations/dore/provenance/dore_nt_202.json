@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_202",
+  "plate": 202,
+  "title": "The Last Supper",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94131206).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131206%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131206%29.jpg",
+  "originalSize": [
+    4645,
+    6308
+  ],
+  "originalSha1": "b6824d6808c0fbc236af5d23314511aba96c3910",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131206%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131206%29.jpg",
+  "renditionSha256": "9857031fc7b1935518f807d34d42810cdbae06909c7d7b347dc30d347d3285fe",
+  "commonsUploaded": "2023-04-13T14:26:24Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/86/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    320,
+    832,
+    3080,
+    4224
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_202.webp",
+      "width": 1080,
+      "height": 1327,
+      "sha256": "0d55f460b0aceb2bd3c9380adff4aa2611f1f940a9e7699bc389a413edd9e41f"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_202.webp",
+      "width": 360,
+      "height": 442,
+      "sha256": "42cba0794b114c628eb357fa71e156589a544be38fc3e9b69ff5822b12a7bc6e"
+    }
+  }
+}

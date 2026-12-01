@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_045",
+  "plate": 45,
+  "title": "An Angel Appears to Balaam",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:043.An Angel Appears to Balaam.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A043.An_Angel_Appears_to_Balaam.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/80/043.An_Angel_Appears_to_Balaam.jpg",
+  "originalSize": [
+    2328,
+    2914
+  ],
+  "originalSha1": "4120d20b852cb5e4ffa5aeabf8500bcd4c90196c",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/043.An_Angel_Appears_to_Balaam.jpg/1920px-043.An_Angel_Appears_to_Balaam.jpg",
+  "renditionSha256": "42b4b56c8311914ec4ca5232100da6fcd86a50183d5f791f63cf183fae3f52d7",
+  "commonsUploaded": "2010-07-10T13:03:12Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_045.webp",
+      "width": 1080,
+      "height": 1352,
+      "sha256": "79fbf1cf94576e776cd8349194de030876b1f2820a0fd22a7125595994f355e6"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_045.webp",
+      "width": 360,
+      "height": 451,
+      "sha256": "93ddca2c079a278ee8446e33ee5d7a0ede845ddfbad841010f7d3c764bd54947"
+    }
+  }
+}

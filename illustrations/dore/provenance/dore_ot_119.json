@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_119",
+  "plate": 119,
+  "title": "Judith and Holofernes",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:112.Judith and Holofernes.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A112.Judith_and_Holofernes.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/32/112.Judith_and_Holofernes.jpg",
+  "originalSize": [
+    2334,
+    2909
+  ],
+  "originalSha1": "96ea00506ff74ed9dd8cd56d5cfc95cc6964031c",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/112.Judith_and_Holofernes.jpg/1920px-112.Judith_and_Holofernes.jpg",
+  "renditionSha256": "0f75857e916d2081a6e5ea889bbeef702e7cb8e505573e4e7e27b07284b7b7a4",
+  "commonsUploaded": "2010-06-24T13:41:40Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_119.webp",
+      "width": 1080,
+      "height": 1346,
+      "sha256": "051b2b36bf2b4738cdc3c410b352cfe83ea6126e22bc73920eeef6b9e7c3c400"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_119.webp",
+      "width": 360,
+      "height": 449,
+      "sha256": "1f27ce0763442185367a8b58d9322e13de6e14dc4f27f009425b99d1d2a58692"
+    }
+  }
+}

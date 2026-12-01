@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_035",
+  "plate": 35,
+  "title": "The Firstborn of the Egyptians Are Slain",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:035.The Firstborn of the Egyptians Are Slain.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A035.The_Firstborn_of_the_Egyptians_Are_Slain.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0b/035.The_Firstborn_of_the_Egyptians_Are_Slain.jpg",
+  "originalSize": [
+    2328,
+    2932
+  ],
+  "originalSha1": "271b23d6dc250a82c87e4fcabb361fd5b3ae0077",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/035.The_Firstborn_of_the_Egyptians_Are_Slain.jpg/1920px-035.The_Firstborn_of_the_Egyptians_Are_Slain.jpg",
+  "renditionSha256": "eb2d477b582bc5de721a5262d7225f3e46e57845b4b13fce5ed19bc24876f606",
+  "commonsUploaded": "2010-07-10T15:12:44Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_035.webp",
+      "width": 1080,
+      "height": 1360,
+      "sha256": "15f82cd80ac533a4a7795f0489128a8b44f2b7e57156b42aedcffec4fdba2da8"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_035.webp",
+      "width": 360,
+      "height": 453,
+      "sha256": "b9118dc10a64dc9abe2357cce7e9c30588bec1fbba2192bd6038ae11f18ee2ad"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_241",
+  "plate": 241,
+  "title": "The New Jerusalem",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94132193).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894132193%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/41/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894132193%29.jpg",
+  "originalSize": [
+    4705,
+    6297
+  ],
+  "originalSha1": "d914e34ef939c74e316b22aab8738f64f8a8073d",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894132193%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894132193%29.jpg",
+  "renditionSha256": "56f1dfe3e39468415d97eb5645e2cd322dcbc8a91044ffb749d0235e30459d51",
+  "commonsUploaded": "2023-04-13T14:59:06Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/360/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    352,
+    792,
+    3128,
+    4208
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_241.webp",
+      "width": 1080,
+      "height": 1329,
+      "sha256": "cc0a1456c3b2aae042ef3241853f9f08cca2c47100cf8fe25d23d456dc1a6efb"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_241.webp",
+      "width": 360,
+      "height": 443,
+      "sha256": "df2a027da5f1326b7822aace8bb88631d99e3177f0339b390ff67ff35d04c5d3"
+    }
+  }
+}

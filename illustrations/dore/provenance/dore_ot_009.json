@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_009",
+  "plate": 9,
+  "title": "Noah Curses Ham and Canaan",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:009.Noah Curses Ham and Canaan.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A009.Noah_Curses_Ham_and_Canaan.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/25/009.Noah_Curses_Ham_and_Canaan.jpg",
+  "originalSize": [
+    2358,
+    2952
+  ],
+  "originalSha1": "c5f72c2c60a2082bc8cf8401e27d7d43c0e97eb7",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/009.Noah_Curses_Ham_and_Canaan.jpg/1920px-009.Noah_Curses_Ham_and_Canaan.jpg",
+  "renditionSha256": "1fbbc59917a334f98d55055ebe4ac1c1b8130323b0da95bb0a7135dfd4c2b293",
+  "commonsUploaded": "2010-07-11T08:42:52Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_009.webp",
+      "width": 1080,
+      "height": 1352,
+      "sha256": "92793b94876b915b6824ec8092ae15833b6c89b03ce4890775e6934fed0b06d0"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_009.webp",
+      "width": 360,
+      "height": 451,
+      "sha256": "4db4c5b9beaaf941544f74ba85be6f5f2577c241c2c5fbc4461f1dfe0b04e3e4"
+    }
+  }
+}

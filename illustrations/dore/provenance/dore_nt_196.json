@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_196",
+  "plate": 196,
+  "title": "The Pharisee and the Publican",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94131543).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131543%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131543%29.jpg",
+  "originalSize": [
+    4705,
+    6311
+  ],
+  "originalSha1": "c57f917530c11af43da378c3b92da87064b9a470",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131543%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131543%29.jpg",
+  "renditionSha256": "dff3d79b595a4ceac6559ab23b4cee4f9c052ac2279f23b890a4b3dd6ab9f76f",
+  "commonsUploaded": "2023-04-13T14:40:28Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/202/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    328,
+    896,
+    3072,
+    4280
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_196.webp",
+      "width": 1080,
+      "height": 1332,
+      "sha256": "930325ae1783a31390228c12e29b0b3c631bb31226ebe473f851855f0649abf8"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_196.webp",
+      "width": 360,
+      "height": 444,
+      "sha256": "4e7ee1613255b0f5f8dead9f6352f0cb85731cd807aadc23fb112da68fef30d9"
+    }
+  }
+}

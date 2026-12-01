@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_037",
+  "plate": 37,
+  "title": "The Egyptians Drown in the Sea",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:037.The Egyptians Drown in the Sea.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A037.The_Egyptians_Drown_in_the_Sea.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/45/037.The_Egyptians_Drown_in_the_Sea.jpg",
+  "originalSize": [
+    2598,
+    2081
+  ],
+  "originalSha1": "aa65f66d18aae3d4b96a6a24281efbbbe9db65f0",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/037.The_Egyptians_Drown_in_the_Sea.jpg/1920px-037.The_Egyptians_Drown_in_the_Sea.jpg",
+  "renditionSha256": "e34f3656a41bcd0efdcd5ec7de7a6af4d88ec6ca32e5ddc96d5e906855bb1b52",
+  "commonsUploaded": "2010-07-10T15:24:51Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_037.webp",
+      "width": 1080,
+      "height": 865,
+      "sha256": "32d1eccb9b931969068cb04563c15c762b4a36c14102f1b85b10b7a810b0bfa7"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_037.webp",
+      "width": 360,
+      "height": 288,
+      "sha256": "8f486e2c1063b221d1ffed4c866137d65a5725eecce07d26169bb4297c31637a"
+    }
+  }
+}

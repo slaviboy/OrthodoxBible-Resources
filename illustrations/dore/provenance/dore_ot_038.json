@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_038",
+  "plate": 38,
+  "title": "The Giving of the Law on Mount Sinai",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:038.The Giving of the Law on Mount Sinai.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A038.The_Giving_of_the_Law_on_Mount_Sinai.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/88/038.The_Giving_of_the_Law_on_Mount_Sinai.jpg",
+  "originalSize": [
+    2603,
+    2089
+  ],
+  "originalSha1": "bbd6f413260265f03966edb493c28832915d8091",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/038.The_Giving_of_the_Law_on_Mount_Sinai.jpg/1920px-038.The_Giving_of_the_Law_on_Mount_Sinai.jpg",
+  "renditionSha256": "3a14bff25c33fec5c8a903f80d6b4559dd8787ef58ca5938078dc3118544aff0",
+  "commonsUploaded": "2010-07-10T15:33:20Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_038.webp",
+      "width": 1080,
+      "height": 867,
+      "sha256": "a95721bd46329ebb6de1a87a79ce9c5328e42eb780fcc2d3e91da9f64d8f9c9e"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_038.webp",
+      "width": 360,
+      "height": 289,
+      "sha256": "a9d52fdd47981f1b74678c6e5e8aaf6e3985c17282dedb0c6e8f450aa542b69a"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_061",
+  "plate": 61,
+  "title": "Israelite Women Mourn with Jephthah's Daughter",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:059.Israelite Women Mourn with Jephthah's Daughter.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A059.Israelite_Women_Mourn_with_Jephthah%27s_Daughter.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2f/059.Israelite_Women_Mourn_with_Jephthah%27s_Daughter.jpg",
+  "originalSize": [
+    2658,
+    2082
+  ],
+  "originalSha1": "61ca63ac4767593e78d1eeaa19ab9ee0e4527b34",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/059.Israelite_Women_Mourn_with_Jephthah%27s_Daughter.jpg/1920px-059.Israelite_Women_Mourn_with_Jephthah%27s_Daughter.jpg",
+  "renditionSha256": "5d120e891227c79ce2e4ed713168d2ce4186f5fd69ca8a9a899499b3c1177fec",
+  "commonsUploaded": "2010-07-10T10:44:28Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_061.webp",
+      "width": 1080,
+      "height": 846,
+      "sha256": "d211b1acaa6ac1594bcc857d740e0622814d1ea29c99cdf00e2cc2554153ef5c"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_061.webp",
+      "width": 360,
+      "height": 282,
+      "sha256": "3643bae8e433a8f5e326a0eefe19b76413be90423737021b7644d62a14bfa86f"
+    }
+  }
+}

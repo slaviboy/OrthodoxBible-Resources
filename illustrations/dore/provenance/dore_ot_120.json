@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_120",
+  "plate": 120,
+  "title": "Judith Shows the Head of Holofernes",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:113.Judith Shows the Head of Holofernes.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A113.Judith_Shows_the_Head_of_Holofernes.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d7/113.Judith_Shows_the_Head_of_Holofernes.jpg",
+  "originalSize": [
+    2358,
+    2911
+  ],
+  "originalSha1": "233665ed0efa8352f8648f6b3fcfecd824643ecd",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/113.Judith_Shows_the_Head_of_Holofernes.jpg/1920px-113.Judith_Shows_the_Head_of_Holofernes.jpg",
+  "renditionSha256": "64b538173b786b53ee31259e8ad4a579bade0d268d296e58b29754095960c757",
+  "commonsUploaded": "2010-06-24T13:45:13Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_120.webp",
+      "width": 1080,
+      "height": 1333,
+      "sha256": "91a1425a5d33e2f37c1ee063c62be981c3f49e44bd75fe7123f15149fc5ab4ce"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_120.webp",
+      "width": 360,
+      "height": 444,
+      "sha256": "f31e149ba805f43ff5717c47a9532e96287008c502f6ffaeae788bf6f3e47a00"
+    }
+  }
+}

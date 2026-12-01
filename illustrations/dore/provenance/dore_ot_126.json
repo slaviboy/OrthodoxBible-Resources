@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_126",
+  "plate": 126,
+  "title": "Job Speaks with His Friends",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:119.Job Speaks with His Friends.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A119.Job_Speaks_with_His_Friends.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/79/119.Job_Speaks_with_His_Friends.jpg",
+  "originalSize": [
+    2334,
+    2887
+  ],
+  "originalSha1": "6868c20e88754a5f9980b501547d1a8b96d35769",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/119.Job_Speaks_with_His_Friends.jpg/1920px-119.Job_Speaks_with_His_Friends.jpg",
+  "renditionSha256": "59a90c1b4acf122a091600fb9eb26c70603983a6c5b5c399d3a1fe97ef60d705",
+  "commonsUploaded": "2010-06-23T13:01:19Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_126.webp",
+      "width": 1080,
+      "height": 1336,
+      "sha256": "d24a9e3a6dcc0faad9f58717e969f86f32c02c42e3ae7abf1cfa3b787de6c774"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_126.webp",
+      "width": 360,
+      "height": 445,
+      "sha256": "1d22fb8e3cd3e141e1e983856bd4fc0febfa8a4243bf0ce25974f7d73a0b1e96"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_020",
+  "plate": 20,
+  "title": "Isaac Blesses Jacob",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:020.Isaac Blesses Jacob.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A020.Isaac_Blesses_Jacob.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/50/020.Isaac_Blesses_Jacob.jpg",
+  "originalSize": [
+    2298,
+    2943
+  ],
+  "originalSha1": "86bf24e7737ee25e5a4adcc3655a326148afc659",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/020.Isaac_Blesses_Jacob.jpg/1920px-020.Isaac_Blesses_Jacob.jpg",
+  "renditionSha256": "394778e7cb866d766e490f5e6ce38920a30c1a3644097ee255548277f4a8c9e2",
+  "commonsUploaded": "2010-07-10T16:23:56Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_020.webp",
+      "width": 1080,
+      "height": 1383,
+      "sha256": "804d4847f4d908cecd218fe4590a6a1ce4325e311ec408b5add210bf75ece4a7"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_020.webp",
+      "width": 360,
+      "height": 461,
+      "sha256": "aee8d599501da62f22b1dc51bec7e95bbb2b24073c5ae357466ce3637e3335d1"
+    }
+  }
+}

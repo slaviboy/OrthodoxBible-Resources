@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_203",
+  "plate": 203,
+  "title": "Jesus Praying in the Garden",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94131225).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131225%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131225%29.jpg",
+  "originalSize": [
+    4645,
+    6308
+  ],
+  "originalSha1": "47d414577336ee8974d658a5c5b79ccfcbfdcb03",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131225%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131225%29.jpg",
+  "renditionSha256": "01da64affa087f2b3c4b8a35122bb9e11da7790fc422d00b39ee430ac5179bdf",
+  "commonsUploaded": "2023-04-13T14:27:38Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/94/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    352,
+    816,
+    3096,
+    4176
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_203.webp",
+      "width": 1080,
+      "height": 1322,
+      "sha256": "216c0b60f042e77c4467df5605475033ebb65d352a1bd25b8137d77dd2dffebb"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_203.webp",
+      "width": 360,
+      "height": 441,
+      "sha256": "8dbe20127f83ac7e81b079ca1df69b6738bc47fe1dbfd66d184bf7cb63353fa3"
+    }
+  }
+}

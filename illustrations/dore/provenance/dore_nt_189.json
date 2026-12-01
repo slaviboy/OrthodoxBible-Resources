@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_189",
+  "plate": 189,
+  "title": "Jesus and the Woman Taken in Adultery",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94131665).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131665%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131665%29.jpg",
+  "originalSize": [
+    4705,
+    6311
+  ],
+  "originalSha1": "ec0b8e65c2f65f726695450e78b0fc9b56896bc1",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131665%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131665%29.jpg",
+  "renditionSha256": "7011d0673aace5c4f5b242e352d51aac422ef830e9b367e31d03719558ced10e",
+  "commonsUploaded": "2023-04-13T14:44:55Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/234/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    408,
+    768,
+    3128,
+    4136
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_189.webp",
+      "width": 1080,
+      "height": 1337,
+      "sha256": "50eb1f8c0d0ce685ad5bbdff3d5a4f95e1fc0b0f70837c0c516517f7e39dca02"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_189.webp",
+      "width": 360,
+      "height": 446,
+      "sha256": "eedd550024911f584e78013ae01c39c876a4deb7fda29c7a1ccad612975aced3"
+    }
+  }
+}

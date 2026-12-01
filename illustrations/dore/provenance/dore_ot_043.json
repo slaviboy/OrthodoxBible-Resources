@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_043",
+  "plate": 43,
+  "title": "The Spies Return from the Promised Land",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:041B.The Spies Return from the Promised Land.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A041B.The_Spies_Return_from_the_Promised_Land.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3b/041B.The_Spies_Return_from_the_Promised_Land.jpg",
+  "originalSize": [
+    2305,
+    2885
+  ],
+  "originalSha1": "ad47ad0f7e811babe93bc8a5c0deaa804bacfdf0",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/041B.The_Spies_Return_from_the_Promised_Land.jpg/1920px-041B.The_Spies_Return_from_the_Promised_Land.jpg",
+  "renditionSha256": "9f4002cb45b570b200bd6d244f1d27b799bf92aafd6cfefad68b0ecd81538e68",
+  "commonsUploaded": "2010-07-10T12:54:10Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_043.webp",
+      "width": 1080,
+      "height": 1352,
+      "sha256": "8dcf619c3b28fc4fad5dd46cb4d706aacbbea1889653b1d26e78acb11cddb319"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_043.webp",
+      "width": 360,
+      "height": 451,
+      "sha256": "b3d45ff8cd919a1012b3c910b6224240e8573826b259016459616e2bdea215ee"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_032",
+  "plate": 32,
+  "title": "Moses and Aaron Appear before Pharaoh",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:032.Moses and Aaron Appear before Pharaoh.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A032.Moses_and_Aaron_Appear_before_Pharaoh.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8c/032.Moses_and_Aaron_Appear_before_Pharaoh.jpg",
+  "originalSize": [
+    2334,
+    2908
+  ],
+  "originalSha1": "b9b1cef0033937a6300a3d62486160e2d0fc6ecb",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/032.Moses_and_Aaron_Appear_before_Pharaoh.jpg/1920px-032.Moses_and_Aaron_Appear_before_Pharaoh.jpg",
+  "renditionSha256": "1e47c5cbf919350bf1f20e1ce9b9b7b7d326a15d72fb7703a3598b623807a72e",
+  "commonsUploaded": "2010-07-10T14:48:58Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_032.webp",
+      "width": 1080,
+      "height": 1346,
+      "sha256": "34f9b2845777777d868233f3ce90f6bcca3aac1e82549402cc78bee185e42433"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_032.webp",
+      "width": 360,
+      "height": 449,
+      "sha256": "5c5f9f9dec49334bf35322980929e7cd0a6dcccee1f2464a9052eb496aa7f839"
+    }
+  }
+}

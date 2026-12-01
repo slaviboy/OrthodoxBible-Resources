@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_077",
+  "plate": 77,
+  "title": "David Escapes through a Window",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:073.David Escapes through a Window.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A073.David_Escapes_through_a_Window.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4a/073.David_Escapes_through_a_Window.jpg",
+  "originalSize": [
+    2333,
+    2926
+  ],
+  "originalSha1": "2a3242556dea42e3e25d247ff5fd16e5c29f9fe4",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/073.David_Escapes_through_a_Window.jpg/1920px-073.David_Escapes_through_a_Window.jpg",
+  "renditionSha256": "5284c65941b422ea8a790c5da115eabb3c8ce7e9964c725b92e7f00d24c8ebed",
+  "commonsUploaded": "2010-06-26T12:27:55Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_077.webp",
+      "width": 1080,
+      "height": 1355,
+      "sha256": "138f88ba4f8557ba25486816c36cc0e2c6dc1379347d1d0e8b115f9b6fabb287"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_077.webp",
+      "width": 360,
+      "height": 452,
+      "sha256": "f6edf5e4f98b45d8a9697b4c5ae745bb8aa7193b3e6d950b3e550e34b314c55c"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_124",
+  "plate": 124,
+  "title": "Esther Accuses Haman",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:117.Esther Accuses Haman.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A117.Esther_Accuses_Haman.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/117.Esther_Accuses_Haman.jpg",
+  "originalSize": [
+    2279,
+    2869
+  ],
+  "originalSha1": "d0c68b6e42068e2268131537555d7fd8a2659470",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/117.Esther_Accuses_Haman.jpg/1920px-117.Esther_Accuses_Haman.jpg",
+  "renditionSha256": "660fb3e09db11828f8a445ca4bf6c41e9a8b912a210823610652b5b7baa2f0bc",
+  "commonsUploaded": "2010-06-23T13:34:48Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_124.webp",
+      "width": 1080,
+      "height": 1360,
+      "sha256": "0502103b268e07584c9a63fafd3cd6360f62ddf68a88e576c1d5907371b89188"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_124.webp",
+      "width": 360,
+      "height": 453,
+      "sha256": "14243163f2cab2e81800884aa1a16e8af34ce19d33e93d5eba5c82ce27bcf2a6"
+    }
+  }
+}

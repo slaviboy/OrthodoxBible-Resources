@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_225",
+  "plate": 225,
+  "title": "The Apostles Preach the Gospel",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94131839).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131839%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/db/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131839%29.jpg",
+  "originalSize": [
+    4705,
+    6297
+  ],
+  "originalSha1": "4b3f1f41c8b68db0ae967a1eb7407d8c664b0f53",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131839%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131839%29.jpg",
+  "renditionSha256": "b00f6ed91044825ad7693bb5be48c4d8652e47296d1f75054ffb681011c6070b",
+  "commonsUploaded": "2023-04-13T14:52:02Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/294/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    400,
+    792,
+    3144,
+    4176
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_225.webp",
+      "width": 1080,
+      "height": 1332,
+      "sha256": "2ec76dfb2637f1c84bb3259b1f868fbbaac46e1e99cf10414fe71d5a18b27375"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_225.webp",
+      "width": 360,
+      "height": 444,
+      "sha256": "e13a986ed1372f501971b7f2c0a0e1f695219c84d555eb0736ec403a8c9ca01a"
+    }
+  }
+}

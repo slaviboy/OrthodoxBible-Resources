@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_168",
+  "plate": 168,
+  "title": "The Baptism of Jesus",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94130910).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894130910%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/de/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894130910%29.jpg",
+  "originalSize": [
+    4645,
+    6308
+  ],
+  "originalSha1": "21f5674b4481fd381f8c30314031664fc69dedc7",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894130910%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894130910%29.jpg",
+  "renditionSha256": "abdb71b02f0f7dee4fa371b48ce4d9d765dd2275050072e0c941020f740be731",
+  "commonsUploaded": "2023-04-13T14:18:10Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/28/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    320,
+    816,
+    3088,
+    4224
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_168.webp",
+      "width": 1080,
+      "height": 1330,
+      "sha256": "3b092241d42ff9b1a4b5fb956e8963246e54129dd7a024e60b1ef033f7ad0ce5"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_168.webp",
+      "width": 360,
+      "height": 443,
+      "sha256": "9dd6cbc7f657c5d06e461bb1dc27c29f7711a2e7a23a6fc24d5c5fcbfeb7bc17"
+    }
+  }
+}

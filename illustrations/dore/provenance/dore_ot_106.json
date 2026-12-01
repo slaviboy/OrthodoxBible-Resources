@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_106",
+  "plate": 106,
+  "title": "Foreign Nations Are Slain by Lions in Samaria",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:100.Foreign Nations Are Slain by Lions in Samaria.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A100.Foreign_Nations_Are_Slain_by_Lions_in_Samaria.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2f/100.Foreign_Nations_Are_Slain_by_Lions_in_Samaria.jpg",
+  "originalSize": [
+    2357,
+    2926
+  ],
+  "originalSha1": "8a80959394fba36dcbf66ae51d3997cb322f7d05",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/100.Foreign_Nations_Are_Slain_by_Lions_in_Samaria.jpg/1920px-100.Foreign_Nations_Are_Slain_by_Lions_in_Samaria.jpg",
+  "renditionSha256": "d12c32cc244cd4e547e9a0460cedbc1a125f3228a19f2c8770bbb0115f971031",
+  "commonsUploaded": "2020-09-25T18:46:50Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_106.webp",
+      "width": 1080,
+      "height": 1341,
+      "sha256": "c21857ab4b5dbf33b32668941e7bbea6c04bf1f84864699d5637bb5c152e1748"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_106.webp",
+      "width": 360,
+      "height": 447,
+      "sha256": "106443435cdc25f0f1d7c18d82d4bace9b0fd1fb54eff1d60d89cbaf9ee86227"
+    }
+  }
+}

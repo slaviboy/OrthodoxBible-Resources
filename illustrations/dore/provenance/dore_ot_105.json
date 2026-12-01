@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_105",
+  "plate": 105,
+  "title": "The Death of Athaliah",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:099.The Death of Athaliah.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A099.The_Death_of_Athaliah.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/099.The_Death_of_Athaliah.jpg",
+  "originalSize": [
+    2352,
+    2921
+  ],
+  "originalSha1": "8b3795a424489c7c88567a0a5b36074b129f73e4",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/099.The_Death_of_Athaliah.jpg/1920px-099.The_Death_of_Athaliah.jpg",
+  "renditionSha256": "e0905a6ea7c930a0dfe64ee5bd2e60d20ad5814df9cd6fb49b95bcccef5a5ed6",
+  "commonsUploaded": "2010-06-25T12:36:18Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_105.webp",
+      "width": 1080,
+      "height": 1341,
+      "sha256": "52e5b2ef44505a6139bd11141b8eacbf136c9040721b6846e2288c8d21ded54b"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_105.webp",
+      "width": 360,
+      "height": 447,
+      "sha256": "8da64ab99b4a4e0dcd41efa05059eac2ae9ecb3bd273d9fe014b83a24cd097df"
+    }
+  }
+}

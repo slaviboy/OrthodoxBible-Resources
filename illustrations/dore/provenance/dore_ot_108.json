@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_108",
+  "plate": 108,
+  "title": "Zedekiah's Sons Are Slaughtered before His Eyes",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:102.Zedekiah's Sons Are Slaughtered before His Eyes.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A102.Zedekiah%27s_Sons_Are_Slaughtered_before_His_Eyes.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/af/102.Zedekiah%27s_Sons_Are_Slaughtered_before_His_Eyes.jpg",
+  "originalSize": [
+    2381,
+    3225
+  ],
+  "originalSha1": "884a531b13e89b22eb17a251a709bee876d06ad0",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/102.Zedekiah%27s_Sons_Are_Slaughtered_before_His_Eyes.jpg/1920px-102.Zedekiah%27s_Sons_Are_Slaughtered_before_His_Eyes.jpg",
+  "renditionSha256": "e048b98ca6d05de3f8ae634128507ed12a34c88e0fd236714beae7f39a02d0aa",
+  "commonsUploaded": "2010-06-24T18:53:46Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_108.webp",
+      "width": 1080,
+      "height": 1463,
+      "sha256": "785e164f1076417f7ab7b75c66207b1ee65cf7f8e9a32951896aa0a78d57b054"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_108.webp",
+      "width": 360,
+      "height": 488,
+      "sha256": "6435abbd42ab6069549bae5bfe9438d390ce0f45c034d6eff24b52f1a57adb13"
+    }
+  }
+}

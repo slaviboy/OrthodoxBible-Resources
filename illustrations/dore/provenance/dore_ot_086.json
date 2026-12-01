@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_086",
+  "plate": 86,
+  "title": "David Mourns the Death of Absalom",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:081.David Mourns the Death of Absalom.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A081.David_Mourns_the_Death_of_Absalom.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/71/081.David_Mourns_the_Death_of_Absalom.jpg",
+  "originalSize": [
+    2349,
+    2902
+  ],
+  "originalSha1": "3899e82a58e934383099acaa4ea9a01478e2c03a",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/081.David_Mourns_the_Death_of_Absalom.jpg/1920px-081.David_Mourns_the_Death_of_Absalom.jpg",
+  "renditionSha256": "998dd48231a14eec21ff7c5771b5588822907680a453ddaffc63a047e2c897b9",
+  "commonsUploaded": "2010-06-26T08:21:32Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_086.webp",
+      "width": 1080,
+      "height": 1334,
+      "sha256": "5b67764d6d1a9d5363b5ed45eab58b7493d0401732d3b804480ae7c2c11454bb"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_086.webp",
+      "width": 360,
+      "height": 445,
+      "sha256": "e1ba60fc16067e181725a69a99b8b017b981ee97aaa56a3fff193bef44e00c21"
+    }
+  }
+}

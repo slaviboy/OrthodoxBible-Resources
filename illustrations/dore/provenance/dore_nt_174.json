@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_174",
+  "plate": 174,
+  "title": "Jesus Preaching at the Sea of Galilee",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94131400).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131400%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131400%29.jpg",
+  "originalSize": [
+    4705,
+    6311
+  ],
+  "originalSha1": "561cc428c36c58e99f3563639817ccd75acea58d",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131400%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131400%29.jpg",
+  "renditionSha256": "572bc84b182199e23f44e4c8553fa9a121fca8157b5cefa7e4dea18f3160b99d",
+  "commonsUploaded": "2023-04-13T14:35:56Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/162/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    320,
+    712,
+    3072,
+    4128
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_174.webp",
+      "width": 1080,
+      "height": 1341,
+      "sha256": "41dbfd6767fa6034e9cbf067d2fc0bdf0034fbb5da69f1d0534d2716857ed09e"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_174.webp",
+      "width": 360,
+      "height": 447,
+      "sha256": "a6130b3fed8f4978685f6e5439f64c9656b04a3e03dcc6285d26db60b083c107"
+    }
+  }
+}

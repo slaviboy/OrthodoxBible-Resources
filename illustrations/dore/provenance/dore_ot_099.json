@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_099",
+  "plate": 99,
+  "title": "Elijah Destroys the Messengers of Ahaziah",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:094.Elijah Destroys the Messengers of Ahaziah.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A094.Elijah_Destroys_the_Messengers_of_Ahaziah.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d1/094.Elijah_Destroys_the_Messengers_of_Ahaziah.jpg",
+  "originalSize": [
+    2335,
+    2903
+  ],
+  "originalSha1": "f7e0c05ab63a4661b985df7cfd7bf19ce1220113",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/094.Elijah_Destroys_the_Messengers_of_Ahaziah.jpg/1920px-094.Elijah_Destroys_the_Messengers_of_Ahaziah.jpg",
+  "renditionSha256": "e64a30216684c6ae92ff699b7cfc1120958df74352f42418a2e0fabc1e53957c",
+  "commonsUploaded": "2010-06-25T12:50:50Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_099.webp",
+      "width": 1080,
+      "height": 1343,
+      "sha256": "3ede9e6936772862aa2cc405b5f3320c406a4d0559069dfb257fa545fed6c4c1"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_099.webp",
+      "width": 360,
+      "height": 448,
+      "sha256": "de6d70ea92bc9a19ec03b889f518885cc20b906554030ba855774254ae00ce91"
+    }
+  }
+}

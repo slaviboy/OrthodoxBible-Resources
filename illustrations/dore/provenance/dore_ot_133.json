@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_133",
+  "plate": 133,
+  "title": "Baruch",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:125.Baruch.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A125.Baruch.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/125.Baruch.jpg",
+  "originalSize": [
+    2352,
+    2868
+  ],
+  "originalSha1": "d67af9c3bb0331e07809fc9db52a2e43a40e42b6",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/125.Baruch.jpg/1920px-125.Baruch.jpg",
+  "renditionSha256": "d889fad26b7e37a6c9ab499271a96a8775a93212dea30a624c511297871deb5d",
+  "commonsUploaded": "2013-01-21T01:21:12Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_133.webp",
+      "width": 1080,
+      "height": 1317,
+      "sha256": "06ce619f88ffc1f871e0b81e55d8cc0ff09cd0943b9bd170fc30db4cd01c729c"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_133.webp",
+      "width": 360,
+      "height": 439,
+      "sha256": "cdb145bf85ff9fbfd61747ef574d298a15325a091e16573cc3eb778648cf14a6"
+    }
+  }
+}

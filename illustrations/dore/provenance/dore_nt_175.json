@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_175",
+  "plate": 175,
+  "title": "The Sermon on the Mount",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94131027).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131027%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131027%29.jpg",
+  "originalSize": [
+    4645,
+    6308
+  ],
+  "originalSha1": "5e407d2e8bf7ef2f01202203733585687b042c1f",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131027%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131027%29.jpg",
+  "renditionSha256": "6e367cfd86130cbc9abba71d8ad9e81338871b35bd069ce22c6bab010603409e",
+  "commonsUploaded": "2023-04-13T14:20:30Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/46/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    272,
+    872,
+    3088,
+    4312
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_175.webp",
+      "width": 1080,
+      "height": 1319,
+      "sha256": "c6d758fda872ca92a318af08fddfe34a23936e30b0f7040aaabf4dae26b5ef7a"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_175.webp",
+      "width": 360,
+      "height": 440,
+      "sha256": "fcaab7ff2e85aaceaac6cecabdc0b3dbf7c1ee0ee2e71388846a53899a52f11d"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_134",
+  "plate": 134,
+  "title": "The Prophet Ezekiel",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:126.The Prophet Ezekiel.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A126.The_Prophet_Ezekiel.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/42/126.The_Prophet_Ezekiel.jpg",
+  "originalSize": [
+    2304,
+    2895
+  ],
+  "originalSha1": "ccbcd843a7ea3e2cc1684aff446b27af7935a395",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/126.The_Prophet_Ezekiel.jpg/1920px-126.The_Prophet_Ezekiel.jpg",
+  "renditionSha256": "4813dc30fc5d6b687a477d8a397a31dcdb997a0b1664c7023890ddef4da0898d",
+  "commonsUploaded": "2010-06-23T13:13:47Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_134.webp",
+      "width": 1080,
+      "height": 1357,
+      "sha256": "3194ff20a9fa1222420b72d6bedec410aca936ddec37b8455a5cfabfab8901f7"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_134.webp",
+      "width": 360,
+      "height": 452,
+      "sha256": "54ebb2688f8d219aa4bae7b8f7674747b62fb5aa38d5e496a29fc1b3a31321cc"
+    }
+  }
+}

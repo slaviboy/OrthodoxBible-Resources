@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_057",
+  "plate": 57,
+  "title": "The Midianites Are Routed",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:055.The Midianites Are Routed.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A055.The_Midianites_Are_Routed.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cc/055.The_Midianites_Are_Routed.jpg",
+  "originalSize": [
+    2652,
+    2105
+  ],
+  "originalSha1": "945ea2af4fcfa2d8fcc731564078666e7203daec",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/055.The_Midianites_Are_Routed.jpg/1920px-055.The_Midianites_Are_Routed.jpg",
+  "renditionSha256": "3d05a6ab92cd1ad05f97d0eac786d87bcd73478cd21b3b43c227d4d5883ec4a7",
+  "commonsUploaded": "2010-07-10T10:34:13Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_057.webp",
+      "width": 1080,
+      "height": 857,
+      "sha256": "1fb6bca5f2f84fbf84eaa362701f46a24ccd3ad2cd82499ba709335cebcd94b1"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_057.webp",
+      "width": 360,
+      "height": 286,
+      "sha256": "d8358c0d095b9779bcb2c0a2a8cec8307ba4db84d3239202ad302c3a23e91593"
+    }
+  }
+}

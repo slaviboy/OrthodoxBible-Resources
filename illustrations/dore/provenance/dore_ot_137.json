@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_137",
+  "plate": 137,
+  "title": "Shadrach, Meshach and Abednego in the Furnace",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:129.Shadrach, Meshach and Abednego in the Furnace.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A129.Shadrach%2C_Meshach_and_Abednego_in_the_Furnace.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a5/129.Shadrach%2C_Meshach_and_Abednego_in_the_Furnace.jpg",
+  "originalSize": [
+    2316,
+    2925
+  ],
+  "originalSha1": "32d9ffecd2abc14d06c48d3cfaa0730019fc08c6",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/129.Shadrach%2C_Meshach_and_Abednego_in_the_Furnace.jpg/1920px-129.Shadrach%2C_Meshach_and_Abednego_in_the_Furnace.jpg",
+  "renditionSha256": "55b08c7dbfc80388c3024dfa22c168b3111d205ee02fe37a90bc30163f0510e0",
+  "commonsUploaded": "2010-06-22T17:57:19Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_137.webp",
+      "width": 1080,
+      "height": 1364,
+      "sha256": "4600f9f92555c931645c04754b5ab108ce68898de816822b391ce4bb2137e374"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_137.webp",
+      "width": 360,
+      "height": 455,
+      "sha256": "431ae3b90453167a4ca12de2359f6aab8fbfb3d05304f79a42c68bfdc108125d"
+    }
+  }
+}

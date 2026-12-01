@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_022",
+  "plate": 22,
+  "title": "Jacob Tends Laban's Flocks and Meets Rachel",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:022.Jacob Tends Laban's Flocks and Meets Rachel.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A022.Jacob_Tends_Laban%27s_Flocks_and_Meets_Rachel.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/15/022.Jacob_Tends_Laban%27s_Flocks_and_Meets_Rachel.jpg",
+  "originalSize": [
+    2323,
+    2927
+  ],
+  "originalSha1": "6e1aace28e858571b8b76064605e18610bca172c",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/022.Jacob_Tends_Laban%27s_Flocks_and_Meets_Rachel.jpg/1920px-022.Jacob_Tends_Laban%27s_Flocks_and_Meets_Rachel.jpg",
+  "renditionSha256": "0a9795ed61d0bf3dd92f9e04a02b66135860da9b7811252b48152b5eb052fc42",
+  "commonsUploaded": "2010-07-10T16:28:47Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_022.webp",
+      "width": 1080,
+      "height": 1361,
+      "sha256": "2c1b703c96c9c2fb32bf5e625c2838de0bb42c29c2c199bd39e79e5ab9cb5839"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_022.webp",
+      "width": 360,
+      "height": 454,
+      "sha256": "8eaceb24a47c3b4a2a1c93d6aa8bebe801baab8d756eeadd9f22a4fa8c18d45e"
+    }
+  }
+}

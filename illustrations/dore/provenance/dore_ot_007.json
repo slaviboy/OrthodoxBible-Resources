@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_007",
+  "plate": 7,
+  "title": "The Great Flood",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:007.The Great Flood.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A007.The_Great_Flood.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/64/007.The_Great_Flood.jpg",
+  "originalSize": [
+    2303,
+    2867
+  ],
+  "originalSha1": "0ea47fa8851eeffce5f50c206d66dd09178f3b77",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/007.The_Great_Flood.jpg/1920px-007.The_Great_Flood.jpg",
+  "renditionSha256": "ffb5a1d4aa8f0e965d666c74c7b8788ba6e97142ff2a8164fbf030c3a3bd4571",
+  "commonsUploaded": "2024-05-01T19:07:27Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_007.webp",
+      "width": 1080,
+      "height": 1344,
+      "sha256": "ae40a6d41a4af92d8fb7609450b2a040a5b69b94a62f05f6db75f62bb63223ca"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_007.webp",
+      "width": 360,
+      "height": 448,
+      "sha256": "d8de531cfd84f1e80fead745545f86416c03b9fcfdc8e8a7386d7d9b4cc6d975"
+    }
+  }
+}

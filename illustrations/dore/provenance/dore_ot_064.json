@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_064",
+  "plate": 64,
+  "title": "Samson Carries away the Gates of Gaza",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:062.Samson Carries away the Gates of Gaza.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A062.Samson_Carries_away_the_Gates_of_Gaza.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a4/062.Samson_Carries_away_the_Gates_of_Gaza.jpg",
+  "originalSize": [
+    2616,
+    2094
+  ],
+  "originalSha1": "c52d7f688c51a7dd91758ef3a8537b6d7bec0060",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/062.Samson_Carries_away_the_Gates_of_Gaza.jpg/1920px-062.Samson_Carries_away_the_Gates_of_Gaza.jpg",
+  "renditionSha256": "9251574e92d5e87009a96744d686895daf7ea8762cc98c5fcc81553538155113",
+  "commonsUploaded": "2010-07-10T08:27:19Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_064.webp",
+      "width": 1080,
+      "height": 865,
+      "sha256": "2472b68a9d9a4a004399612d83d01705a12fa7330c1cb2e36926dfde6a2eeb5d"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_064.webp",
+      "width": 360,
+      "height": 288,
+      "sha256": "be39d0730a6b32b2ae22a0b7accd79d19c015f7a063f5831c6bae3dcd8cc38b2"
+    }
+  }
+}

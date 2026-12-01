@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_088",
+  "plate": 88,
+  "title": "Abishai Saves David's Life",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:083.Abishai Saves David's Life.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A083.Abishai_Saves_David%27s_Life.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bb/083.Abishai_Saves_David%27s_Life.jpg",
+  "originalSize": [
+    2298,
+    2899
+  ],
+  "originalSha1": "e6ab693d83b6f12922cfeb4e51017c9bd5b04285",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/083.Abishai_Saves_David%27s_Life.jpg/1920px-083.Abishai_Saves_David%27s_Life.jpg",
+  "renditionSha256": "deb54574815830a50462e4b80d8a6cdae3348a4f1bc1bf7d4200de0066a5417f",
+  "commonsUploaded": "2010-06-26T08:27:19Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_088.webp",
+      "width": 1080,
+      "height": 1362,
+      "sha256": "d397da9466f1af601fb2f2860658c5341c0ce683474945c41f6c45c6ee309655"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_088.webp",
+      "width": 360,
+      "height": 454,
+      "sha256": "52b80bbdc977d75ff40af940675f7f4842e29bf95c11e70a4d2ccebf945610d3"
+    }
+  }
+}

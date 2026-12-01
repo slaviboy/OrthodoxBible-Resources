@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.webp binary
+*.obpack binary
+*.obcomm binary
+*.zip binary

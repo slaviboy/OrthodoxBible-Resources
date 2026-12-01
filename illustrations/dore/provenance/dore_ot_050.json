@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_050",
+  "plate": 50,
+  "title": "Achan Is Stoned to Death",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:048.Achan Is Stoned to Death.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A048.Achan_Is_Stoned_to_Death.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fd/048.Achan_Is_Stoned_to_Death.jpg",
+  "originalSize": [
+    2317,
+    2950
+  ],
+  "originalSha1": "2178be2b3f0e0acf2b1fb57f7bc6a01f3b03040f",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/048.Achan_Is_Stoned_to_Death.jpg/1920px-048.Achan_Is_Stoned_to_Death.jpg",
+  "renditionSha256": "aef5e9833058e5501f95c47ded5f954582081d39a271418a17d5dc830bfe699d",
+  "commonsUploaded": "2010-07-10T14:29:17Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_050.webp",
+      "width": 1080,
+      "height": 1375,
+      "sha256": "4a3dadbecbdf34e72ff98cdb470c30b5f8930c0fb71679fe2bb343a5e25560e2"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_050.webp",
+      "width": 360,
+      "height": 458,
+      "sha256": "cf4e5d6ec411f2cba2e044e2f8f8d0bed6d86e9f9f38d40ba40548886e056bf6"
+    }
+  }
+}

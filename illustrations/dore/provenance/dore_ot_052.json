@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_052",
+  "plate": 52,
+  "title": "The Army of the Amorites Is Destroyed",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:050.The Army of the Amorites Is Destroyed.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A050.The_Army_of_the_Amorites_Is_Destroyed.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9b/050.The_Army_of_the_Amorites_Is_Destroyed.jpg",
+  "originalSize": [
+    2364,
+    2927
+  ],
+  "originalSha1": "f85e1351fa490efc1a491020cd400e83974b9c10",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/050.The_Army_of_the_Amorites_Is_Destroyed.jpg/1920px-050.The_Army_of_the_Amorites_Is_Destroyed.jpg",
+  "renditionSha256": "e28f65a9f6eb7a3040e5535de4e16f2181f830ebcf33d6b6f5e296f13c19e19a",
+  "commonsUploaded": "2010-07-10T14:36:57Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_052.webp",
+      "width": 1080,
+      "height": 1337,
+      "sha256": "75bbdf67db5b1cc77cd1bd094da5e10d8841418d5bf461a7fce256ab3407c505"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_052.webp",
+      "width": 360,
+      "height": 446,
+      "sha256": "9df6b9abcd48588c6cb37e6a43be08748d15fd68145522ffc7a3573b53a955c0"
+    }
+  }
+}

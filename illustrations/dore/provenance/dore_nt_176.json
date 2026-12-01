@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_176",
+  "plate": 176,
+  "title": "The Disciples Plucking Grain on the Sabbath",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94131086).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131086%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131086%29.jpg",
+  "originalSize": [
+    4645,
+    6308
+  ],
+  "originalSha1": "79791fafb24d1dfb337222ae3784701a9368a966",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131086%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131086%29.jpg",
+  "renditionSha256": "d187e2773705d7c96fb1ed6fd211233c328ef2361af1a65d908ff73862f9507a",
+  "commonsUploaded": "2023-04-13T14:22:05Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/54/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    384,
+    736,
+    3168,
+    4184
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_176.webp",
+      "width": 1080,
+      "height": 1338,
+      "sha256": "ac609cecb963e6b4ad2c406e25005c95e380faebc81b3bc5e5343f94e81e0440"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_176.webp",
+      "width": 360,
+      "height": 446,
+      "sha256": "566d28215fdf7e7ab89690bb128b72ab868c0eedfc928110eba073443266d75e"
+    }
+  }
+}

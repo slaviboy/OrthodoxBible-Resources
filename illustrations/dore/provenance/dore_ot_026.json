@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_026",
+  "plate": 26,
+  "title": "Joseph Is Sold by His Brothers",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:026.Joseph Is Sold by His Brothers.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A026.Joseph_Is_Sold_by_His_Brothers.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/026.Joseph_Is_Sold_by_His_Brothers.jpg",
+  "originalSize": [
+    2330,
+    2909
+  ],
+  "originalSha1": "4efd05e6c3db79b116c66f80047a0a947174be6c",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/026.Joseph_Is_Sold_by_His_Brothers.jpg/1920px-026.Joseph_Is_Sold_by_His_Brothers.jpg",
+  "renditionSha256": "77d85f54b19d558e561448593ddf057ff9bc1c3df8e6bb15096bc8a3048f78ee",
+  "commonsUploaded": "2010-07-10T16:40:54Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_026.webp",
+      "width": 1080,
+      "height": 1348,
+      "sha256": "cbe6b41f1969152844bc51d1f2291f2807abf1d28f81055bd63f872d99895bb8"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_026.webp",
+      "width": 360,
+      "height": 449,
+      "sha256": "a80c35694c7b4f3985b806a3d5d0075c1dee04956fd4419532f16097ef3131db"
+    }
+  }
+}

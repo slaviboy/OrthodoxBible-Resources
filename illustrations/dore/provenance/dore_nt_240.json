@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_240",
+  "plate": 240,
+  "title": "The Last Judgment",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94132185).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894132185%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894132185%29.jpg",
+  "originalSize": [
+    4705,
+    6297
+  ],
+  "originalSha1": "5057ec15e57235d9eb92d4c3468639fc548ecd4f",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894132185%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894132185%29.jpg",
+  "renditionSha256": "8a3bcb6b5dd20b361c925c7bcc805d5afb884528961a7dca89da85d9a8bbbe1c",
+  "commonsUploaded": "2023-04-13T14:58:44Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/356/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    440,
+    840,
+    3184,
+    4240
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_240.webp",
+      "width": 1080,
+      "height": 1338,
+      "sha256": "d94dd85e6f11bb72474b4616cd11612d33699267bae07a89f41a25f0dc2967c6"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_240.webp",
+      "width": 360,
+      "height": 446,
+      "sha256": "5443b2b1ccc502d0cceeb146a3ac8744592721340652759c6a76368aef3b6943"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_075",
+  "plate": 75,
+  "title": "David Slays Goliath",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:071A.David Slays Goliath.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A071A.David_Slays_Goliath.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/00/071A.David_Slays_Goliath.jpg",
+  "originalSize": [
+    2314,
+    2908
+  ],
+  "originalSha1": "882f459f60f8799a49128168e7ca0a57dedc0fb9",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/071A.David_Slays_Goliath.jpg/1920px-071A.David_Slays_Goliath.jpg",
+  "renditionSha256": "222bf1b0840534c4353dda91746ad96c013f47618114ae2438cfb2d74de4e480",
+  "commonsUploaded": "2010-06-26T12:22:18Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_075.webp",
+      "width": 1080,
+      "height": 1357,
+      "sha256": "adb0b91ccce453e1b9f00de444d68cdcc04db6cb8a42374ba208624d76f41538"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_075.webp",
+      "width": 360,
+      "height": 452,
+      "sha256": "8f8bcea17c27d4a95f34376f798866119fef1868ab607b50dae85aba96f10b2c"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_143",
+  "plate": 143,
+  "title": "Daniel Confounds the Priests of Bel",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:135.Daniel Confounds the Priests of Bel.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A135.Daniel_Confounds_the_Priests_of_Bel.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cf/135.Daniel_Confounds_the_Priests_of_Bel.jpg",
+  "originalSize": [
+    2322,
+    2916
+  ],
+  "originalSha1": "31926373fb227958034c0466da28d8fc2a8bac0e",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/135.Daniel_Confounds_the_Priests_of_Bel.jpg/1920px-135.Daniel_Confounds_the_Priests_of_Bel.jpg",
+  "renditionSha256": "1df29732376662b678c1e094bef289fe6ecb88ffb54c8cb4c2cc6404c5b4600c",
+  "commonsUploaded": "2010-06-22T17:49:14Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_143.webp",
+      "width": 1080,
+      "height": 1356,
+      "sha256": "ec2045721c772e188dea2f88d53a729003a4761757c82191091e96cfc58e130a"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_143.webp",
+      "width": 360,
+      "height": 452,
+      "sha256": "3600aa92c4af502b46e3151315deef6f8a53e0b32a323884cfd79c85555d5a3c"
+    }
+  }
+}

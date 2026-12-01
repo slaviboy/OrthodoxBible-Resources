@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_164",
+  "plate": 164,
+  "title": "The Flight into Egypt",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94130811).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894130811%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/28/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894130811%29.jpg",
+  "originalSize": [
+    4645,
+    6246
+  ],
+  "originalSha1": "a2acbe94e26a8a07d86cdac52dbffd5c27250036",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894130811%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894130811%29.jpg",
+  "renditionSha256": "7aea33daae7e68a6f35f77dcfb7ffdb6ae57b5500dfc15f8171dcb645b4e62bb",
+  "commonsUploaded": "2023-04-13T14:16:16Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/14/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    384,
+    800,
+    3144,
+    4200
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_164.webp",
+      "width": 1080,
+      "height": 1330,
+      "sha256": "36c322f60b985a0beef5dff4572fd7ea4f3b6f1636f36914b9291ec333444256"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_164.webp",
+      "width": 360,
+      "height": 443,
+      "sha256": "f3dfd7b90b7398a9598231b50c8056a52ec78b0216e52f4181ba537b6e065162"
+    }
+  }
+}

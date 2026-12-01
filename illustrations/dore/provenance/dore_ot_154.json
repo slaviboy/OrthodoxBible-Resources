@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_154",
+  "plate": 154,
+  "title": "Jonathan Destroys the Temple of Dagon",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:146.Jonathan Destroys the Temple of Dagon.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A146.Jonathan_Destroys_the_Temple_of_Dagon.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a5/146.Jonathan_Destroys_the_Temple_of_Dagon.jpg",
+  "originalSize": [
+    2301,
+    2904
+  ],
+  "originalSha1": "462a9023e9fc0ea827884de46dbe96778f9590b4",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/146.Jonathan_Destroys_the_Temple_of_Dagon.jpg/1920px-146.Jonathan_Destroys_the_Temple_of_Dagon.jpg",
+  "renditionSha256": "b01c6ad7e77640b57b7bf5bfd8b211189c12da7e33a2b363e0eda9cd7a918f73",
+  "commonsUploaded": "2010-06-22T13:32:13Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_154.webp",
+      "width": 1080,
+      "height": 1363,
+      "sha256": "3cd8d41c5623c15b3794907782a5835a77114b5872bb8b92cb0f4bed7355187c"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_154.webp",
+      "width": 360,
+      "height": 454,
+      "sha256": "17219c10eafda2af09e86b28c4ac62010459dc72c4409918708dd2301e10220b"
+    }
+  }
+}

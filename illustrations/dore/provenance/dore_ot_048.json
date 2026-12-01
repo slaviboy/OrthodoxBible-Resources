@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_048",
+  "plate": 48,
+  "title": "The Walls of Jericho Fall Down",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:046.The Walls of Jericho Fall Down.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A046.The_Walls_of_Jericho_Fall_Down.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ed/046.The_Walls_of_Jericho_Fall_Down.jpg",
+  "originalSize": [
+    2308,
+    2910
+  ],
+  "originalSha1": "185a72d05bfaad624d7c02aa5bfea93bdde39da3",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/046.The_Walls_of_Jericho_Fall_Down.jpg/1920px-046.The_Walls_of_Jericho_Fall_Down.jpg",
+  "renditionSha256": "9d50b394e6c735851d0b044c0a6c0549d4737a728727beb1aee63f83e35e0f78",
+  "commonsUploaded": "2010-07-10T14:24:03Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_048.webp",
+      "width": 1080,
+      "height": 1362,
+      "sha256": "157cbae90557755da3f85ac312d8ebbd860b68eb913a1a29b5ccd357696112e7"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_048.webp",
+      "width": 360,
+      "height": 454,
+      "sha256": "cbc77a32a153cea99f9f05d7b20df4bc8d8ce3a3a5c4833dd277822aca5f0d47"
+    }
+  }
+}

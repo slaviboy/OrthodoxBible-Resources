@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_042",
+  "plate": 42,
+  "title": "Moses Breaks the Tables of the Law",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:041A.Moses Breaks the Tables of the Law.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A041A.Moses_Breaks_the_Tables_of_the_Law.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/54/041A.Moses_Breaks_the_Tables_of_the_Law.jpg",
+  "originalSize": [
+    2334,
+    2931
+  ],
+  "originalSha1": "732ec38080b323c7f4af03896287bd7effda9695",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/041A.Moses_Breaks_the_Tables_of_the_Law.jpg/1920px-041A.Moses_Breaks_the_Tables_of_the_Law.jpg",
+  "renditionSha256": "0c5d96705776881d88282b979b82524b4fe58d1dcf8bd3c8aebfdf1fd15a6a25",
+  "commonsUploaded": "2010-07-10T12:51:09Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_042.webp",
+      "width": 1080,
+      "height": 1356,
+      "sha256": "69a631640d54f9ae42b45f60addbaff9e10e3c46c2e6bfd445434fabc425504c"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_042.webp",
+      "width": 360,
+      "height": 452,
+      "sha256": "db9852164d5bd0a39055d673b270a0aba26a69b2391c58e3c1334137fff96e3e"
+    }
+  }
+}

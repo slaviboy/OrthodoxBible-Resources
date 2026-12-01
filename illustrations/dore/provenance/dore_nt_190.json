@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_190",
+  "plate": 190,
+  "title": "The Good Samaritan",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94131438).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131438%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131438%29.jpg",
+  "originalSize": [
+    4705,
+    6311
+  ],
+  "originalSha1": "5d75ed7078148ba7a404f261badaa2199fc4b32a",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131438%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131438%29.jpg",
+  "renditionSha256": "b5fb2e8a418c6972a4e4a44f2315e8e5a3f86f9e45b1b865d1790f6c118c8077",
+  "commonsUploaded": "2023-04-13T14:37:41Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/176/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    440,
+    720,
+    3064,
+    4072
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_190.webp",
+      "width": 1080,
+      "height": 1380,
+      "sha256": "159e4ba4a68948e3719bbfcf53f4a21de7cae2b103d4cf0f211f00c32e20504f"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_190.webp",
+      "width": 360,
+      "height": 460,
+      "sha256": "67539c28170c0db40e22d0bca93bde17f840a16d540d3bd587d72d0508742ee3"
+    }
+  }
+}

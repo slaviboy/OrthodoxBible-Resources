@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_148",
+  "plate": 148,
+  "title": "Zechariah's Vision of Four Chariots",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:140.Zechariah's Vision of Four Chariots.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A140.Zechariah%27s_Vision_of_Four_Chariots.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5d/140.Zechariah%27s_Vision_of_Four_Chariots.jpg",
+  "originalSize": [
+    2304,
+    2898
+  ],
+  "originalSha1": "d2ecb2eb1f28f6c900871fe793eb7dbe94be2dc2",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/140.Zechariah%27s_Vision_of_Four_Chariots.jpg/1920px-140.Zechariah%27s_Vision_of_Four_Chariots.jpg",
+  "renditionSha256": "824925c5df7104a06e0240cea7ff0d797502d6df903296d384d3912d780c80ad",
+  "commonsUploaded": "2010-06-22T13:40:44Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_148.webp",
+      "width": 1080,
+      "height": 1358,
+      "sha256": "8a69ea2acd5188f5efcd8d9a9deb78aea538458cf7e7d0b3047de2074c73d05c"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_148.webp",
+      "width": 360,
+      "height": 453,
+      "sha256": "020871ab32a303e4209b95eb04916b9eb6c1d1e528c3ceff036504eb7d92d022"
+    }
+  }
+}

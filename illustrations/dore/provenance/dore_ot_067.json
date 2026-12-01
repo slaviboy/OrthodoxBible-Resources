@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_067",
+  "plate": 67,
+  "title": "A Levite Finds a Woman's Corpse",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:065.A Levite Finds a Woman's Corpse.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A065.A_Levite_Finds_a_Woman%27s_Corpse.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ee/065.A_Levite_Finds_a_Woman%27s_Corpse.jpg",
+  "originalSize": [
+    2301,
+    2920
+  ],
+  "originalSha1": "794879180d19425f44216849d607c49b02f9ad5c",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/065.A_Levite_Finds_a_Woman%27s_Corpse.jpg/1920px-065.A_Levite_Finds_a_Woman%27s_Corpse.jpg",
+  "renditionSha256": "ac30544591139d2df665b8e692b0fe51c1e275029a0e8325bfdd304d64eac162",
+  "commonsUploaded": "2010-07-10T08:39:58Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_067.webp",
+      "width": 1080,
+      "height": 1371,
+      "sha256": "0bd5ffb57b7ed3f12282b37b106445742bad0788d4b933ebe915104d5215286e"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_067.webp",
+      "width": 360,
+      "height": 457,
+      "sha256": "2047b936343a08f5d61ca1841cd6e0ba45c41c03037ffe50f347c7580ffb92bd"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_082",
+  "plate": 82,
+  "title": "Jabesh-Gileadites Recover the Bodies of Saul and His Sons",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:077.Jabesh-Gileadites Recover the Bodies of Saul and His Sons.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A077.Jabesh-Gileadites_Recover_the_Bodies_of_Saul_and_His_Sons.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d5/077.Jabesh-Gileadites_Recover_the_Bodies_of_Saul_and_His_Sons.jpg",
+  "originalSize": [
+    2341,
+    2921
+  ],
+  "originalSha1": "df7dc92e0cfa66f0acc584471bdadd092f6575d6",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/077.Jabesh-Gileadites_Recover_the_Bodies_of_Saul_and_His_Sons.jpg/1920px-077.Jabesh-Gileadites_Recover_the_Bodies_of_Saul_and_His_Sons.jpg",
+  "renditionSha256": "ed305382653a594b2dcf4a9f53f321e7e2e91b5204cb09e7471d5d24531a8cfc",
+  "commonsUploaded": "2010-06-26T12:44:38Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_082.webp",
+      "width": 1080,
+      "height": 1348,
+      "sha256": "92ed68d339e41500f843ac0ebcf3b9388e7b7ea722f04517b272e6a19663510f"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_082.webp",
+      "width": 360,
+      "height": 449,
+      "sha256": "f85eb522a6535527b8e772d73b542fc9331c9d9e131e5517c60ba62f494719c5"
+    }
+  }
+}

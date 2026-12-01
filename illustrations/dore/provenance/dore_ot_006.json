@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_006",
+  "plate": 6,
+  "title": "The World Is Destroyed by Water",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:006.The World Is Destroyed by Water.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A006.The_World_Is_Destroyed_by_Water.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f0/006.The_World_Is_Destroyed_by_Water.jpg",
+  "originalSize": [
+    2328,
+    2920
+  ],
+  "originalSha1": "dfee68562be6db3dfc69ff792291d34524e923fc",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/006.The_World_Is_Destroyed_by_Water.jpg/1920px-006.The_World_Is_Destroyed_by_Water.jpg",
+  "renditionSha256": "0484d20ba1939ef3c958902c26c276a3e07edb19c719faafd8808eafcf7d5014",
+  "commonsUploaded": "2010-07-11T08:34:12Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_006.webp",
+      "width": 1080,
+      "height": 1355,
+      "sha256": "a884f51a6087d26ac66582ead1c2307d8f4204f71087359954cad3f4289c68dd"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_006.webp",
+      "width": 360,
+      "height": 452,
+      "sha256": "b49f69fc71d58cc237de680af555cd874b99fc9632a7d86055218d301c7ac363"
+    }
+  }
+}

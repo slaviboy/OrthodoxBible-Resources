@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_239",
+  "plate": 239,
+  "title": "Babylon Has Fallen",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94132175).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894132175%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/33/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894132175%29.jpg",
+  "originalSize": [
+    4705,
+    6297
+  ],
+  "originalSha1": "c8a09e2861260cfe977785ec24278998be23b52d",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894132175%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894132175%29.jpg",
+  "renditionSha256": "11807a236ff324371783d6b46118ab50da32fddda636e9f4a9d0401174b1469d",
+  "commonsUploaded": "2023-04-13T14:58:20Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/352/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    408,
+    832,
+    3152,
+    4224
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_239.webp",
+      "width": 1080,
+      "height": 1335,
+      "sha256": "e12bd3e8da145bc4429a37b591027ea98933cf197525ac6a922425f991b0e05b"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_239.webp",
+      "width": 360,
+      "height": 445,
+      "sha256": "9c42e745bc0551ac58383240b915987a1122ff71ad1a3c428cb0dc9f6305f32e"
+    }
+  }
+}

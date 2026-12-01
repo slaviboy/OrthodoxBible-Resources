@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_069",
+  "plate": 69,
+  "title": "The Benjaminites Take the Virgins of Jabesh-gilead",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:067.The Benjaminites Take the Virgins of Jabesh-gilead.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A067.The_Benjaminites_Take_the_Virgins_of_Jabesh-gilead.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/067.The_Benjaminites_Take_the_Virgins_of_Jabesh-gilead.jpg",
+  "originalSize": [
+    2303,
+    2928
+  ],
+  "originalSha1": "142bdf3ada0c062e8ecf2bf9c0d3e135d051da3d",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/067.The_Benjaminites_Take_the_Virgins_of_Jabesh-gilead.jpg/1920px-067.The_Benjaminites_Take_the_Virgins_of_Jabesh-gilead.jpg",
+  "renditionSha256": "a877ce3a76478c0a46dd0b4e9cb47c44fde2783c2956d655ce3bc00bc83b2a2f",
+  "commonsUploaded": "2010-07-10T08:45:38Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_069.webp",
+      "width": 1080,
+      "height": 1373,
+      "sha256": "67f4ae8d5151c8a54fd1eaee5ae522b6f8e9c3958576bda79bd3e66d09fb324f"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_069.webp",
+      "width": 360,
+      "height": 458,
+      "sha256": "0231bae256be3f5d55b5037776b0e052473e05c66b7e507012a572cb8080afcc"
+    }
+  }
+}

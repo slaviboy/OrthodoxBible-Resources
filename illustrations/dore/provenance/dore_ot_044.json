@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_044",
+  "plate": 44,
+  "title": "The Bronze Serpent",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:042.The Bronze Serpent.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A042.The_Bronze_Serpent.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6f/042.The_Bronze_Serpent.jpg",
+  "originalSize": [
+    2297,
+    2904
+  ],
+  "originalSha1": "8e784cd5c1feef2dde54288e9b0b4dbba0cac10f",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/042.The_Bronze_Serpent.jpg/1920px-042.The_Bronze_Serpent.jpg",
+  "renditionSha256": "660705b19795f8ae049ddf4cff07e2273b76481b2e4024fa19d07272a97a6495",
+  "commonsUploaded": "2010-07-10T12:59:39Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_044.webp",
+      "width": 1080,
+      "height": 1365,
+      "sha256": "327239486118b601122e21228955752c9513ca1a6369e1a531d52e65d9e3c1e9"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_044.webp",
+      "width": 360,
+      "height": 455,
+      "sha256": "478a2f2f05906c8bd3c4063f8810fa7b0f5d383b57f5f3289e58ff971b330ec1"
+    }
+  }
+}

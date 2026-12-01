@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_138",
+  "plate": 138,
+  "title": "Daniel Interprets the Writing on the Wall",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:130.Daniel Interprets the Writing on the Wall.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A130.Daniel_Interprets_the_Writing_on_the_Wall.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/70/130.Daniel_Interprets_the_Writing_on_the_Wall.jpg",
+  "originalSize": [
+    2345,
+    2937
+  ],
+  "originalSha1": "0e8ccd405b857521f4a4c3a949a3aa73fff66939",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/130.Daniel_Interprets_the_Writing_on_the_Wall.jpg/1920px-130.Daniel_Interprets_the_Writing_on_the_Wall.jpg",
+  "renditionSha256": "6b8cdf2148f79d18ffcc9578f11ffda0fc0d34cd5392c0d9d27e88d4f6ca40aa",
+  "commonsUploaded": "2010-06-22T18:00:18Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible, Etnografiska museet: 0964.d.0360",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_138.webp",
+      "width": 1080,
+      "height": 1353,
+      "sha256": "5de480a848096d3430ac5c4d960d113637eb3b654c9e5bf4ea1ae38b22227296"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_138.webp",
+      "width": 360,
+      "height": 451,
+      "sha256": "0f7138aac0a7f60092789c699fc044000ed7e1896f7b6f33f8345cd09a5c0758"
+    }
+  }
+}

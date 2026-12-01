@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_194",
+  "plate": 194,
+  "title": "The Prodigal Son in the Arms of His Father",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94131503).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131503%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131503%29.jpg",
+  "originalSize": [
+    4705,
+    6311
+  ],
+  "originalSha1": "a02f5dcf393a6e9dd2c5a37b10f3889468376813",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131503%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131503%29.jpg",
+  "renditionSha256": "9eeb96d2c64450042d999653a44c5e89a0995bc62c3e179faa6540df73a661cc",
+  "commonsUploaded": "2023-04-13T14:39:38Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/194/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    376,
+    696,
+    3112,
+    4040
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_194.webp",
+      "width": 1080,
+      "height": 1320,
+      "sha256": "43d84e4d8002faf56f3d56b43ccaeee4889dec915059df69e9c73205ab892c08"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_194.webp",
+      "width": 360,
+      "height": 440,
+      "sha256": "bcf207b090ac92ab4d2f07209384e479715fe85ffd293ba8a34b0a6f05f6a54f"
+    }
+  }
+}

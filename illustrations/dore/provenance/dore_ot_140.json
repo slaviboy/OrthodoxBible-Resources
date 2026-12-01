@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_140",
+  "plate": 140,
+  "title": "Daniel's Vision of the Four Beasts",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:132.Daniel's Vision of the Four Beasts.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A132.Daniel%27s_Vision_of_the_Four_Beasts.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/132.Daniel%27s_Vision_of_the_Four_Beasts.jpg",
+  "originalSize": [
+    2593,
+    2049
+  ],
+  "originalSha1": "10f86d3e182a5dfb510ae2f4cbeb70efc39019ce",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/132.Daniel%27s_Vision_of_the_Four_Beasts.jpg/1920px-132.Daniel%27s_Vision_of_the_Four_Beasts.jpg",
+  "renditionSha256": "115ac7d471dbea4368db2ffa27586ef2ec26f5300524f9848632555a688563da",
+  "commonsUploaded": "2010-06-22T18:14:08Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible, Etnografiska museet: 0964.d.0362",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_140.webp",
+      "width": 1080,
+      "height": 853,
+      "sha256": "6e8212a1aed5bd105606a06b93a8b70609c83985bb31a94a0024fd95cc28da85"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_140.webp",
+      "width": 360,
+      "height": 284,
+      "sha256": "1f90f45df04c9d9296c8ac2c736b1a9600fc1c67f01d7311ca54f3e1876c07c3"
+    }
+  }
+}

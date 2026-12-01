@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_166",
+  "plate": 166,
+  "title": "Jesus with the Doctors",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94131368).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131368%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/73/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131368%29.jpg",
+  "originalSize": [
+    4705,
+    6311
+  ],
+  "originalSha1": "c693879e249afb61feec7282253b81efff125b23",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131368%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131368%29.jpg",
+  "renditionSha256": "35950fbe0d383e6e94edb1e9f3ac0bae69ca4337eb28d42bc26c423d928e1181",
+  "commonsUploaded": "2023-04-13T14:34:18Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/148/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    352,
+    752,
+    3112,
+    4120
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_166.webp",
+      "width": 1080,
+      "height": 1318,
+      "sha256": "07d37f6b27a58fc92738df7fe408a67d5ecbe89d35fcad579088880f80d8793b"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_166.webp",
+      "width": 360,
+      "height": 439,
+      "sha256": "759bbffbd9889c40f3e6f6b133bfbe7033540326436c68b6f23bb519842d9121"
+    }
+  }
+}

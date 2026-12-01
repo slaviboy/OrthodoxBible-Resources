@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_079",
+  "plate": 79,
+  "title": "David Shows Saul How He Spared His Life",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:074.David Shows Saul How He Spared His Life.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A074.David_Shows_Saul_How_He_Spared_His_Life.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/62/074.David_Shows_Saul_How_He_Spared_His_Life.jpg",
+  "originalSize": [
+    2316,
+    2892
+  ],
+  "originalSha1": "62586306da5e72e5365343d1b5002374bacd88bd",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/074.David_Shows_Saul_How_He_Spared_His_Life.jpg/1920px-074.David_Shows_Saul_How_He_Spared_His_Life.jpg",
+  "renditionSha256": "c1e48614e45304b99a5862fffbb9ab33409f3dbc6dd6b04b19ec96cedd415f9b",
+  "commonsUploaded": "2010-06-26T12:36:09Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_079.webp",
+      "width": 1080,
+      "height": 1349,
+      "sha256": "b9c047c2025c2f36c015593a802c8015848e6bfb0724e8076824577c7b24c1fc"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_079.webp",
+      "width": 360,
+      "height": 450,
+      "sha256": "05049fd2cc211b8d7b1582d53622332973e1700b875c0467eead3ab4fc3ee99e"
+    }
+  }
+}

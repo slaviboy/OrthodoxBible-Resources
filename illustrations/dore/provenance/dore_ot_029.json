@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_029",
+  "plate": 29,
+  "title": "Jacob Goes to Egypt",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:029.Jacob Goes to Egypt.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A029.Jacob_Goes_to_Egypt.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/98/029.Jacob_Goes_to_Egypt.jpg",
+  "originalSize": [
+    2226,
+    2869
+  ],
+  "originalSha1": "607799f1bf632e369232d3aa70b9f203b25c338d",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/029.Jacob_Goes_to_Egypt.jpg/1920px-029.Jacob_Goes_to_Egypt.jpg",
+  "renditionSha256": "a0d4138f653a2f8d396ecd167bcde4e43903786e0f1e9e73b1beab6651af1254",
+  "commonsUploaded": "2010-07-10T16:48:31Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_029.webp",
+      "width": 1080,
+      "height": 1392,
+      "sha256": "dd7ac847e4054cdccfd7b53e80f5282c06a32a89e45a4bdebe55187edf230115"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_029.webp",
+      "width": 360,
+      "height": 464,
+      "sha256": "2bbe17920668cfbfd2798ee8a76412a943d840088f1945c36af7c036b58da22b"
+    }
+  }
+}

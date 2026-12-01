@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_114",
+  "plate": 114,
+  "title": "Ezra Kneels in Prayer",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:107.Ezra Kneels in Prayer.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A107.Ezra_Kneels_in_Prayer.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bf/107.Ezra_Kneels_in_Prayer.jpg",
+  "originalSize": [
+    2277,
+    2892
+  ],
+  "originalSha1": "18a66fab13cf9eca8c71e480f7ad1dbe392f069f",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/107.Ezra_Kneels_in_Prayer.jpg/1920px-107.Ezra_Kneels_in_Prayer.jpg",
+  "renditionSha256": "adf3f96233eb2a24f1a6141f34797cd888da1dae078068c0cf9f2ce9bc76d39b",
+  "commonsUploaded": "2010-06-24T13:57:22Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_114.webp",
+      "width": 1080,
+      "height": 1372,
+      "sha256": "86878b8448e68b9c61853e94b472da85366a0ab942afdc59f89f8459adbe440d"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_114.webp",
+      "width": 360,
+      "height": 457,
+      "sha256": "9dd2f400a42afd949819c037b9751aee683906b5aad3afb4ab3c4c951af157ee"
+    }
+  }
+}

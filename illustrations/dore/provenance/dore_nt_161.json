@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_161",
+  "plate": 161,
+  "title": "The Annunciation",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94131349).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131349%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/41/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131349%29.jpg",
+  "originalSize": [
+    4705,
+    6311
+  ],
+  "originalSha1": "217e48cc78cd9955a25b3ea10882beaa29e5589a",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131349%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131349%29.jpg",
+  "renditionSha256": "3a3ffcc79285e3776be0a72d81662077e4273319341877dfa571f9a5a333bd71",
+  "commonsUploaded": "2023-04-13T14:33:04Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/140/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    392,
+    792,
+    3120,
+    4152
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_161.webp",
+      "width": 1080,
+      "height": 1330,
+      "sha256": "15bf0b6564818f62df53fc0d55d4ba2d35b695b15730bf14a51481cafa46404d"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_161.webp",
+      "width": 360,
+      "height": 443,
+      "sha256": "504116acc6bcc01456f2bc4a295490f3c0dbf22616000abb4cd8ae23f4fad8d1"
+    }
+  }
+}

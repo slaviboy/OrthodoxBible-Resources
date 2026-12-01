@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_123",
+  "plate": 123,
+  "title": "The Triumph of Mordecai",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:116.The Triumph of Mordecai.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A116.The_Triumph_of_Mordecai.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/89/116.The_Triumph_of_Mordecai.jpg",
+  "originalSize": [
+    2310,
+    2911
+  ],
+  "originalSha1": "f495edbef160eefce4e4da0b10b0e42f45a30ede",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/116.The_Triumph_of_Mordecai.jpg/1920px-116.The_Triumph_of_Mordecai.jpg",
+  "renditionSha256": "2edd443a774f8a414c3f26f8f86023cb57241ecf4d9efc5c99fe0ac404de0854",
+  "commonsUploaded": "2010-06-23T13:32:05Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_123.webp",
+      "width": 1080,
+      "height": 1361,
+      "sha256": "1fbd76f060ffa4ad500a9f7f42793addb26eadff2cabb09d82f0ea74f79c120d"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_123.webp",
+      "width": 360,
+      "height": 454,
+      "sha256": "81d22eabd4ec6997228a9db71290bb54aa05735f87221dd0c8270375c7cf1ba0"
+    }
+  }
+}

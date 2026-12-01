@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_210",
+  "plate": 210,
+  "title": "Jesus Is Presented to the People",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94131721).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131721%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131721%29.jpg",
+  "originalSize": [
+    4640,
+    6303
+  ],
+  "originalSha1": "8938cea0e1447f7f7a696bf4b382042020deb922",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131721%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131721%29.jpg",
+  "renditionSha256": "76b1d0ba0c16d00c2fb2c3cde44f89bf512169f0b167fa98bc4ca4f1c527487d",
+  "commonsUploaded": "2023-04-13T14:47:55Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/258/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    320,
+    768,
+    3112,
+    4224
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_210.webp",
+      "width": 1080,
+      "height": 1337,
+      "sha256": "86f84b7519d41ff75b95f662f6f9acb30912b0c7b07695f2731de0ec1a2a9574"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_210.webp",
+      "width": 360,
+      "height": 446,
+      "sha256": "0ee2ce56bd50dbaa71be672ad06bb770f638cf7ddbf97f6ebd1642caa6622314"
+    }
+  }
+}

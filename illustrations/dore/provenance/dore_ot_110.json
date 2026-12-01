@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_110",
+  "plate": 110,
+  "title": "The Ammonite and Moabite Armies Are Destroyed",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:103.The Ammonite and Moabite Armies Are Destroyed.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A103.The_Ammonite_and_Moabite_Armies_Are_Destroyed.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/103.The_Ammonite_and_Moabite_Armies_Are_Destroyed.jpg",
+  "originalSize": [
+    2287,
+    2857
+  ],
+  "originalSha1": "5950ed0d5ceb7e79fa7830c3c643d50a83424030",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/103.The_Ammonite_and_Moabite_Armies_Are_Destroyed.jpg/1920px-103.The_Ammonite_and_Moabite_Armies_Are_Destroyed.jpg",
+  "renditionSha256": "900f49075ef6ede5cbc8157663d8de0472663967df5afb1c535c47308798b32c",
+  "commonsUploaded": "2010-06-24T19:00:43Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_110.webp",
+      "width": 1080,
+      "height": 1349,
+      "sha256": "0959d2404acc443403acc74cc1d9daa63421a50575a0a4f295f741157e52ef03"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_110.webp",
+      "width": 360,
+      "height": 450,
+      "sha256": "cdda419279d79528fb3b834f1344d3b302cb10f550b027eaa1de781aa677cf60"
+    }
+  }
+}

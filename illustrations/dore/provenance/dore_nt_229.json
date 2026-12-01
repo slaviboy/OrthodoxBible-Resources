@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_229",
+  "plate": 229,
+  "title": "The Conversion of Saul",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94131911).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131911%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131911%29.jpg",
+  "originalSize": [
+    4705,
+    6297
+  ],
+  "originalSha1": "f60e8d3267c03a7b02646bbe64dca9d6e2f303b4",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131911%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131911%29.jpg",
+  "renditionSha256": "0c3a54f32474f6d4fdd0053aa00dc8fa17e6d23b101bdac7ea68fa9776dd0262",
+  "commonsUploaded": "2023-04-13T14:53:23Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/306/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    368,
+    824,
+    3104,
+    4200
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_229.webp",
+      "width": 1080,
+      "height": 1333,
+      "sha256": "a4db45a3b8386323c45a1eec25e2f0b3d607c18492e04135d249be3c53c7d058"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_229.webp",
+      "width": 360,
+      "height": 444,
+      "sha256": "fdb5b2c0722551d6a20eadf73816aefc8c77494f45521a8ee5c35a9e5b872de6"
+    }
+  }
+}

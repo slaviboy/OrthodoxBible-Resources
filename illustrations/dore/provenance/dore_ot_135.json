@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_135",
+  "plate": 135,
+  "title": "Ezekiel’s Vision of the Valley of Dry Bones",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:127.Ezekiel’s Vision of the Valley of Dry Bones.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A127.Ezekiel%E2%80%99s_Vision_of_the_Valley_of_Dry_Bones.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ef/127.Ezekiel%E2%80%99s_Vision_of_the_Valley_of_Dry_Bones.jpg",
+  "originalSize": [
+    2345,
+    2895
+  ],
+  "originalSha1": "d6810af31515a51a6b2cd734669ac6bb10b744c1",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/127.Ezekiel%E2%80%99s_Vision_of_the_Valley_of_Dry_Bones.jpg/1920px-127.Ezekiel%E2%80%99s_Vision_of_the_Valley_of_Dry_Bones.jpg",
+  "renditionSha256": "ea67fb0eae87a50c6832ee76afacf1158f3ed1940ba4a21a8718ca10f0584223",
+  "commonsUploaded": "2010-06-23T13:16:46Z",
+  "license": "Public domain",
+  "credit": "Doré, Gustave (1866) The Bible - With illustrations by Gustave Doré , Paris, London, New York: Cassell &amp; Co. OCLC : 557492693 .",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_135.webp",
+      "width": 1080,
+      "height": 1333,
+      "sha256": "bd6eddf2a56fccac51573290075c7e1c356ac54a0b641a38d63557d3c9e85c49"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_135.webp",
+      "width": 360,
+      "height": 444,
+      "sha256": "b9882659e51cbb75f21b2be8c502d12a0ecb22a87e80b41ebc54b52cfa31eb71"
+    }
+  }
+}

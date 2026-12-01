@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_212",
+  "plate": 212,
+  "title": "Jesus Arrives at Calvary",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94131731).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131731%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131731%29.jpg",
+  "originalSize": [
+    6288,
+    4640
+  ],
+  "originalSha1": "ac719e6723db016e76d53b56c588f3f59045ea55",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131731%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131731%29.jpg",
+  "renditionSha256": "08ae941b57df890383a159554d748f4af9cb8f7c70c5eb1463a63eb77ba3e307",
+  "commonsUploaded": "2026-01-27T13:00:27Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/262/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    624,
+    320,
+    3112,
+    2320
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_212.webp",
+      "width": 1080,
+      "height": 868,
+      "sha256": "1607f2671683249f75889820cefa9187bdf36e05d3688f860a2f3e726e6fb645"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_212.webp",
+      "width": 360,
+      "height": 289,
+      "sha256": "773f93a2116222d250defe013dd089cb4d95aca0ed9dc3cc89cd0239be910403"
+    }
+  }
+}

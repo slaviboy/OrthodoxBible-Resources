@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_001",
+  "plate": 1,
+  "title": "The Creation of Light",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:001.The Creation of Light.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A001.The_Creation_of_Light.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d2/001.The_Creation_of_Light.jpg",
+  "originalSize": [
+    2317,
+    2920
+  ],
+  "originalSha1": "62c27eb540817e9ea1fdf012937a2ecccd5807f3",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/001.The_Creation_of_Light.jpg/1920px-001.The_Creation_of_Light.jpg",
+  "renditionSha256": "a40c2d6bc729b5fb6c66a1c06595f1be296e28351f31c7182b2cd471558f03fb",
+  "commonsUploaded": "2010-07-11T08:17:57Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_001.webp",
+      "width": 1080,
+      "height": 1361,
+      "sha256": "83c7ea98dc313dcb485aacf1279311a22e4d940d9f9995fe4b4d8c174f3f1f8e"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_001.webp",
+      "width": 360,
+      "height": 454,
+      "sha256": "a87ac44e54ddace1de66247834b9a8d9a2d9286a482ccccd61f266bee02cc8b5"
+    }
+  }
+}

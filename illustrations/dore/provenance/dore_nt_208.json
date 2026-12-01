@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_208",
+  "plate": 208,
+  "title": "Jesus Is Crowned with Thorns",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94131707).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131707%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131707%29.jpg",
+  "originalSize": [
+    4705,
+    6311
+  ],
+  "originalSha1": "2879901a83a92af733836f30a505630b85f08e1a",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131707%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131707%29.jpg",
+  "renditionSha256": "46ea6de2c59950a9cbc51c6549743dd40c063609f487637e066cdc1af6fd2410",
+  "commonsUploaded": "2023-04-13T14:47:12Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/252/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    344,
+    888,
+    3080,
+    4248
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_208.webp",
+      "width": 1080,
+      "height": 1326,
+      "sha256": "e3b9f8579a032aee8f8684723319ccda48c632261123cc389a4b180c9b2364bf"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_208.webp",
+      "width": 360,
+      "height": 442,
+      "sha256": "d8736f5f85244bd7c4ac5f4c5c6e89c1710a210a7a577943b2d2785f1b33afa5"
+    }
+  }
+}

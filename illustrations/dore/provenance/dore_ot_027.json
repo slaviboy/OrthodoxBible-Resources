@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_027",
+  "plate": 27,
+  "title": "Joseph Interprets Pharaoh's Dream",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:027.Joseph Interprets Pharaoh's Dream.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A027.Joseph_Interprets_Pharaoh%27s_Dream.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c5/027.Joseph_Interprets_Pharaoh%27s_Dream.jpg",
+  "originalSize": [
+    2324,
+    2903
+  ],
+  "originalSha1": "23bbfa020405051cf65bf6631c84925aa715f0ff",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/027.Joseph_Interprets_Pharaoh%27s_Dream.jpg/1920px-027.Joseph_Interprets_Pharaoh%27s_Dream.jpg",
+  "renditionSha256": "767962a4e2f5cf2a3944da95946749e55bf3ab4379ad3c868deaa5895ac3aa53",
+  "commonsUploaded": "2010-07-10T16:43:34Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_027.webp",
+      "width": 1080,
+      "height": 1349,
+      "sha256": "c37445e12420fb7a7f8559b50120641373171f8a1bc330d04d3396466600bbd7"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_027.webp",
+      "width": 360,
+      "height": 450,
+      "sha256": "44574a3586b27f10910f7565cee226e1a2042271d552fb8c79b10a3c8536f0d2"
+    }
+  }
+}

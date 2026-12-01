@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_128",
+  "plate": 128,
+  "title": "Isaiah's Vision of the Destruction of Babylon",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:121.Isaiah's Vision of the Destruction of Babylon.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A121.Isaiah%27s_Vision_of_the_Destruction_of_Babylon.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/121.Isaiah%27s_Vision_of_the_Destruction_of_Babylon.jpg",
+  "originalSize": [
+    2662,
+    2081
+  ],
+  "originalSha1": "2fffd476cdf9687f08b8aeb43d87499e402c0f7c",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/121.Isaiah%27s_Vision_of_the_Destruction_of_Babylon.jpg/1920px-121.Isaiah%27s_Vision_of_the_Destruction_of_Babylon.jpg",
+  "renditionSha256": "9a08358dd16f0575209c8ab5d57a316187949935df917645d1a3af6f36555722",
+  "commonsUploaded": "2010-06-23T13:07:30Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_128.webp",
+      "width": 1080,
+      "height": 844,
+      "sha256": "81dbadb7921d59f5d3688b3f572e934b2a2d9974d077a54405d34d14e0c61d87"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_128.webp",
+      "width": 360,
+      "height": 281,
+      "sha256": "260bf23e3b71a4fcf1a4896f87275c46f6e3437dadfe141897c1fb80f0b4411e"
+    }
+  }
+}

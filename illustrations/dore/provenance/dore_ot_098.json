@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_098",
+  "plate": 98,
+  "title": "The Death of Ahab",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:093.The Death of Ahab.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A093.The_Death_of_Ahab.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/52/093.The_Death_of_Ahab.jpg",
+  "originalSize": [
+    2305,
+    2902
+  ],
+  "originalSha1": "176ba279d317e7bd33d91ce60344525c4ed44248",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/093.The_Death_of_Ahab.jpg/1920px-093.The_Death_of_Ahab.jpg",
+  "renditionSha256": "8486950fe1e8a2d87bd28b7b871f8fd5aa5e5b2da9f4bbe3985bdaa239d9e9e3",
+  "commonsUploaded": "2010-06-25T12:53:28Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_098.webp",
+      "width": 1080,
+      "height": 1360,
+      "sha256": "e7962fa10de0e312b08cd197cd0feda64b4c426bff156fe6b827250c5f8ab190"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_098.webp",
+      "width": 360,
+      "height": 453,
+      "sha256": "45f55b4d70e48b664afb7b0595c9fb16e518dbb62d49f02e97bd8c3eda175ac8"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_155",
+  "plate": 155,
+  "title": "Heliodorus Is Cast Down",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:147.Heliodorus Is Cast Down.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A147.Heliodorus_Is_Cast_Down.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/147.Heliodorus_Is_Cast_Down.jpg",
+  "originalSize": [
+    2334,
+    2922
+  ],
+  "originalSha1": "e235f272d9eabe09e8f5b047b484d8d64f10190e",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/147.Heliodorus_Is_Cast_Down.jpg/1920px-147.Heliodorus_Is_Cast_Down.jpg",
+  "renditionSha256": "c4dc295a36b957c35366b27969a1b708cd13ba88bee0d0b333a3ea09da21fc63",
+  "commonsUploaded": "2013-01-21T01:30:58Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_155.webp",
+      "width": 1080,
+      "height": 1352,
+      "sha256": "1cfed96f3eb392dfcbf38454e1668415c99cf23970f320e602e8341fedd00890"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_155.webp",
+      "width": 360,
+      "height": 451,
+      "sha256": "6549190fffef129abf43feff19a07234c56159bff83f25f9f522ffff4a307660"
+    }
+  }
+}

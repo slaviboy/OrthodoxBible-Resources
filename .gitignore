@@ -1,0 +1,5 @@
+# Built from the files here by build_release.py; published as release assets, not committed
+dist/
+# Downloaded page scans, kept only to rebuild the crops
+.cache/
+__pycache__/

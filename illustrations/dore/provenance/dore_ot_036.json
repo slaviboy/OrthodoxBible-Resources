@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_036",
+  "plate": 36,
+  "title": "The Egyptians Ask Moses to Depart",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:036.The Egyptians Ask Moses to Depart.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A036.The_Egyptians_Ask_Moses_to_Depart.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/036.The_Egyptians_Ask_Moses_to_Depart.jpg",
+  "originalSize": [
+    2316,
+    2932
+  ],
+  "originalSha1": "440425bd0ddf5ef093214c8a39bc39fb63312181",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/036.The_Egyptians_Ask_Moses_to_Depart.jpg/1920px-036.The_Egyptians_Ask_Moses_to_Depart.jpg",
+  "renditionSha256": "42bd54872ecbcab6ae3c25a858d550aa69041dc639db293aa9704cb88daab48e",
+  "commonsUploaded": "2010-07-10T15:21:12Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_036.webp",
+      "width": 1080,
+      "height": 1367,
+      "sha256": "bb5262e1bdb0e29fee71151fa426cd7c319152f18f7e2d0e5a92d27607d70356"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_036.webp",
+      "width": 360,
+      "height": 456,
+      "sha256": "cc91195a55df4bed3ab5394a1e4980f03d2477ad914726f9ae43ddcfb19157e9"
+    }
+  }
+}

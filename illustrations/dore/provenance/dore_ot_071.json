@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_071",
+  "plate": 71,
+  "title": "Ruth and Boaz",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:069.Ruth and Boaz.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A069.Ruth_and_Boaz.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2e/069.Ruth_and_Boaz.jpg",
+  "originalSize": [
+    2325,
+    2927
+  ],
+  "originalSha1": "965543c9cd25881c561bc20d94200cfb22143b7e",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/069.Ruth_and_Boaz.jpg/1920px-069.Ruth_and_Boaz.jpg",
+  "renditionSha256": "9e884fcae5004a5866beb7a1566a4c3add983bc3ac0fcc2c4e880005af453d55",
+  "commonsUploaded": "2010-07-10T08:50:57Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_071.webp",
+      "width": 1080,
+      "height": 1360,
+      "sha256": "be79044cac69b8cd6fcb9ee643a0acbbcec0ab6970823f31af42c9182a04b919"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_071.webp",
+      "width": 360,
+      "height": 453,
+      "sha256": "2bc64ed82cfb29aa0daff8224c4da68926421c22a98f67d9ca78022410d4f142"
+    }
+  }
+}

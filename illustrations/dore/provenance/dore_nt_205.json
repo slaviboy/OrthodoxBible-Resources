@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_205",
+  "plate": 205,
+  "title": "The Judas Kiss",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94131215).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131215%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131215%29.jpg",
+  "originalSize": [
+    4645,
+    6308
+  ],
+  "originalSha1": "d1f653851db1087ad9986bb5202a05aa0fadd125",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131215%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131215%29.jpg",
+  "renditionSha256": "2e7112dd9efa8ef568ac137d2ad51cc4c8af4584010d83ca9ccd3761b73698cd",
+  "commonsUploaded": "2023-04-13T14:27:04Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/90/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    320,
+    840,
+    3088,
+    4272
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_205.webp",
+      "width": 1080,
+      "height": 1339,
+      "sha256": "9605dc04031ade5706ba77f65dee620130a49a82ed9ed232deec8401080e28b5"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_205.webp",
+      "width": 360,
+      "height": 446,
+      "sha256": "a455400b2480d54ec251c2289d25ede7ce433185400d2124b56c3168975ed944"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_040",
+  "plate": 40,
+  "title": "The Death of Korah, Dathan, and Abiram",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:040.The Death of Korah, Dathan, and Abiram.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A040.The_Death_of_Korah%2C_Dathan%2C_and_Abiram.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5a/040.The_Death_of_Korah%2C_Dathan%2C_and_Abiram.jpg",
+  "originalSize": [
+    2340,
+    2922
+  ],
+  "originalSha1": "964cf848e4bdd2e070a423bf5ad25570b9ff6453",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/040.The_Death_of_Korah%2C_Dathan%2C_and_Abiram.jpg/1920px-040.The_Death_of_Korah%2C_Dathan%2C_and_Abiram.jpg",
+  "renditionSha256": "3428b8f6beda107715aea99ee04645f5dc9ed7e16313f5f7cdd3afcf673786f6",
+  "commonsUploaded": "2010-07-10T15:37:40Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_040.webp",
+      "width": 1080,
+      "height": 1349,
+      "sha256": "530a049620f957d014a8c2da7cd71547b70509e3db88e36f1458575781ed3738"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_040.webp",
+      "width": 360,
+      "height": 450,
+      "sha256": "f819cc3749e505dc2e873711767f88c5f9257b56f4cd8482abf0d95f55d7e857"
+    }
+  }
+}

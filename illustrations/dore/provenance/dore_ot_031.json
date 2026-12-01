@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_031",
+  "plate": 31,
+  "title": "The Finding of Moses",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:031.The Finding of Moses.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A031.The_Finding_of_Moses.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/031.The_Finding_of_Moses.jpg",
+  "originalSize": [
+    2353,
+    2921
+  ],
+  "originalSha1": "330bf515f7cc794e6276853af83aa726c59210cd",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/031.The_Finding_of_Moses.jpg/1920px-031.The_Finding_of_Moses.jpg",
+  "renditionSha256": "6e5f6e001d07b0664a6e9e86bf5d78330cf380da9830cdae68f88f681a1f57c2",
+  "commonsUploaded": "2010-07-10T14:46:14Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_031.webp",
+      "width": 1080,
+      "height": 1340,
+      "sha256": "9ba270bdaa168dbd6df895e2b142d52267bbdce74da80ac17d815054c1647fc4"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_031.webp",
+      "width": 360,
+      "height": 447,
+      "sha256": "a6212f4d537d595ac548450366544a3b41cc5bb7e8884ce28ad90b2a65269b0d"
+    }
+  }
+}

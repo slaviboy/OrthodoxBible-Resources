@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_084",
+  "plate": 84,
+  "title": "David Attacks the Ammonites",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:079.David Attacks the Ammonites.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A079.David_Attacks_the_Ammonites.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/25/079.David_Attacks_the_Ammonites.jpg",
+  "originalSize": [
+    2623,
+    2104
+  ],
+  "originalSha1": "2e73051ddd2c83c216a5268c6fec828af1b35ada",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/079.David_Attacks_the_Ammonites.jpg/1920px-079.David_Attacks_the_Ammonites.jpg",
+  "renditionSha256": "0277351fde1b218310396a0467c7e419355f06e76d5228354d8d071046a15c6d",
+  "commonsUploaded": "2010-06-26T12:50:20Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_084.webp",
+      "width": 1080,
+      "height": 866,
+      "sha256": "28a9a89988b2556b4cb664cc4c45d490cbac2463a73246963a02ad1b35648a4c"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_084.webp",
+      "width": 360,
+      "height": 289,
+      "sha256": "2bd4d5ddd3209f284cc99d2421ad62e58bf93d75a8bc95dd198231fe554c3d5d"
+    }
+  }
+}

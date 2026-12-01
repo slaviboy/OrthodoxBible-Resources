@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_046",
+  "plate": 46,
+  "title": "The Israelites Cross the Jordan River",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:044. The Israelites Cross the Jordan River.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A044._The_Israelites_Cross_the_Jordan_River.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fe/044._The_Israelites_Cross_the_Jordan_River.jpg",
+  "originalSize": [
+    2634,
+    2110
+  ],
+  "originalSha1": "ca6409142a2ee14f19f27e5821e010d8b075761b",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/044._The_Israelites_Cross_the_Jordan_River.jpg/1920px-044._The_Israelites_Cross_the_Jordan_River.jpg",
+  "renditionSha256": "69c0f8bf64a38085196ae1c062a916ac0bcaa84c3c446c5ef00caf580726bde0",
+  "commonsUploaded": "2010-07-10T14:11:30Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_046.webp",
+      "width": 1080,
+      "height": 865,
+      "sha256": "383f513a314b0255e4d1fbb2ebc66a5e8670e89121701c502e8e785dbed1d5ba"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_046.webp",
+      "width": 360,
+      "height": 288,
+      "sha256": "07d660a7383c61bbaeadd77ced92732e8d6195154a823d8c4cb6267ae3b25264"
+    }
+  }
+}

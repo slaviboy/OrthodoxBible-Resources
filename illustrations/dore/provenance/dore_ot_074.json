@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_074",
+  "plate": 74,
+  "title": "The Death of Agag",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:071.The Death of Agag.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A071.The_Death_of_Agag.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/39/071.The_Death_of_Agag.jpg",
+  "originalSize": [
+    2322,
+    2931
+  ],
+  "originalSha1": "27380998856454124d6799c6235b4e48aec0c855",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/071.The_Death_of_Agag.jpg/1920px-071.The_Death_of_Agag.jpg",
+  "renditionSha256": "4e517d94424f635a4e609f617b8e69999cd3e3001953125c35f4afa85fee5813",
+  "commonsUploaded": "2010-06-26T12:19:21Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_074.webp",
+      "width": 1080,
+      "height": 1364,
+      "sha256": "3e5544a73be43bf491bf7b6ba9a91083d469903b3d94a68185cdb7d25331fe4d"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_074.webp",
+      "width": 360,
+      "height": 455,
+      "sha256": "17a9ab605b5b897207e905674939933edc9de0d174cc055e50e8edb53849cadb"
+    }
+  }
+}

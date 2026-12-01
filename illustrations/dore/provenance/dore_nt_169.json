@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_169",
+  "plate": 169,
+  "title": "The Temptation of Jesus",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94130939).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894130939%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894130939%29.jpg",
+  "originalSize": [
+    4645,
+    6308
+  ],
+  "originalSha1": "725512769994ae8cc6f0e2b5d840996c18fbdb9c",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894130939%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894130939%29.jpg",
+  "renditionSha256": "b43e748baaabf8b7d58e6d1b2d92809af00f574c840fd6f5b77a2e2690355d49",
+  "commonsUploaded": "2023-04-13T14:18:39Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/32/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    320,
+    824,
+    3064,
+    4216
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_169.webp",
+      "width": 1080,
+      "height": 1335,
+      "sha256": "8db2871a0b9a9849c9615d73a0c884fb0cad2c867dcf2c4cc72bef8ed2d0ce4f"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_169.webp",
+      "width": 360,
+      "height": 445,
+      "sha256": "63223b6e021b714d272adbee9862035a5c307fc1c6f3c70b08176bc1a6a31a0e"
+    }
+  }
+}

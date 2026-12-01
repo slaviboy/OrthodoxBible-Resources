@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_231",
+  "plate": 231,
+  "title": "Peter Is Delivered from Prison",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94131963).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131963%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/39/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131963%29.jpg",
+  "originalSize": [
+    4705,
+    6297
+  ],
+  "originalSha1": "b721a7a5772d4da7b557f91414787f0e180455c2",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131963%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131963%29.jpg",
+  "renditionSha256": "f7c4fe101c55d96d1813da668d619e5328f95cce64237f06314b732ba670218d",
+  "commonsUploaded": "2023-04-13T14:54:30Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/316/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    360,
+    792,
+    3152,
+    4240
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_231.webp",
+      "width": 1080,
+      "height": 1334,
+      "sha256": "275154382fbb12482bda8d54b34a40d5097195d1a83d5289633036f9972119de"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_231.webp",
+      "width": 360,
+      "height": 445,
+      "sha256": "13561124beadff86d9df800988035fc850cedb04afb8086b8ad305075cdf161c"
+    }
+  }
+}

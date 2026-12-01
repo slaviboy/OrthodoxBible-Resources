@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_104",
+  "plate": 104,
+  "title": "Jehu's Companions Find Jezebel's Remains",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:098.Jehu's Companions Find Jezebel's Remains.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A098.Jehu%27s_Companions_Find_Jezebel%27s_Remains.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/35/098.Jehu%27s_Companions_Find_Jezebel%27s_Remains.jpg",
+  "originalSize": [
+    2345,
+    2925
+  ],
+  "originalSha1": "6ba121569b7eff30bc220f3dc5dd9cddab641ed3",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/098.Jehu%27s_Companions_Find_Jezebel%27s_Remains.jpg/1920px-098.Jehu%27s_Companions_Find_Jezebel%27s_Remains.jpg",
+  "renditionSha256": "f2f324b5bd20ef61159b8d331ee99e8afa1b016a6bf070fa3718e02dbfd30f5f",
+  "commonsUploaded": "2010-06-25T12:33:43Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_104.webp",
+      "width": 1080,
+      "height": 1347,
+      "sha256": "bd15c121781e9309a8235d69ec1cb2a8cf8584d45b31bb92a5b8df2cd6fc8baf"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_104.webp",
+      "width": 360,
+      "height": 449,
+      "sha256": "17606cf2c0779b2611fabd7ccb6c3e8213df67831457625a5ce36b3682902c3a"
+    }
+  }
+}

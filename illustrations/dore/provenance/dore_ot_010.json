@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_010",
+  "plate": 10,
+  "title": "The Tower of Babel",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:010.The Tower of Babel.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A010.The_Tower_of_Babel.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/14/010.The_Tower_of_Babel.jpg",
+  "originalSize": [
+    2297,
+    2897
+  ],
+  "originalSha1": "cb7e0915d00b09f98af5f2bf7e3596dac16e29e9",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/010.The_Tower_of_Babel.jpg/1920px-010.The_Tower_of_Babel.jpg",
+  "renditionSha256": "69973e736aca29cf083ba2f4b84415a33113fb8c6bca842c71d0d9f8ddf54bc9",
+  "commonsUploaded": "2010-07-11T08:45:31Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_010.webp",
+      "width": 1080,
+      "height": 1362,
+      "sha256": "646cf41af278540e0e5b0222892fe91213fcfaf00cf27be700648b97f93cbe34"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_010.webp",
+      "width": 360,
+      "height": 454,
+      "sha256": "c05f0e309f1f3a6cfc2aeed40b0d053197b24a536a21eb3926286677dd10b487"
+    }
+  }
+}

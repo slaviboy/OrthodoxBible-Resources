@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_015",
+  "plate": 15,
+  "title": "Hagar and Ishmael in the Wilderness",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:015.Hagar and Ishmael in the Wilderness.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A015.Hagar_and_Ishmael_in_the_Wilderness.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/35/015.Hagar_and_Ishmael_in_the_Wilderness.jpg",
+  "originalSize": [
+    2281,
+    2874
+  ],
+  "originalSha1": "987e76c1fbaeba39e2c871869b9c98b284c0a8ff",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/015.Hagar_and_Ishmael_in_the_Wilderness.jpg/1920px-015.Hagar_and_Ishmael_in_the_Wilderness.jpg",
+  "renditionSha256": "d872246e4c5b910f1bf6de5eb1efcccbe115b8bbc5bc6b09f801253513b7d8cd",
+  "commonsUploaded": "2010-07-11T07:41:42Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_015.webp",
+      "width": 1080,
+      "height": 1361,
+      "sha256": "23981bbb5cf8b56b0be32799027a047e60aa0ae5b147c5389933c3e3c2a3b518"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_015.webp",
+      "width": 360,
+      "height": 454,
+      "sha256": "262a43c98283bb0435fdd93d1272cd72e99505475645fc753c08efb7807a6f02"
+    }
+  }
+}

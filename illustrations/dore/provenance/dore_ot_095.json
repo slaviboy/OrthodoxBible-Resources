@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_095",
+  "plate": 95,
+  "title": "The Prophets of Baal Are Slaughtered",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:090.The Prophets of Baal Are Slaughtered.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A090.The_Prophets_of_Baal_Are_Slaughtered.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/26/090.The_Prophets_of_Baal_Are_Slaughtered.jpg",
+  "originalSize": [
+    2278,
+    2890
+  ],
+  "originalSha1": "d7850ee65cd26b7a0d0a288503482c30b47dc74f",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/090.The_Prophets_of_Baal_Are_Slaughtered.jpg/1920px-090.The_Prophets_of_Baal_Are_Slaughtered.jpg",
+  "renditionSha256": "9db2a13097e68d108633303ef37edd50d30c0fd4cfcaf69cca8fedf2ace138a0",
+  "commonsUploaded": "2010-06-26T08:47:58Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_095.webp",
+      "width": 1080,
+      "height": 1370,
+      "sha256": "2b9f48d1b475de3814cd52cf8915c945d3dc5bab581d8b34846c60885b593a19"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_095.webp",
+      "width": 360,
+      "height": 457,
+      "sha256": "e4fa04b07e2c36849dd5ae49a2b68b0378267f0bd9938adeb227518dc6524835"
+    }
+  }
+}

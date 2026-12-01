@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_023",
+  "plate": 23,
+  "title": "Jacob Prays for Protection",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:023.Jacob Prays for Protection.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A023.Jacob_Prays_for_Protection.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6f/023.Jacob_Prays_for_Protection.jpg",
+  "originalSize": [
+    2307,
+    2890
+  ],
+  "originalSha1": "58aaa3bbabb30486a35f549d63105593e5ef8165",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/023.Jacob_Prays_for_Protection.jpg/1920px-023.Jacob_Prays_for_Protection.jpg",
+  "renditionSha256": "e99308b97ba024b873585991a84cc355ca33ec43a3d61b7e0b278aa04b787069",
+  "commonsUploaded": "2010-07-10T16:32:14Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_023.webp",
+      "width": 1080,
+      "height": 1353,
+      "sha256": "d6ab3381d14810b954ca243af184738dddf12a12006af3be0704cf57fb8f6d9f"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_023.webp",
+      "width": 360,
+      "height": 451,
+      "sha256": "34eee578cda41df0cdf3dddfffd1e4d9f0cb48a8a37f6854faba35a2c7240672"
+    }
+  }
+}

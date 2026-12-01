@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_233",
+  "plate": 233,
+  "title": "Paul Preaches at Ephesus",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94132012).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894132012%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894132012%29.jpg",
+  "originalSize": [
+    4705,
+    6297
+  ],
+  "originalSha1": "2253a1180da7e40ca9f63a281279aef17b74d81c",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894132012%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894132012%29.jpg",
+  "renditionSha256": "736a454b7d29ad9788a9770e4f5a96ce205eab622e19ff64af37dbe70ab00778",
+  "commonsUploaded": "2023-04-13T14:55:23Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/324/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    384,
+    760,
+    3160,
+    4208
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_233.webp",
+      "width": 1080,
+      "height": 1341,
+      "sha256": "71f5b6472c8bf78d3f455fe0d45e4f3c00c0d7ee0a89ebb849bf389204d9d1fd"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_233.webp",
+      "width": 360,
+      "height": 447,
+      "sha256": "f4bed9f916d748e385efb911926d84bc38eff0cfbeed232008dc0056718fabca"
+    }
+  }
+}

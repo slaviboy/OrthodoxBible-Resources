@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_049",
+  "plate": 49,
+  "title": "Joshua Spares Rahab",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:047.Joshua Spares Rahab.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A047.Joshua_Spares_Rahab.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/047.Joshua_Spares_Rahab.jpg",
+  "originalSize": [
+    2301,
+    2916
+  ],
+  "originalSha1": "3a03a2f44b3840a97b0ba36396bf27419cd3c1ba",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/047.Joshua_Spares_Rahab.jpg/1920px-047.Joshua_Spares_Rahab.jpg",
+  "renditionSha256": "29dfd0c7897054b9e4bf35b6c2a208a15c03aab707803d265e7fdedcb0491351",
+  "commonsUploaded": "2010-07-10T14:26:41Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_049.webp",
+      "width": 1080,
+      "height": 1369,
+      "sha256": "8fc7378dc1093de29ff4d9a562210a34367d7f93ca81218d7787b5f78ff7b201"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_049.webp",
+      "width": 360,
+      "height": 456,
+      "sha256": "8d24340d69e4866c7dd9cfd78d9159feed2bb2c6d22d9899ce6981195309b030"
+    }
+  }
+}

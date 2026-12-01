@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_211",
+  "plate": 211,
+  "title": "Jesus Falls Beneath the Cross",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94131589).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131589%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/04/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131589%29.jpg",
+  "originalSize": [
+    4705,
+    6311
+  ],
+  "originalSha1": "a6635a2a37802681f1b4c6d58b16d5e9176907e3",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131589%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131589%29.jpg",
+  "renditionSha256": "3a8a26af0f765ca171da7dd5b328ed92197039ce7a49643c1efb3eb87a16264a",
+  "commonsUploaded": "2023-04-13T14:41:37Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/212/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    440,
+    720,
+    3200,
+    4088
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_211.webp",
+      "width": 1080,
+      "height": 1318,
+      "sha256": "2e0b63ea879740746abc7ae0152e0a993410ed67822041f03a26e640c126e291"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_211.webp",
+      "width": 360,
+      "height": 439,
+      "sha256": "843009c08fe944b4866454e007cba39d99a054a97d03a35172fafc81cd18b142"
+    }
+  }
+}

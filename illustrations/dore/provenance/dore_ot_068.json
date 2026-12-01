@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_068",
+  "plate": 68,
+  "title": "The Levite Carries the Woman's Body Away",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:066.The Levite Carries the Woman's Body Away.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A066.The_Levite_Carries_the_Woman%27s_Body_Away.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/53/066.The_Levite_Carries_the_Woman%27s_Body_Away.jpg",
+  "originalSize": [
+    2328,
+    2914
+  ],
+  "originalSha1": "f40aa54c16652d8cf3a64a273fdf7d77446e2ced",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/066.The_Levite_Carries_the_Woman%27s_Body_Away.jpg/1920px-066.The_Levite_Carries_the_Woman%27s_Body_Away.jpg",
+  "renditionSha256": "6f8448282e5f9e84139f1d2045fe9a50e2b75bc91f9928e72c65bded4d343ac2",
+  "commonsUploaded": "2010-07-10T08:42:35Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_068.webp",
+      "width": 1080,
+      "height": 1352,
+      "sha256": "7c6921f890449e3341e5a400b951e6f5489efc79c2353780653e9500e4c85a48"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_068.webp",
+      "width": 360,
+      "height": 451,
+      "sha256": "3529dab270d15b94e621822ee1276e133517fc2c79b6db9b9a2bd0d057216fae"
+    }
+  }
+}

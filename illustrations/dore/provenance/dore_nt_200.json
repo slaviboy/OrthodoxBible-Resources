@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_200",
+  "plate": 200,
+  "title": "Christ and the Tribute Money",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94131197).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131197%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/69/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131197%29.jpg",
+  "originalSize": [
+    4645,
+    6308
+  ],
+  "originalSha1": "b1c174a34a0bbfc0b26db6c311df8c75a2b30e36",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131197%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131197%29.jpg",
+  "renditionSha256": "4e06debc89a69ffa25153df24b6a6fc1edc3356c94fee3f6bfcec5041603391a",
+  "commonsUploaded": "2023-04-13T14:25:34Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/82/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    304,
+    856,
+    3072,
+    4304
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_200.webp",
+      "width": 1080,
+      "height": 1345,
+      "sha256": "a15e9913e78e70074def3a68951fee60928c383defa133eee173eb9931ccc2d5"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_200.webp",
+      "width": 360,
+      "height": 448,
+      "sha256": "2e4c9d49b674e435a20e9d4afee9480d148a48a78dbd86499b6133f75b206d5f"
+    }
+  }
+}

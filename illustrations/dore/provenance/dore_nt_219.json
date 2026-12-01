@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_219",
+  "plate": 219,
+  "title": "Jesus Is Buried in the Tomb",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94131806).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131806%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131806%29.jpg",
+  "originalSize": [
+    4705,
+    6297
+  ],
+  "originalSha1": "fa8e8f2f332b24597cd3cc376cb30bd5d497d01d",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131806%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131806%29.jpg",
+  "renditionSha256": "b59a1e31f3a0a2b02f547cd4ecdfa952dc052745437f418dc403dd3a0e9dcede",
+  "commonsUploaded": "2023-04-13T14:50:50Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/284/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    320,
+    720,
+    3064,
+    4128
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_219.webp",
+      "width": 1080,
+      "height": 1341,
+      "sha256": "b7bfd43e2bfad9a5071a3c3ea55a17bcfaf76e0e5c279c089284af1d91fb12f1"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_219.webp",
+      "width": 360,
+      "height": 447,
+      "sha256": "f2d28ff08281e6fc94ac9e6004e87343f71f97bbe6e2d39dc36b941b5e5c3ac8"
+    }
+  }
+}

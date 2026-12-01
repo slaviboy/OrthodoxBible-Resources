@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_130",
+  "plate": 130,
+  "title": "The Prophet Jeremiah",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:123.The Prophet Jeremiah.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A123.The_Prophet_Jeremiah.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d3/123.The_Prophet_Jeremiah.jpg",
+  "originalSize": [
+    2322,
+    2921
+  ],
+  "originalSha1": "b7d6ee6cd33c1cfd35597c3e63d1b6515b0aabc9",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/123.The_Prophet_Jeremiah.jpg/1920px-123.The_Prophet_Jeremiah.jpg",
+  "renditionSha256": "e191b35a0858b26148171655bb2e561dc5a2a6b4301f18ea42e06a1eeefa5d32",
+  "commonsUploaded": "2013-01-21T01:19:25Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_130.webp",
+      "width": 1080,
+      "height": 1358,
+      "sha256": "320e46e920c1b0eb69f7b75a573fe62d1f5c67776166706ab461c00fe14595d8"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_130.webp",
+      "width": 360,
+      "height": 453,
+      "sha256": "c89db3ee84ebf9959e3a3c1116b89f09ce0e1953bb5880f8e5c4c18fb775d1ae"
+    }
+  }
+}

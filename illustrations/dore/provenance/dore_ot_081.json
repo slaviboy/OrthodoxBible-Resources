@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_081",
+  "plate": 81,
+  "title": "The Death of Saul",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:076.The Death of Saul.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A076.The_Death_of_Saul.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/88/076.The_Death_of_Saul.jpg",
+  "originalSize": [
+    2325,
+    2910
+  ],
+  "originalSha1": "90b3b7b3c601886e4ac0167b5bcda423d8b515df",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/076.The_Death_of_Saul.jpg/1920px-076.The_Death_of_Saul.jpg",
+  "renditionSha256": "16a6a170efd326c0c98589ec3ec1efe00c71c1738acad838a0d93732260d36cd",
+  "commonsUploaded": "2010-06-26T12:41:29Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_081.webp",
+      "width": 1080,
+      "height": 1352,
+      "sha256": "c83eeb2c9d94e04c795db9dcd02390987df308645194248a5fc2d77c145f8881"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_081.webp",
+      "width": 360,
+      "height": 451,
+      "sha256": "1090894598b56e1e17ce0b6fbf082729cbf114012fa14b773e49e4d236912941"
+    }
+  }
+}

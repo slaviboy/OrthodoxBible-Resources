@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_101",
+  "plate": 101,
+  "title": "Some Children Are Destroyed by Bears",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:095.Some Children Are Destroyed by Bears.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A095.Some_Children_Are_Destroyed_by_Bears.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/41/095.Some_Children_Are_Destroyed_by_Bears.jpg",
+  "originalSize": [
+    2296,
+    2871
+  ],
+  "originalSha1": "772010e1b546562c9a7f7d7fa40a39b23a3850d0",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/095.Some_Children_Are_Destroyed_by_Bears.jpg/1920px-095.Some_Children_Are_Destroyed_by_Bears.jpg",
+  "renditionSha256": "f35239b9c5650d18e336828d66f0394f3f3da3d01985653fc835b7a53306abb6",
+  "commonsUploaded": "2010-06-25T12:43:43Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_101.webp",
+      "width": 1080,
+      "height": 1351,
+      "sha256": "c892d70b0b443ec9cff1e988d69233afdf5c11e19112f18fe2511d1c38b441b0"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_101.webp",
+      "width": 360,
+      "height": 450,
+      "sha256": "8f10bc06f0103aa0ac6763d2fdf4e8f411e99c962340f7753636da0493ec9b70"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_157",
+  "plate": 157,
+  "title": "The Martyrdom of Eleazar the Scribe",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:149.The Martyrdom of Eleazar the Scribe.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A149.The_Martyrdom_of_Eleazar_the_Scribe.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/25/149.The_Martyrdom_of_Eleazar_the_Scribe.jpg",
+  "originalSize": [
+    2296,
+    2868
+  ],
+  "originalSha1": "d5f979034a3f8043f3d5a8e9e2b62bb5cc1618f7",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/149.The_Martyrdom_of_Eleazar_the_Scribe.jpg/1920px-149.The_Martyrdom_of_Eleazar_the_Scribe.jpg",
+  "renditionSha256": "befe24d96aca0172b6fa8f6f2dfedcc9ebad985f99c4f3fe0279e9b34c44603a",
+  "commonsUploaded": "2013-01-21T01:31:31Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_157.webp",
+      "width": 1080,
+      "height": 1349,
+      "sha256": "fd453be84171adfd6d388c21320587af93d48cc70d18f596854184080d70a755"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_157.webp",
+      "width": 360,
+      "height": 450,
+      "sha256": "20eff0e73e9c34ea543523c61feff61f68bcd12add6147dd9a687f89eb61f6cf"
+    }
+  }
+}

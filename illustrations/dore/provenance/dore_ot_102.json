@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_102",
+  "plate": 102,
+  "title": "A Famine in Samaria",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:096.A Famine in Samaria.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A096.A_Famine_in_Samaria.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/69/096.A_Famine_in_Samaria.jpg",
+  "originalSize": [
+    2212,
+    2820
+  ],
+  "originalSha1": "baa7dd5bf0923fd8f02b75f6f12a51c505794a8e",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/096.A_Famine_in_Samaria.jpg/1920px-096.A_Famine_in_Samaria.jpg",
+  "renditionSha256": "12dd9bb3ff51ba37d32c2e5fa5812f9e8068a29300468b22ef8647213e4c8161",
+  "commonsUploaded": "2010-06-25T12:26:12Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_102.webp",
+      "width": 1080,
+      "height": 1377,
+      "sha256": "bb9ea66a1652560f48a01f5fc9b707d0acfc78bd2f6ee35e1e7bc034f1e26b74"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_102.webp",
+      "width": 360,
+      "height": 459,
+      "sha256": "9afc7911a9e781e6a6bef28878af14585d2db3a89fd299948fea2ee3114327b3"
+    }
+  }
+}

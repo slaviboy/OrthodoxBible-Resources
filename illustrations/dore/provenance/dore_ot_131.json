@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_131",
+  "plate": 131,
+  "title": "Baruch Writes Jeremiah's Prophecies",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:123.Baruch Writes Jeremiah's Prophecies.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A123.Baruch_Writes_Jeremiah%27s_Prophecies.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c7/123.Baruch_Writes_Jeremiah%27s_Prophecies.jpg",
+  "originalSize": [
+    2334,
+    2873
+  ],
+  "originalSha1": "4583b3c9ca6169a680f28e260605975f97aaaa80",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/123.Baruch_Writes_Jeremiah%27s_Prophecies.jpg/1920px-123.Baruch_Writes_Jeremiah%27s_Prophecies.jpg",
+  "renditionSha256": "9ef225eb6b8b14b9dbc6940523849dc8214703a6d632f1cd56c4f7490eb72acd",
+  "commonsUploaded": "2013-01-21T01:17:33Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_131.webp",
+      "width": 1080,
+      "height": 1329,
+      "sha256": "9a5b90276f87d9b2fa70aecf7b7cec1b7b000c9a388a95de09c758c58c60a16c"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_131.webp",
+      "width": 360,
+      "height": 443,
+      "sha256": "5f360a170cbe28ca7cfe3e293f372e094a8cd1533cc4c5639d500dd88c13aa7c"
+    }
+  }
+}

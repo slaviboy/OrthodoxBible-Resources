@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_178",
+  "plate": 178,
+  "title": "The Dumb Man Possessed",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94131058).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131058%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131058%29.jpg",
+  "originalSize": [
+    4645,
+    6308
+  ],
+  "originalSha1": "8477b7d96877f888688c3510679089f4dcde4bd0",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131058%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131058%29.jpg",
+  "renditionSha256": "be1fc95813d8e6f54775c68a996c531ae823bbb72d0a853788c130986fd7e99c",
+  "commonsUploaded": "2023-04-13T14:21:03Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/50/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    272,
+    784,
+    3112,
+    4232
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_178.webp",
+      "width": 1080,
+      "height": 1311,
+      "sha256": "384bfb74d69c720e254df091f9cc76e50e7c6c8a332fcb9b62137c6944c97714"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_178.webp",
+      "width": 360,
+      "height": 437,
+      "sha256": "15cde62a9cb945e902146f9dc5bfc4ac483a599cd3d4a897e270b4906f7dac62"
+    }
+  }
+}

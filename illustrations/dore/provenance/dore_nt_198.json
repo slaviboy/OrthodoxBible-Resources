@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_198",
+  "plate": 198,
+  "title": "The Entry of Jesus into Jerusalem",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94131183).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131183%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131183%29.jpg",
+  "originalSize": [
+    4645,
+    6308
+  ],
+  "originalSha1": "f09fb629cedb7b043f38677be099a5fac69774d8",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131183%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131183%29.jpg",
+  "renditionSha256": "dcc2fea2c33f386469cadd8bdc58a7912d41d65cfb26564252088dc7a6cbfb27",
+  "commonsUploaded": "2023-04-13T14:24:49Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/76/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    360,
+    808,
+    3152,
+    4208
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_198.webp",
+      "width": 1080,
+      "height": 1315,
+      "sha256": "51d0cf7e5e560c7f9d0ec54c87c42915d6e7457beb2f6dfbe638e12f49c31338"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_198.webp",
+      "width": 360,
+      "height": 438,
+      "sha256": "963749c9bc1140f8307c0ddfcb50619ebcf4afb4514d137045576af7c5063b2a"
+    }
+  }
+}

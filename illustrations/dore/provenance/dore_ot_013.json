@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_013",
+  "plate": 13,
+  "title": "Lot Flees as Sodom and Gomorrah Burn",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:013.Lot Flees as Sodom and Gomorrah Burn.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A013.Lot_Flees_as_Sodom_and_Gomorrah_Burn.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/59/013.Lot_Flees_as_Sodom_and_Gomorrah_Burn.jpg",
+  "originalSize": [
+    2326,
+    2901
+  ],
+  "originalSha1": "77c56bdf005881474ba8846cd30a57572bda990b",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/013.Lot_Flees_as_Sodom_and_Gomorrah_Burn.jpg/1920px-013.Lot_Flees_as_Sodom_and_Gomorrah_Burn.jpg",
+  "renditionSha256": "892c726ecc60d3e063aac2223d9d885d46984b8a98e67de43aff4510e20d233b",
+  "commonsUploaded": "2010-07-11T07:34:49Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_013.webp",
+      "width": 1080,
+      "height": 1347,
+      "sha256": "b342a985cfd668ba5d5bee9db10b6d34104c33d075b05d1bd31926b5c0409a9a"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_013.webp",
+      "width": 360,
+      "height": 449,
+      "sha256": "4e362c8ab6dec22d8f1033c67e6778f38003309665e09097ee53195ec7d4e9aa"
+    }
+  }
+}

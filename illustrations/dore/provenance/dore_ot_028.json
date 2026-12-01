@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_028",
+  "plate": 28,
+  "title": "Joseph Reveals Himself to His Brothers",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:028.Joseph Reveals Himself to His Brothers.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A028.Joseph_Reveals_Himself_to_His_Brothers.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5e/028.Joseph_Reveals_Himself_to_His_Brothers.jpg",
+  "originalSize": [
+    2325,
+    2903
+  ],
+  "originalSha1": "6cfa9a757ab673cacdc14526db420bc39adf9278",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/028.Joseph_Reveals_Himself_to_His_Brothers.jpg/1920px-028.Joseph_Reveals_Himself_to_His_Brothers.jpg",
+  "renditionSha256": "7af60a89dc61963416a8ba838efaa00009f45427213247231afa4105c197101d",
+  "commonsUploaded": "2010-07-10T16:46:05Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_028.webp",
+      "width": 1080,
+      "height": 1348,
+      "sha256": "62a516b951ee7f4c19d1b40625bf735db407871169bf5b3cf6ed696c4b966157"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_028.webp",
+      "width": 360,
+      "height": 449,
+      "sha256": "0f6b8cadac0f2b25264b55c6e1837beff4aec91769059cb1b0251c6a39e52cc5"
+    }
+  }
+}

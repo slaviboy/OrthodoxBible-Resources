@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_132",
+  "plate": 132,
+  "title": "People Mourn over the Destruction of Jerusalem",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:124.People Mourn over the Destruction of Jerusalem.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A124.People_Mourn_over_the_Destruction_of_Jerusalem.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9f/124.People_Mourn_over_the_Destruction_of_Jerusalem.jpg",
+  "originalSize": [
+    2357,
+    2927
+  ],
+  "originalSha1": "4c49f14599b4645ae369cb715fc70866f56f8b8e",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/124.People_Mourn_over_the_Destruction_of_Jerusalem.jpg/1920px-124.People_Mourn_over_the_Destruction_of_Jerusalem.jpg",
+  "renditionSha256": "5eb26d344f828be2796df391c5e99dc364c1d08340f82e515c5589b43034c25e",
+  "commonsUploaded": "2013-01-21T01:20:32Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_132.webp",
+      "width": 1080,
+      "height": 1341,
+      "sha256": "f0634e7ccc7be634fd6f64cb697ab7f50e710354ea1b1b1b295a99722d64e5c8"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_132.webp",
+      "width": 360,
+      "height": 447,
+      "sha256": "72a84864e0567f6117db97e0863e1818f209aad27bceb366ced41c5f9b011961"
+    }
+  }
+}

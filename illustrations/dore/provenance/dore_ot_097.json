@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_097",
+  "plate": 97,
+  "title": "The Israelites Slaughter the Syrians",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:092.The Israelites Slaughter the Syrians.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A092.The_Israelites_Slaughter_the_Syrians.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f6/092.The_Israelites_Slaughter_the_Syrians.jpg",
+  "originalSize": [
+    2627,
+    2115
+  ],
+  "originalSha1": "9a347b3c70ec2182601e57778c9feea93a09a439",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/092.The_Israelites_Slaughter_the_Syrians.jpg/1920px-092.The_Israelites_Slaughter_the_Syrians.jpg",
+  "renditionSha256": "fd76419a19978909e4fe813470289b9d47a10dab7e010e0ce39c7a2ae2306d75",
+  "commonsUploaded": "2010-06-25T12:58:35Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_097.webp",
+      "width": 1080,
+      "height": 870,
+      "sha256": "91d6b86a4b53aa8cdb4b5c667dad1eda77a5431043673cab48e287a2d5e6f610"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_097.webp",
+      "width": 360,
+      "height": 290,
+      "sha256": "a50ecd46da415976f7b89ff4038eb6febb22ae3f5c68c49753a1628f319a5104"
+    }
+  }
+}

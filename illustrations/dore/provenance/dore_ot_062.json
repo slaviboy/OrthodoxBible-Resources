@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_062",
+  "plate": 62,
+  "title": "Samson Slays a Lion",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:060.Samson Slays a Lion.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A060.Samson_Slays_a_Lion.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/20/060.Samson_Slays_a_Lion.jpg",
+  "originalSize": [
+    2340,
+    2907
+  ],
+  "originalSha1": "062fc5a3652c69248b5a345cb71b3995cb01f53a",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/060.Samson_Slays_a_Lion.jpg/1920px-060.Samson_Slays_a_Lion.jpg",
+  "renditionSha256": "5baaca7e2d5a8e23ac506ea8fa32a3a68fa8d234ea6454f3cca5e4aceb5fa916",
+  "commonsUploaded": "2010-07-10T10:46:55Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_062.webp",
+      "width": 1080,
+      "height": 1342,
+      "sha256": "6c36a1f99bdad304c2a96fe4258a2f74b0ae08357ac57b16fb5ed6911da61cb1"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_062.webp",
+      "width": 360,
+      "height": 447,
+      "sha256": "d1f0bd9d3ded24d9795a197a2b7ea1ad3947cef0e63e11a5ed738406c6419b0d"
+    }
+  }
+}

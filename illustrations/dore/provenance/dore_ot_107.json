@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_107",
+  "plate": 107,
+  "title": "Sennacherib's Army Is Destroyed",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:101.Sennacherib's Army Is Destroyed.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A101.Sennacherib%27s_Army_Is_Destroyed.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2f/101.Sennacherib%27s_Army_Is_Destroyed.jpg",
+  "originalSize": [
+    2296,
+    2909
+  ],
+  "originalSha1": "495ed0244c5580d0e60c617e3d80102728dc2012",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/101.Sennacherib%27s_Army_Is_Destroyed.jpg/1920px-101.Sennacherib%27s_Army_Is_Destroyed.jpg",
+  "renditionSha256": "3c2364df61bfd996f749102141f21e29fddeb724965fa688c8fd2c8653ea7fe8",
+  "commonsUploaded": "2010-06-24T18:50:28Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_107.webp",
+      "width": 1080,
+      "height": 1369,
+      "sha256": "c483b9ec505e054458195d8d7c0a1bc17f9892868487b4e6b00dec4a567a847d"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_107.webp",
+      "width": 360,
+      "height": 456,
+      "sha256": "59c48f8380bef47221ae28450589f4c93b5dcb09d2688815facfa7651d7d5e2e"
+    }
+  }
+}

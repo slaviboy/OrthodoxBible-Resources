@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_019",
+  "plate": 19,
+  "title": "The Meeting of Isaac and Rebekah",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:019.The Meeting of Isaac and Rebekah.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A019.The_Meeting_of_Isaac_and_Rebekah.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c6/019.The_Meeting_of_Isaac_and_Rebekah.jpg",
+  "originalSize": [
+    2370,
+    2920
+  ],
+  "originalSha1": "7e89bd8db2080b587dd0876a4c51f5735b04d58a",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/019.The_Meeting_of_Isaac_and_Rebekah.jpg/1920px-019.The_Meeting_of_Isaac_and_Rebekah.jpg",
+  "renditionSha256": "e9552ca5475fa3dbeb60cb0fb6d6da784712bb453b3b19e367209944be42e14f",
+  "commonsUploaded": "2010-07-11T07:56:18Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_019.webp",
+      "width": 1080,
+      "height": 1331,
+      "sha256": "cfbb1a0df6d86f57edc999290edac820f6701c23990a4658fff5dfa5cd9994c7"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_019.webp",
+      "width": 360,
+      "height": 444,
+      "sha256": "da96b7f909d88d2c67fe8e438bd8e1006cb8b8ddf3d211d54e1a0141c68fc387"
+    }
+  }
+}

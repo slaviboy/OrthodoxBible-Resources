@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_121",
+  "plate": 121,
+  "title": "Queen Vashti Refuses to Obey Ahasuerus' Command",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:114.Queen Vashti Refuses to Obey Ahasuerus' Command.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A114.Queen_Vashti_Refuses_to_Obey_Ahasuerus%27_Command.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/37/114.Queen_Vashti_Refuses_to_Obey_Ahasuerus%27_Command.jpg",
+  "originalSize": [
+    2340,
+    2951
+  ],
+  "originalSha1": "c28e0695628bde41cc2b0ff58100347acf973d4d",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/114.Queen_Vashti_Refuses_to_Obey_Ahasuerus%27_Command.jpg/1920px-114.Queen_Vashti_Refuses_to_Obey_Ahasuerus%27_Command.jpg",
+  "renditionSha256": "226c72aa008a08b1e79854fbbc556b690568c021dd59c897e8f6a194d9d1ff20",
+  "commonsUploaded": "2010-06-24T13:27:03Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_121.webp",
+      "width": 1080,
+      "height": 1362,
+      "sha256": "5c8374ecbedb01dad68010c3a5531ce77d8513c5c64de7a42374a24d60c1cad7"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_121.webp",
+      "width": 360,
+      "height": 454,
+      "sha256": "1f9b16bb156ec1e1a7eacfc6f4169e881ce172addc55a418193a57c9c684b388"
+    }
+  }
+}

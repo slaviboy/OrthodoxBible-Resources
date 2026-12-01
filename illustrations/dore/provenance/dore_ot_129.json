@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_129",
+  "plate": 129,
+  "title": "The Destruction of Leviathan",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:122.The Destruction of Leviathan.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A122.The_Destruction_of_Leviathan.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/122.The_Destruction_of_Leviathan.jpg",
+  "originalSize": [
+    2310,
+    2897
+  ],
+  "originalSha1": "8b39328440dbd4a9612e39cb8ffd8a401dcb7062",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/122.The_Destruction_of_Leviathan.jpg/1920px-122.The_Destruction_of_Leviathan.jpg",
+  "renditionSha256": "3b6f6faf24867c4da67fb82a536756e21365c6e8c880d1ce7d6e2d9ab02884f7",
+  "commonsUploaded": "2010-06-23T13:10:38Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_129.webp",
+      "width": 1080,
+      "height": 1355,
+      "sha256": "7d7b11c79565fa8bcde47f04779abc6934f8d040428b97dafa6f4141328f0d28"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_129.webp",
+      "width": 360,
+      "height": 452,
+      "sha256": "9a0044f70ea8ffc0ae0aa885e367f81b718748f9664fe76c7a07c3359e2d561b"
+    }
+  }
+}

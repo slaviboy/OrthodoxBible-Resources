@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_179",
+  "plate": 179,
+  "title": "Jesus Stilling the Tempest",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94131277).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131277%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/15/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131277%29.jpg",
+  "originalSize": [
+    4645,
+    6308
+  ],
+  "originalSha1": "fec045b330577b5e7a0b98ec63b644ad88e0114a",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131277%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131277%29.jpg",
+  "renditionSha256": "0fa632d60ba404834156e559bc82b6c33f9c50d9289519672d60ffb9a0716139",
+  "commonsUploaded": "2023-04-13T14:29:44Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/112/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    328,
+    664,
+    3128,
+    4112
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_179.webp",
+      "width": 1080,
+      "height": 1330,
+      "sha256": "0e33d9ddc316c27441051067c68d2bdfafa50265c53ec853c33a2947de5b9c8e"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_179.webp",
+      "width": 360,
+      "height": 443,
+      "sha256": "c95102ba91b79bdd0f70e2f186a4b1792c50bc7978ec295bf20fa71ec33f4359"
+    }
+  }
+}

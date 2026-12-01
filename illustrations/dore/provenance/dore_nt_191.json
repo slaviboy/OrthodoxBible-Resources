@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_191",
+  "plate": 191,
+  "title": "The Good Samaritan Arrives at the Inn",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94131452).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131452%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131452%29.jpg",
+  "originalSize": [
+    4705,
+    6311
+  ],
+  "originalSha1": "19a1bcd7676769b643bf857ac53e971ab010bcba",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131452%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131452%29.jpg",
+  "renditionSha256": "098d3f748a5fc70336c02ee407ce1843f55d1bfd8ed68f27a9dfd6ee55defb63",
+  "commonsUploaded": "2023-04-13T14:38:08Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/180/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    368,
+    856,
+    3072,
+    4216
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_191.webp",
+      "width": 1080,
+      "height": 1342,
+      "sha256": "38a610925eea916ed4b9b12e630837e36613e59a3405b253cd717475c03b124e"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_191.webp",
+      "width": 360,
+      "height": 447,
+      "sha256": "5b2e1f571fe89f8724c79086f6e5d1140c6fe7e1ec87e7a6d85ef5a6dd84c92e"
+    }
+  }
+}

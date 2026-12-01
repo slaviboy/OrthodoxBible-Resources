@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_056",
+  "plate": 56,
+  "title": "Gideon Chooses 300 Soldiers",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:054.Gideon Chooses 300 Soldiers.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A054.Gideon_Chooses_300_Soldiers.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d5/054.Gideon_Chooses_300_Soldiers.jpg",
+  "originalSize": [
+    2583,
+    2059
+  ],
+  "originalSha1": "87d72862b4ebc3d4382121ab8e23bba2937c7447",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/054.Gideon_Chooses_300_Soldiers.jpg/1920px-054.Gideon_Chooses_300_Soldiers.jpg",
+  "renditionSha256": "e98a418decdef9c66122e851850eb3804b86544a89c2f0ebbec0a79d93527f4d",
+  "commonsUploaded": "2010-07-10T10:31:56Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_056.webp",
+      "width": 1080,
+      "height": 861,
+      "sha256": "a3a05d89cc98f2eec166b48710925e9d10f7d9aa4ad3eba07e50af15d0d04ae0"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_056.webp",
+      "width": 360,
+      "height": 287,
+      "sha256": "18fc4c7690e9051fe7ac1b9ccaa45071359cafd399ce0fb0d1e483c86870c94c"
+    }
+  }
+}

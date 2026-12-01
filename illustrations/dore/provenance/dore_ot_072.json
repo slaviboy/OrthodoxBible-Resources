@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_072",
+  "plate": 72,
+  "title": "The Ark Is Returned to Beth-shemesh",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:070.The Ark Is Returned to Beth-shemesh.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A070.The_Ark_Is_Returned_to_Beth-shemesh.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/70/070.The_Ark_Is_Returned_to_Beth-shemesh.jpg",
+  "originalSize": [
+    2640,
+    2092
+  ],
+  "originalSha1": "1ad46dbbb60843f28979965d8b28f0000eef9286",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/070.The_Ark_Is_Returned_to_Beth-shemesh.jpg/1920px-070.The_Ark_Is_Returned_to_Beth-shemesh.jpg",
+  "renditionSha256": "8c886877e06877b7142edde5cb0cfee496409d7db17646827d7e232a58b8e098",
+  "commonsUploaded": "2010-07-10T09:53:59Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_072.webp",
+      "width": 1080,
+      "height": 856,
+      "sha256": "892709f02fbb3ade98b56543a0fd89c1afffd44160008a5ea18355138024dad7"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_072.webp",
+      "width": 360,
+      "height": 285,
+      "sha256": "0f2d6a9dc407379f6ad78023dbeb05c0a2b2d512852e3c7f5f58627d825950a9"
+    }
+  }
+}

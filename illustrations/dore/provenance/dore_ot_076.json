@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_076",
+  "plate": 76,
+  "title": "Saul Attempts to Kill David",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:072.Saul Attempts to Kill David.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A072.Saul_Attempts_to_Kill_David.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4e/072.Saul_Attempts_to_Kill_David.jpg",
+  "originalSize": [
+    2328,
+    2898
+  ],
+  "originalSha1": "fb6bc7d4e81b605954088913b3ac4b60b60f4ff4",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/072.Saul_Attempts_to_Kill_David.jpg/1920px-072.Saul_Attempts_to_Kill_David.jpg",
+  "renditionSha256": "d1f08cee06eb59b02be2b07ab00c6d7d121593765ee1854c21716f71cb48113d",
+  "commonsUploaded": "2010-06-26T12:25:12Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_076.webp",
+      "width": 1080,
+      "height": 1344,
+      "sha256": "2c771d21986bc36c10eca24871011fa1213b87236ba54b8ed42372344c602b09"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_076.webp",
+      "width": 360,
+      "height": 448,
+      "sha256": "dbe18e276490b681b45c518a67279923a47eb27ff33609bb6e68b52dccc06fb7"
+    }
+  }
+}

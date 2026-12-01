@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_234",
+  "plate": 234,
+  "title": "Paul Is Rescued from the Crowd",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94132075).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894132075%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/13/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894132075%29.jpg",
+  "originalSize": [
+    4705,
+    6297
+  ],
+  "originalSha1": "f93e5e0bdec11167390dd4de092b619428414e4e",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894132075%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894132075%29.jpg",
+  "renditionSha256": "447c23114ffa43153e687d3ceed958d2e4a994d993a321c0a9d9d7aac4b3f373",
+  "commonsUploaded": "2023-04-13T14:56:07Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/330/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    408,
+    808,
+    3160,
+    4184
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_234.webp",
+      "width": 1080,
+      "height": 1325,
+      "sha256": "d2c79a0668134f1c2178cf4c7f267db8321d9a09fa0243357dc7e7b49612d371"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_234.webp",
+      "width": 360,
+      "height": 442,
+      "sha256": "7b67b72d49d18c07cb6f1fbfc0bc832760c7b5e6e6a89c5f384faeaaf96fdb87"
+    }
+  }
+}

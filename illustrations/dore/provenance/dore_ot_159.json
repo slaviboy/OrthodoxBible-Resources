@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_159",
+  "plate": 159,
+  "title": "The Punishment of Antiochus",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:151.The Punishment of Antiochus.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A151.The_Punishment_of_Antiochus.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d8/151.The_Punishment_of_Antiochus.jpg",
+  "originalSize": [
+    2316,
+    2911
+  ],
+  "originalSha1": "9e94d2f4e200e83cd220ef26d3d28e16356a7a5d",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/151.The_Punishment_of_Antiochus.jpg/1920px-151.The_Punishment_of_Antiochus.jpg",
+  "renditionSha256": "79585056c975e6a56b74b881c2d80a60157c882cadf17985dab47b5371bf9cd1",
+  "commonsUploaded": "2013-01-21T01:33:28Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_159.webp",
+      "width": 1080,
+      "height": 1357,
+      "sha256": "c73cde14309275ec03c3a9a0f2deb55c7ead1ed4c33bf52e3498e2fadc578d65"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_159.webp",
+      "width": 360,
+      "height": 452,
+      "sha256": "0d2ff475a014fbcf6918b6af04c23d52d53a5f9cfbd472ade26f1c8908faa136"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_122",
+  "plate": 122,
+  "title": "Esther Before the King",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:115.Esther Before the King.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A115.Esther_Before_the_King.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/13/115.Esther_Before_the_King.jpg",
+  "originalSize": [
+    2316,
+    2902
+  ],
+  "originalSha1": "9f33bc38aa2ab81cc33774cb2d21f02e6fdece42",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/115.Esther_Before_the_King.jpg/1920px-115.Esther_Before_the_King.jpg",
+  "renditionSha256": "c4c093e24a57fea504b6558f42982dc1e16d4c07e409574b7d65cea827c55321",
+  "commonsUploaded": "2010-06-23T13:29:25Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_122.webp",
+      "width": 1080,
+      "height": 1353,
+      "sha256": "a543337a58c48e13a20543984de8afc9617c5a975964956179980b85b4a4b75e"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_122.webp",
+      "width": 360,
+      "height": 451,
+      "sha256": "49c7bf42ae36ba3c01ca7c51f1295ef0372ad924c2fe7fb8baaeeedd512bd228"
+    }
+  }
+}

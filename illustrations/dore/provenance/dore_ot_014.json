@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_014",
+  "plate": 14,
+  "title": "Abraham Sends Hagar and Ishmael Away",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:014.Abraham Sends Hagar and Ishmael Away.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A014.Abraham_Sends_Hagar_and_Ishmael_Away.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/35/014.Abraham_Sends_Hagar_and_Ishmael_Away.jpg",
+  "originalSize": [
+    2331,
+    2908
+  ],
+  "originalSha1": "0699c9ee5e8f3fd73c9963326cc353f7784c90cb",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/014.Abraham_Sends_Hagar_and_Ishmael_Away.jpg/1920px-014.Abraham_Sends_Hagar_and_Ishmael_Away.jpg",
+  "renditionSha256": "3401dbcb3ac101450bbe9dbff3230ab82fcf30a4352880d96108f422c24eeddc",
+  "commonsUploaded": "2010-07-11T07:38:54Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_014.webp",
+      "width": 1080,
+      "height": 1347,
+      "sha256": "b2dc6f6c82c34ca20b4aa02fb07b0cd9df37b7b83c715d33bc3a8098f1b504b6"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_014.webp",
+      "width": 360,
+      "height": 449,
+      "sha256": "4675336a9e917fb5464b27c878ee3a8bd246e0a107d6c146e449d14adcdc1bd8"
+    }
+  }
+}

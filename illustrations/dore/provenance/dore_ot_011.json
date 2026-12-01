@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_011",
+  "plate": 11,
+  "title": "Abraham Goes to the Land of Canaan",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:011.Abraham Goes to the Land of Canaan.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A011.Abraham_Goes_to_the_Land_of_Canaan.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/011.Abraham_Goes_to_the_Land_of_Canaan.jpg",
+  "originalSize": [
+    2617,
+    2074
+  ],
+  "originalSha1": "50b4d14b747b2e5c5889c1bbe4b39f401b5441e8",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/011.Abraham_Goes_to_the_Land_of_Canaan.jpg/1920px-011.Abraham_Goes_to_the_Land_of_Canaan.jpg",
+  "renditionSha256": "0faa9b1e9fc036ab5d692d2c4bd824ebae31980e9a02d70c113a6ca7650d12ac",
+  "commonsUploaded": "2010-07-11T07:27:25Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_011.webp",
+      "width": 1080,
+      "height": 856,
+      "sha256": "694dea29e181ab62e46c7ca818b7cf2878a41320cf9666968187391b2b909501"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_011.webp",
+      "width": 360,
+      "height": 285,
+      "sha256": "e18f0fe6978fa161765d2028ea58dc25c2030a5d183928341dad5a06abf4bbca"
+    }
+  }
+}

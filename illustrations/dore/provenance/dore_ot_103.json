@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_103",
+  "plate": 103,
+  "title": "The Death of Jezebel",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:097.The Death of Jezebel.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A097.The_Death_of_Jezebel.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c6/097.The_Death_of_Jezebel.jpg",
+  "originalSize": [
+    2290,
+    2886
+  ],
+  "originalSha1": "051dd48cb446a090388ad0e106b9b5ddac17f94c",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/097.The_Death_of_Jezebel.jpg/1920px-097.The_Death_of_Jezebel.jpg",
+  "renditionSha256": "d59a30f49f09227bb7ebca6eb40d53892800193ab6dcf0719cf8e57bf4be5070",
+  "commonsUploaded": "2022-04-24T16:19:52Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_103.webp",
+      "width": 1080,
+      "height": 1361,
+      "sha256": "80e91c78444a5264cdfdde603290a96eba941713d04e17ff31393d049f03a140"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_103.webp",
+      "width": 360,
+      "height": 454,
+      "sha256": "041e047ba2affcc99d4d87e8967d0c1c9c7242d524a2c558c9ff4f2ef1af8cbc"
+    }
+  }
+}

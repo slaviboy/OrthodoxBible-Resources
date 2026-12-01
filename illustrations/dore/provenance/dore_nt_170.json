@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_170",
+  "plate": 170,
+  "title": "The Marriage at Cana",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94131646).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131646%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131646%29.jpg",
+  "originalSize": [
+    4705,
+    6311
+  ],
+  "originalSha1": "4e2d4eedd578bed397ee9d02c22d7604c4c39c4f",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131646%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131646%29.jpg",
+  "renditionSha256": "035763caceb685a1821ff5fae3075248d3510562509f754e5bde33d7c7d2f80f",
+  "commonsUploaded": "2023-04-13T14:44:08Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/226/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    392,
+    760,
+    3120,
+    4144
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_170.webp",
+      "width": 1080,
+      "height": 1340,
+      "sha256": "2aa94dd94b1ecb89deeafce8de70a980b0f072d78aa7339fdfcdc0f979e44bc2"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_170.webp",
+      "width": 360,
+      "height": 447,
+      "sha256": "0396b1b6cb8d357f90ccd26aabf5e88734aa57659c492924f04515333c33a90d"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_033",
+  "plate": 33,
+  "title": "The Fifth Plague. Livestock Disease",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:033.The Fifth Plague. Livestock Disease.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A033.The_Fifth_Plague._Livestock_Disease.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/033.The_Fifth_Plague._Livestock_Disease.jpg",
+  "originalSize": [
+    2645,
+    2079
+  ],
+  "originalSha1": "2c23f86d86f108983a3d54eac25282131f04867c",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/033.The_Fifth_Plague._Livestock_Disease.jpg/1920px-033.The_Fifth_Plague._Livestock_Disease.jpg",
+  "renditionSha256": "c6639a8f4e895d335df8ab93ab82e5646941c6813699b3d98047528da0d8589f",
+  "commonsUploaded": "2010-07-10T15:06:26Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_033.webp",
+      "width": 1080,
+      "height": 849,
+      "sha256": "e4dc76fbaa303dcc0946375c9a1babee829fec3cfd6b355b4351b3a15cb63565"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_033.webp",
+      "width": 360,
+      "height": 283,
+      "sha256": "60736b28e1fede8a7b2b14eba9dfc453f1326ab0652a90a1f52fbdffd735a795"
+    }
+  }
+}

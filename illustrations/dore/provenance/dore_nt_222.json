@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_222",
+  "plate": 222,
+  "title": "The Miraculous Catch of Fish",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94131391).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131391%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/04/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131391%29.jpg",
+  "originalSize": [
+    4705,
+    6311
+  ],
+  "originalSha1": "d5ecd655e99dcc4b97b718f950be9c08f0384901",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131391%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131391%29.jpg",
+  "renditionSha256": "2d175e729a3be8a4217500522b5e92f491ad744604ff22ae02c28e05c4f9da41",
+  "commonsUploaded": "2023-04-13T14:35:29Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/158/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    304,
+    784,
+    3032,
+    4152
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_222.webp",
+      "width": 1080,
+      "height": 1333,
+      "sha256": "2a07878277519d85ffa60e82c0e9afe7b5d05d78d5f8a962ab0cf2b316ed5187"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_222.webp",
+      "width": 360,
+      "height": 444,
+      "sha256": "39a2c81e3b3a9c90f467bcb74b409af88ea1e9d862414cfbe257a22f7052c3d8"
+    }
+  }
+}

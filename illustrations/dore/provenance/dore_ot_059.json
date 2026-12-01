@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_059",
+  "plate": 59,
+  "title": "The Death of Abimelech",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:057.The Death of Abimelech.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A057.The_Death_of_Abimelech.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/20/057.The_Death_of_Abimelech.jpg",
+  "originalSize": [
+    2358,
+    2930
+  ],
+  "originalSha1": "3cab73888141116cab4188ded21e7f8b8701159d",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/057.The_Death_of_Abimelech.jpg/1920px-057.The_Death_of_Abimelech.jpg",
+  "renditionSha256": "1675cbd28a0ebc5334f71ff01e57c8bc691e66f5bc28954e558530aad8339c4a",
+  "commonsUploaded": "2010-07-10T10:39:06Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_059.webp",
+      "width": 1080,
+      "height": 1342,
+      "sha256": "fa2679af1d19291f576e212c84736120c93b9502c34bf6fe3d893a63491ed711"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_059.webp",
+      "width": 360,
+      "height": 447,
+      "sha256": "c791b06a27d61b9f24f8f9eda987c63079dab5a5bce4cdd0d64de0fdcd532bf5"
+    }
+  }
+}

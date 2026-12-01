@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_018",
+  "plate": 18,
+  "title": "Eliezer and Rebekah at the Well",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:018.Eliezer and Rebekah at the Well.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A018.Eliezer_and_Rebekah_at_the_Well.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a4/018.Eliezer_and_Rebekah_at_the_Well.jpg",
+  "originalSize": [
+    2325,
+    2961
+  ],
+  "originalSha1": "6f93e7280fa079d402fb77c21afd06a381b822c3",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/018.Eliezer_and_Rebekah_at_the_Well.jpg/1920px-018.Eliezer_and_Rebekah_at_the_Well.jpg",
+  "renditionSha256": "9e8cdff8261412b2380644e6f4e15940ad91e50aa9c5e486a1207e555684b8c7",
+  "commonsUploaded": "2010-07-11T07:53:42Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_018.webp",
+      "width": 1080,
+      "height": 1375,
+      "sha256": "27ff35275d7674dde855cce3e81c40f1bebab0092cf3164fb7e0575b162c1b90"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_018.webp",
+      "width": 360,
+      "height": 458,
+      "sha256": "0578d85f534c7c982286740cc8778b61e6349c953894a6e58f5a23d3b61dda25"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_145",
+  "plate": 145,
+  "title": "Jonah Is Spewed Forth by the Whale",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:137.Jonah Is Spewed Forth by the Whale.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A137.Jonah_Is_Spewed_Forth_by_the_Whale.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/73/137.Jonah_Is_Spewed_Forth_by_the_Whale.jpg",
+  "originalSize": [
+    2321,
+    2905
+  ],
+  "originalSha1": "9bab8f6669b13e9c74701b4fbb16095a3f1a7c58",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/137.Jonah_Is_Spewed_Forth_by_the_Whale.jpg/1920px-137.Jonah_Is_Spewed_Forth_by_the_Whale.jpg",
+  "renditionSha256": "bbb73b77a734cfa7bc36a957d948385180d385dab7835fd508c0a9004efb5957",
+  "commonsUploaded": "2010-06-22T17:39:50Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_145.webp",
+      "width": 1080,
+      "height": 1352,
+      "sha256": "84c1145019ce38741510c3114f27e249e2fd559579028c4ebb99047c4df952db"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_145.webp",
+      "width": 360,
+      "height": 451,
+      "sha256": "f1e7791be7855adcf06127b3a188d1147b615b6982e548f50c8c1fc484db237f"
+    }
+  }
+}

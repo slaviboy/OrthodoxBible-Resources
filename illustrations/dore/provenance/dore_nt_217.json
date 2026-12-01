@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_217",
+  "plate": 217,
+  "title": "Jesus' Body Is Removed from the Cross",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94131788).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131788%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/40/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131788%29.jpg",
+  "originalSize": [
+    4705,
+    6297
+  ],
+  "originalSha1": "606b3861023ea62355352ccc815367b004a74a29",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131788%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131788%29.jpg",
+  "renditionSha256": "6af7c771f6064e805af1b1910e811abfcd2fa4971a473a07313e132e8ed66be2",
+  "commonsUploaded": "2023-04-13T14:50:01Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/276/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    416,
+    848,
+    3184,
+    4264
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_217.webp",
+      "width": 1080,
+      "height": 1333,
+      "sha256": "61c54c870f1568cfe9ee54adcf0368f134421ed14dffaf39429684184e4f86cf"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_217.webp",
+      "width": 360,
+      "height": 444,
+      "sha256": "8be124dc144bcf12be3dd8d4c7c73e3e2cb19f4bf7525df1dd79bb16338591a5"
+    }
+  }
+}

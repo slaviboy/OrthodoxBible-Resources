@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_125",
+  "plate": 125,
+  "title": "Job Hears of His Misfortunes",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:118.Job Hears of His Misfortunes.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A118.Job_Hears_of_His_Misfortunes.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5e/118.Job_Hears_of_His_Misfortunes.jpg",
+  "originalSize": [
+    2334,
+    2933
+  ],
+  "originalSha1": "bb8d754ade2780aed850252d1485ec073f76d6ea",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/118.Job_Hears_of_His_Misfortunes.jpg/1920px-118.Job_Hears_of_His_Misfortunes.jpg",
+  "renditionSha256": "ac957343a3d2a12be88d667b9ce293e40df5ba835a585a922a3fc26fc2de1467",
+  "commonsUploaded": "2010-06-23T12:58:29Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_125.webp",
+      "width": 1080,
+      "height": 1357,
+      "sha256": "0d11f2878c0e53db951fc63443347fa23d403f612ae21a562eb97b3c9aa07ebd"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_125.webp",
+      "width": 360,
+      "height": 452,
+      "sha256": "70f037f77b2d05ed939b668878cbad9da1a606e8db9b9b5a625771b253e35547"
+    }
+  }
+}

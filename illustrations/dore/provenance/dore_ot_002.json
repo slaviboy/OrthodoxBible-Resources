@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_002",
+  "plate": 2,
+  "title": "The Creation of Eve",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:002.The Creation of Eve.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A002.The_Creation_of_Eve.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/28/002.The_Creation_of_Eve.jpg",
+  "originalSize": [
+    2320,
+    2891
+  ],
+  "originalSha1": "2a25a4600e70bd246855b6a61cd335e6ad1dc94b",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/002.The_Creation_of_Eve.jpg/1920px-002.The_Creation_of_Eve.jpg",
+  "renditionSha256": "0a4785a9e119071e3cc2c51f9600042c422b16cead23408e1ae37724f3c1961b",
+  "commonsUploaded": "2010-07-11T08:20:37Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_002.webp",
+      "width": 1080,
+      "height": 1346,
+      "sha256": "d09e9ef5475353ed81a723a524881d7ae8473dfc2eb0fed2e3cf79eca159f028"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_002.webp",
+      "width": 360,
+      "height": 449,
+      "sha256": "febacf29bcb4ac07a2c0a9e6fb1e2d9fa5133b1555526c108b56423930ffe6f0"
+    }
+  }
+}

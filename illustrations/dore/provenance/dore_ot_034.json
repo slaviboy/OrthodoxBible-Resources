@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_034",
+  "plate": 34,
+  "title": "The Ninth Plague. Darkness",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:034.The Ninth Plague. Darkness.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A034.The_Ninth_Plague._Darkness.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/35/034.The_Ninth_Plague._Darkness.jpg",
+  "originalSize": [
+    2627,
+    2122
+  ],
+  "originalSha1": "637b48d030ae92c2dc982e1ba289df14275c3a06",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/034.The_Ninth_Plague._Darkness.jpg/1920px-034.The_Ninth_Plague._Darkness.jpg",
+  "renditionSha256": "37052b49fa82ff7169053567b6118a96ebbb02a00d2165ce9ac12735955fb7c6",
+  "commonsUploaded": "2010-07-10T15:09:33Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_034.webp",
+      "width": 1080,
+      "height": 872,
+      "sha256": "ea57e34c12b04ce531217e435cbaa1790d2fe5639c398b4c8b82f253bd8720f7"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_034.webp",
+      "width": 360,
+      "height": 291,
+      "sha256": "b168ccf518a67ade4a394833b2e0a5f775c5b208e66ae6b7d1519ce2b1deade4"
+    }
+  }
+}

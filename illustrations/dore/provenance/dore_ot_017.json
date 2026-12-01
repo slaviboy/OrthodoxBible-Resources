@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_017",
+  "plate": 17,
+  "title": "The Burial of Sarah",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:017.The Burial of Sarah.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A017.The_Burial_of_Sarah.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/50/017.The_Burial_of_Sarah.jpg",
+  "originalSize": [
+    2325,
+    2919
+  ],
+  "originalSha1": "17eb53c3d03fd6178bb07d156f53762fa2e328fd",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/017.The_Burial_of_Sarah.jpg/1920px-017.The_Burial_of_Sarah.jpg",
+  "renditionSha256": "af58f0387b26a174a2035df621bbaae0a1764ffb4737046aff8050fb20559700",
+  "commonsUploaded": "2010-07-11T07:48:59Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_017.webp",
+      "width": 1080,
+      "height": 1356,
+      "sha256": "449b0115a41f6e3678e9f5bd4413f84580b74c6f3c5ec55b75b2a4ab4a5c9c8c"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_017.webp",
+      "width": 360,
+      "height": 452,
+      "sha256": "6751b554cff88b690f81345b30b6915b1be56eaadf6dffdb755b809b8adffe53"
+    }
+  }
+}

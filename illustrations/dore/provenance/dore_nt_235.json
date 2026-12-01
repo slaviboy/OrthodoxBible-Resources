@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_235",
+  "plate": 235,
+  "title": "Paul Is Shipwrecked",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94132116).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894132116%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894132116%29.jpg",
+  "originalSize": [
+    4705,
+    6297
+  ],
+  "originalSha1": "bbc4a8d5c03dc8a45055608d3e39cf26a46dbb04",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894132116%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894132116%29.jpg",
+  "renditionSha256": "9d9ad06ad515bb5b5181dbb6755c2bd5dc35a48dbb03334c25e8c8088e022275",
+  "commonsUploaded": "2023-04-13T14:56:29Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/334/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    424,
+    784,
+    3160,
+    4160
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_235.webp",
+      "width": 1080,
+      "height": 1333,
+      "sha256": "5c9db39a994a95c277921477fc1da2805ef052f85e4ce7f31a21b78d8728a19e"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_235.webp",
+      "width": 360,
+      "height": 444,
+      "sha256": "19a27b7b1cddac74b8cc35dbd7f82cf2a537fd2295ef4df35fba23c401dcf0a8"
+    }
+  }
+}

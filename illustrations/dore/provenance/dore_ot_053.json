@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_053",
+  "plate": 53,
+  "title": "Joshua Commands the Sun to Stand Still",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:051.Joshua Commands the Sun to Stand Still.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A051.Joshua_Commands_the_Sun_to_Stand_Still.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8b/051.Joshua_Commands_the_Sun_to_Stand_Still.jpg",
+  "originalSize": [
+    2627,
+    2095
+  ],
+  "originalSha1": "779bd14e8365544c60c6023df0d591de9882a2a4",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/051.Joshua_Commands_the_Sun_to_Stand_Still.jpg/1920px-051.Joshua_Commands_the_Sun_to_Stand_Still.jpg",
+  "renditionSha256": "d25905f6e91c451d0d30159f29022af3c0dfa6c06535387217c55ddfb42beb91",
+  "commonsUploaded": "2010-07-10T10:11:15Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_053.webp",
+      "width": 1080,
+      "height": 861,
+      "sha256": "7d9f144d55a4590c51f5f24f68063fe199b22b1552192508505438727b061fc0"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_053.webp",
+      "width": 360,
+      "height": 287,
+      "sha256": "d382659784128f20cfbdfa2190db550835fd669f0bb62914111032d728ea66c9"
+    }
+  }
+}

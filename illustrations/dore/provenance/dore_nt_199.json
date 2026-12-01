@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_199",
+  "plate": 199,
+  "title": "The Buyers and Sellers Driven Out of the Temple",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94131300).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131300%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/98/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131300%29.jpg",
+  "originalSize": [
+    4645,
+    6308
+  ],
+  "originalSha1": "8e9abe1529e0e14af30cd50fb489a6a0249cc812",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131300%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131300%29.jpg",
+  "renditionSha256": "b706d43fc42d4f58b862144ee407d328ddcd4eeb0c4e7445f04eae840699b7f2",
+  "commonsUploaded": "2023-04-13T14:30:57Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/122/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    392,
+    744,
+    3136,
+    4144
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_199.webp",
+      "width": 1080,
+      "height": 1338,
+      "sha256": "1aafde42d2dc7b368c04215d09afd054398f0eb1e550533ca2e4b62df4533afa"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_199.webp",
+      "width": 360,
+      "height": 446,
+      "sha256": "8c7b4c35b90757a903deaab2c9d1c842920c2e1a94f4c6f6ccadac1338aeb0c4"
+    }
+  }
+}

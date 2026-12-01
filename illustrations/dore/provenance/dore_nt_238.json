@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_238",
+  "plate": 238,
+  "title": "The Woman Crowned with the Sun",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94132167).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894132167%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894132167%29.jpg",
+  "originalSize": [
+    4705,
+    6297
+  ],
+  "originalSha1": "3d13da7e642db417360718e8e05ff0cd5d515a95",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894132167%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894132167%29.jpg",
+  "renditionSha256": "74d4456fb5fb1e735b90ed37428220798360cbc72585a499da6b4400feee7331",
+  "commonsUploaded": "2023-04-13T14:57:53Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/348/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    432,
+    712,
+    3176,
+    4128
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_238.webp",
+      "width": 1080,
+      "height": 1344,
+      "sha256": "6b25a07a40367ede31b4178429a203d4b243171adbec489942cce19f5dd25d5e"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_238.webp",
+      "width": 360,
+      "height": 448,
+      "sha256": "8167623e38ab3153c861b5dda90f134d052230a3847f292cce23fea673bb1a57"
+    }
+  }
+}

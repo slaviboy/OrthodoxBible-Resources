@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_187",
+  "plate": 187,
+  "title": "The Transfiguration",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94131164).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131164%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131164%29.jpg",
+  "originalSize": [
+    4645,
+    6308
+  ],
+  "originalSha1": "eebc11a57558d698366421cad891dbd435f402b8",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131164%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131164%29.jpg",
+  "renditionSha256": "b17de13ba21ecd5b3c6fb4a1940b36267c649ea189b43a9c8986fea18a57f984",
+  "commonsUploaded": "2023-04-13T14:23:51Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/68/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    288,
+    792,
+    3064,
+    4240
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_187.webp",
+      "width": 1080,
+      "height": 1341,
+      "sha256": "da6eca0cd4564e205b03c578c2c2779ea162b26610779caa02af1db61788a52e"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_187.webp",
+      "width": 360,
+      "height": 447,
+      "sha256": "41920f2a6bfc3ad990fa9ede026a99500e0171939aba84ff4fe23782ccf76b5d"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_183",
+  "plate": 183,
+  "title": "Jesus Preaching to the Multitude",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94130970).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894130970%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894130970%29.jpg",
+  "originalSize": [
+    4645,
+    6308
+  ],
+  "originalSha1": "6aaf003ecb93ab2383c7d3e172b84ec8fb7a5b35",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894130970%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894130970%29.jpg",
+  "renditionSha256": "c33a5edc1c939c5054d4da20e8202ca0d5db4949d1d09e26b131dc4ef563525a",
+  "commonsUploaded": "2023-04-13T14:19:10Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/36/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    344,
+    824,
+    3136,
+    4240
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_183.webp",
+      "width": 1080,
+      "height": 1321,
+      "sha256": "a3a7b6ac7399213cf1dc065cb0ae308752175f61f25d294f1e517131bb3dbb63"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_183.webp",
+      "width": 360,
+      "height": 440,
+      "sha256": "aab34bccf0a5e592b144701c03226761f4511014f7b496b82c8045c94e7bd3c3"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_224",
+  "plate": 224,
+  "title": "The Holy Spirit Descends on the Disciples",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94131814).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131814%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/41/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131814%29.jpg",
+  "originalSize": [
+    4705,
+    6297
+  ],
+  "originalSha1": "c1a002f1b6146f2c40b94a14f4de7bb737d4d29d",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131814%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131814%29.jpg",
+  "renditionSha256": "4c3cc0f157d7a769c7992ab9d52780b5df2df29aaaf3ccf256b0195bdfc5bf72",
+  "commonsUploaded": "2023-04-13T14:51:17Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/288/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    264,
+    736,
+    3032,
+    4120
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_224.webp",
+      "width": 1080,
+      "height": 1320,
+      "sha256": "61911196ccbb1c7b8b1dddf800366edaa6843b2b68941becbbaad7cb61566f07"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_224.webp",
+      "width": 360,
+      "height": 440,
+      "sha256": "3246c8e8e6aba58a12c69a2cb4dcf8acc852cbc145385036a603131a320cfd51"
+    }
+  }
+}

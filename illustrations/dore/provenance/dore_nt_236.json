@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_236",
+  "plate": 236,
+  "title": "John on Patmos",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94132138).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894132138%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894132138%29.jpg",
+  "originalSize": [
+    4705,
+    6297
+  ],
+  "originalSha1": "f7c90dd0b5e446f856f8289f84ab2d45901d35f9",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894132138%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894132138%29.jpg",
+  "renditionSha256": "fbee1a04d3a625333726bfe7dbc3cb8f0f462b0117ec59276bf94f3d92307b58",
+  "commonsUploaded": "2023-04-13T14:56:51Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/338/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    408,
+    792,
+    3160,
+    4168
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_236.webp",
+      "width": 1080,
+      "height": 1325,
+      "sha256": "b9c15227f0945f8029dec96e56324826c59dda028741f8ae85d4fbf97377b4fc"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_236.webp",
+      "width": 360,
+      "height": 442,
+      "sha256": "b882ad7368c879cdbd0a95c90d9428d4df44511a508c69e22743d05703f80e4c"
+    }
+  }
+}

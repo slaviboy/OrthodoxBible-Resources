@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_151",
+  "plate": 151,
+  "title": "Judas Maccabeus Pursues Timotheus",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:143.Judas Maccabeus Pursues Timotheus.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A143.Judas_Maccabeus_Pursues_Timotheus.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/10/143.Judas_Maccabeus_Pursues_Timotheus.jpg",
+  "originalSize": [
+    2580,
+    2046
+  ],
+  "originalSha1": "4fd46f71f9b91cf678df0ec37021c9a610a7f388",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/143.Judas_Maccabeus_Pursues_Timotheus.jpg/1920px-143.Judas_Maccabeus_Pursues_Timotheus.jpg",
+  "renditionSha256": "2379735a5e96a19b0d4a709e19e24ed45fcc80942cf1186af4fce94d0e39a23c",
+  "commonsUploaded": "2010-06-22T13:20:51Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_151.webp",
+      "width": 1080,
+      "height": 857,
+      "sha256": "9772d4e064c26ad512452b46669e1af34e4636658a1b407835d4b1fe5ce17142"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_151.webp",
+      "width": 360,
+      "height": 286,
+      "sha256": "63166eed5c59cf95f4b697477bbbc92d10e500e5e1289519e0cf2f4b9b6183bd"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_153",
+  "plate": 153,
+  "title": "Judas Maccabeus before the Army of Nicanor",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:145.Judas Maccabeus before the Army of Nicanor.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A145.Judas_Maccabeus_before_the_Army_of_Nicanor.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7c/145.Judas_Maccabeus_before_the_Army_of_Nicanor.jpg",
+  "originalSize": [
+    2572,
+    2070
+  ],
+  "originalSha1": "d361bb298323e95e0df579c691ec8045f127abef",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/145.Judas_Maccabeus_before_the_Army_of_Nicanor.jpg/1920px-145.Judas_Maccabeus_before_the_Army_of_Nicanor.jpg",
+  "renditionSha256": "97f0567baa6d0e0ad408dac0dc71d7192fa560369537dca5a48f65405a701013",
+  "commonsUploaded": "2010-06-22T13:28:00Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_153.webp",
+      "width": 1080,
+      "height": 869,
+      "sha256": "8325cc5e815081a946ecbc4bc17045703f8421849dfed8b032631150c8372292"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_153.webp",
+      "width": 360,
+      "height": 290,
+      "sha256": "f568edc64b4a247430fcdec0ae9f545c2d852ae654c599cea4f4e670b6b65487"
+    }
+  }
+}

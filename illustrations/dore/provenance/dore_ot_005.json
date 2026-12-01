@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_005",
+  "plate": 5,
+  "title": "Cain Slays Abel",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:005.Cain Slays Abel.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A005.Cain_Slays_Abel.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bc/005.Cain_Slays_Abel.jpg",
+  "originalSize": [
+    3036,
+    3826
+  ],
+  "originalSha1": "d193b29053ab371e8dfefc28230496823f9d6027",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/005.Cain_Slays_Abel.jpg/1920px-005.Cain_Slays_Abel.jpg",
+  "renditionSha256": "857ffb673f0c02e1a0b3ba350633d71dd93cac559ec997ede7c9f82a0da6ac0d",
+  "commonsUploaded": "2014-10-05T12:21:00Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_005.webp",
+      "width": 1080,
+      "height": 1361,
+      "sha256": "f78bda9a3e18dd4127a106e8778600a31048a00e6ab6b8aadf848badaf3050db"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_005.webp",
+      "width": 360,
+      "height": 454,
+      "sha256": "1b097956eecf699d24586730d5b6779f3447d2d71ef1275f1b7c93207b5c7210"
+    }
+  }
+}

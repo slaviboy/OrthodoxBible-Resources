@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_237",
+  "plate": 237,
+  "title": "The Pale Horse of Death",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94132154).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894132154%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/49/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894132154%29.jpg",
+  "originalSize": [
+    4705,
+    6297
+  ],
+  "originalSha1": "98ecbf1b44dfd3ba89d94dd91b26761bc623f043",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894132154%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894132154%29.jpg",
+  "renditionSha256": "e10528b985076df504963ed649e8765d2a3de1999ead2c40ad17826cbd6738e4",
+  "commonsUploaded": "2023-04-13T14:57:15Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/342/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    384,
+    792,
+    3144,
+    4224
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_237.webp",
+      "width": 1080,
+      "height": 1343,
+      "sha256": "0e25f87709b0974b9d9873e5165b502f41dcc791043d53e3f54339c718b57e19"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_237.webp",
+      "width": 360,
+      "height": 448,
+      "sha256": "2a89255027496e9fd3b1ec3a4381cb788ea94d06e9649d0545a9dd8c10359e22"
+    }
+  }
+}

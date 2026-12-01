@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_127",
+  "plate": 127,
+  "title": "The Prophet Isaiah",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:120.The Prophet Isaiah.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A120.The_Prophet_Isaiah.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/43/120.The_Prophet_Isaiah.jpg",
+  "originalSize": [
+    2290,
+    2862
+  ],
+  "originalSha1": "4503c1228005294664a6fd6b58b1c307d462d499",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/120.The_Prophet_Isaiah.jpg/1920px-120.The_Prophet_Isaiah.jpg",
+  "renditionSha256": "dc707e9abb7a0805a0a5106cc09304268772594e0ce16804160876f3d8b4618b",
+  "commonsUploaded": "2010-06-23T13:04:47Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_127.webp",
+      "width": 1080,
+      "height": 1350,
+      "sha256": "e1fb52482a43733004e45cdbe2101d35afa54bff9725db63395404ebbda04a1e"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_127.webp",
+      "width": 360,
+      "height": 450,
+      "sha256": "459ac381379cf7bd2f08defd0c49c2b5ac41302d8c6adafefcb4c37ad61f8606"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_177",
+  "plate": 177,
+  "title": "Mary Magdalene Repentant",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94131409).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131409%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131409%29.jpg",
+  "originalSize": [
+    4705,
+    6311
+  ],
+  "originalSha1": "5a9241d284966513b1721a2acf63acb9748708ca",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131409%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131409%29.jpg",
+  "renditionSha256": "cdc098a67a21a4ae65769e2ab7ed7eced86179e3227385fb97377775cd6f6ef4",
+  "commonsUploaded": "2023-04-13T14:36:19Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/166/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    408,
+    848,
+    3152,
+    4240
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_177.webp",
+      "width": 1080,
+      "height": 1335,
+      "sha256": "8f8e0c801bcb60246a188fd88fe1a8de6155029189d7ee7c9f73ea7b0bb4250b"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_177.webp",
+      "width": 360,
+      "height": 445,
+      "sha256": "0e002684364a3ef6f6f7d5f73c62937ea7b8134ef89707fab4fe76fb8e67c4df"
+    }
+  }
+}

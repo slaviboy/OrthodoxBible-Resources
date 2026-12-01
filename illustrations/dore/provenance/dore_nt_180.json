@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_180",
+  "plate": 180,
+  "title": "Jesus Raises the Daughter of Jairus",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94131422).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131422%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131422%29.jpg",
+  "originalSize": [
+    4705,
+    6311
+  ],
+  "originalSha1": "6e06f761f511c501468461e000b559ea461401fa",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131422%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131422%29.jpg",
+  "renditionSha256": "e697c00a219c0b539b915833d5e61a8221606a0d1815f8940643b47f4376bebd",
+  "commonsUploaded": "2023-04-13T14:37:04Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/172/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    400,
+    704,
+    3152,
+    4040
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_180.webp",
+      "width": 1080,
+      "height": 1309,
+      "sha256": "9c83e34397dcf192080549ee311f5178dd537848ad4557a6cf24016c6ec7ff9b"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_180.webp",
+      "width": 360,
+      "height": 436,
+      "sha256": "4b4b94da37ccd064b7101cdec18aa0e71ea0c7c52edc59d803b9c280147604c9"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_186",
+  "plate": 186,
+  "title": "Jesus Healing the Sick",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94130993).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894130993%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894130993%29.jpg",
+  "originalSize": [
+    4645,
+    6308
+  ],
+  "originalSha1": "d4233b82312ee4550950a798395eb07e2c10a77e",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894130993%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894130993%29.jpg",
+  "renditionSha256": "4feeed4a98b685fb38982a6cac92ffdd058da5647acdca1b1edba93b13ef892a",
+  "commonsUploaded": "2023-04-13T14:19:47Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/40/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    304,
+    784,
+    3032,
+    4144
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_186.webp",
+      "width": 1080,
+      "height": 1330,
+      "sha256": "d22fa53f8ef49a27f340cf07c3e196c25a7dd770c70258c1dfd5e7fd3c39750b"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_186.webp",
+      "width": 360,
+      "height": 443,
+      "sha256": "2a565d77870f7e930e5c0c1cb0e6493fa5d8b4e4472374321ffbd539fd308a04"
+    }
+  }
+}

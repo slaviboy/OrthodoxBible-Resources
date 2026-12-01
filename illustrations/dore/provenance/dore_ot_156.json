@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_156",
+  "plate": 156,
+  "title": "The Army Appears in the Heavens",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:148.The Army Appears in the Heavens.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A148.The_Army_Appears_in_the_Heavens.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8d/148.The_Army_Appears_in_the_Heavens.jpg",
+  "originalSize": [
+    2628,
+    2100
+  ],
+  "originalSha1": "63a0ae1c723f60bf660a66c623728ef0ba555dd5",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/148.The_Army_Appears_in_the_Heavens.jpg/1920px-148.The_Army_Appears_in_the_Heavens.jpg",
+  "renditionSha256": "6fc6b4d634585e164a565f31e7188be0690ec403c1517fbaa4f68d3912596c13",
+  "commonsUploaded": "2010-04-18T13:25:32Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_156.webp",
+      "width": 1080,
+      "height": 863,
+      "sha256": "6a96ce68e070c33c8da432a1a8a82508ea4908a74fbe577c17bee2668c281165"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_156.webp",
+      "width": 360,
+      "height": 288,
+      "sha256": "408c36cff3354819723f59486247bdf1f13a7bb6047a3ac6be57950cb18d1eef"
+    }
+  }
+}

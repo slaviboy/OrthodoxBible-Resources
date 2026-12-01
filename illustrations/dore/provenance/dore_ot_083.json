@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_083",
+  "plate": 83,
+  "title": "Combat between Soldiers of Ish-bosheth and David",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:078.Combat between Soldiers of Ish-bosheth and David.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A078.Combat_between_Soldiers_of_Ish-bosheth_and_David.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/69/078.Combat_between_Soldiers_of_Ish-bosheth_and_David.jpg",
+  "originalSize": [
+    2301,
+    2888
+  ],
+  "originalSha1": "717425fbdb9a579895f58b2498f57076b127e83c",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/078.Combat_between_Soldiers_of_Ish-bosheth_and_David.jpg/1920px-078.Combat_between_Soldiers_of_Ish-bosheth_and_David.jpg",
+  "renditionSha256": "cfd50587f2be9f0c096f8d19cfa551cde65ce9408b58a3963d10a30225b215ba",
+  "commonsUploaded": "2010-06-26T12:47:31Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_083.webp",
+      "width": 1080,
+      "height": 1356,
+      "sha256": "8ab44297fba35c172c74f2618e0e4148e964e8ca1c7514dab40b9927299da2a1"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_083.webp",
+      "width": 360,
+      "height": 452,
+      "sha256": "7de9d9e54bc152df26891b4f9520c26a0c5abffd7e9e1189f1aa892c8877e3a5"
+    }
+  }
+}

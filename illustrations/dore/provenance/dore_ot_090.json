@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_090",
+  "plate": 90,
+  "title": "Cedars Are Cut Down for the Jerusalem Temple",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:085.Cedars Are Cut Down for the Jerusalem Temple.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A085.Cedars_Are_Cut_Down_for_the_Jerusalem_Temple.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/88/085.Cedars_Are_Cut_Down_for_the_Jerusalem_Temple.jpg",
+  "originalSize": [
+    2313,
+    2895
+  ],
+  "originalSha1": "4c7e8aafadece3b195c3da9ea71b1a953667fec4",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/085.Cedars_Are_Cut_Down_for_the_Jerusalem_Temple.jpg/1920px-085.Cedars_Are_Cut_Down_for_the_Jerusalem_Temple.jpg",
+  "renditionSha256": "d88db6b0b60946fa1eea0aac1edd37796bb6404369e27cfb2fb0525c35af1b78",
+  "commonsUploaded": "2010-06-26T08:32:44Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_090.webp",
+      "width": 1080,
+      "height": 1352,
+      "sha256": "3063112e3a4d7bb8852fb0c5ce358feba59c27cb896f05e2656f156edad5daba"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_090.webp",
+      "width": 360,
+      "height": 451,
+      "sha256": "06e90e9c5f4759c14f34df95756c30b613a9631c92e38bec15a51268a45bc23d"
+    }
+  }
+}

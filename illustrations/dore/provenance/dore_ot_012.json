@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_012",
+  "plate": 12,
+  "title": "Abraham and the Three Angels",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:012.Abraham and the Three Angels.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A012.Abraham_and_the_Three_Angels.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9b/012.Abraham_and_the_Three_Angels.jpg",
+  "originalSize": [
+    2303,
+    2888
+  ],
+  "originalSha1": "f8d2821c71e32ad959deb598847ba8d6472db5d6",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/012.Abraham_and_the_Three_Angels.jpg/1920px-012.Abraham_and_the_Three_Angels.jpg",
+  "renditionSha256": "26b0927ebc019da0090c1366e8d3739c9a17af4aa9811977b87ca199043da26c",
+  "commonsUploaded": "2010-07-11T07:30:28Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible Etnografiska museet: 0964.d.0266",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_012.webp",
+      "width": 1080,
+      "height": 1355,
+      "sha256": "158640664e0b405d113438799f68a68ceac1a635d2249bf51621f848ce5c3686"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_012.webp",
+      "width": 360,
+      "height": 452,
+      "sha256": "f21f40195e7d8620351375778e98159a161403b695c4a423ae3335d0c2714524"
+    }
+  }
+}

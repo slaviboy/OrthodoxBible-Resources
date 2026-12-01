@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_160",
+  "plate": 160,
+  "title": "The Angel Is Sent to Deliver Israel",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:152.The Angel Is Sent to Deliver Israel.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A152.The_Angel_Is_Sent_to_Deliver_Israel.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/53/152.The_Angel_Is_Sent_to_Deliver_Israel.jpg",
+  "originalSize": [
+    2634,
+    2130
+  ],
+  "originalSha1": "9b360dcc35983304606a6d784e2802a9c08534db",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/152.The_Angel_Is_Sent_to_Deliver_Israel.jpg/1920px-152.The_Angel_Is_Sent_to_Deliver_Israel.jpg",
+  "renditionSha256": "2e50a497c3dcc3e5b5872e4122bdee67c7869c06f66958036aa38da7d61aac31",
+  "commonsUploaded": "2013-01-20T14:20:19Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_160.webp",
+      "width": 1080,
+      "height": 874,
+      "sha256": "8c3eb60be723676a8ad911dd7101fa0a15245ac771d37f8a1449082dadf29511"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_160.webp",
+      "width": 360,
+      "height": 291,
+      "sha256": "695c50670dc6914664d3f988592bd39e2670a000ed532072562b8c3dccbe00be"
+    }
+  }
+}

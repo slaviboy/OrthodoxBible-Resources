@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_051",
+  "plate": 51,
+  "title": "Joshua Burns the Town of Ai",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:049.Joshua Burns the Town of Ai.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A049.Joshua_Burns_the_Town_of_Ai.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/96/049.Joshua_Burns_the_Town_of_Ai.jpg",
+  "originalSize": [
+    2304,
+    2943
+  ],
+  "originalSha1": "bb439eb2c02fbb8e7f0717adac7cfd9d56c9e704",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/049.Joshua_Burns_the_Town_of_Ai.jpg/1920px-049.Joshua_Burns_the_Town_of_Ai.jpg",
+  "renditionSha256": "c33ea179019a866f747c39f1a25bff3601ed370bd92bdd7ffcad3d2fd1a24f3a",
+  "commonsUploaded": "2010-07-10T14:33:58Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_051.webp",
+      "width": 1080,
+      "height": 1379,
+      "sha256": "e6ffc5b991ee449fb64359c7ae5c9fa49669236c1430e6e36876e03b4e3a82e6"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_051.webp",
+      "width": 360,
+      "height": 460,
+      "sha256": "c52c045bd4fa2cd892449cdf8872fe6abe30870b71c648089d0087bd460a406b"
+    }
+  }
+}

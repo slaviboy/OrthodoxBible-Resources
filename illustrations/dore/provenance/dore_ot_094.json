@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_094",
+  "plate": 94,
+  "title": "Elijah Raises the Son of the Widow of Zarephath",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:089.Elijah Raises the Son of the Widow of Zarephath.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A089.Elijah_Raises_the_Son_of_the_Widow_of_Zarephath.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/55/089.Elijah_Raises_the_Son_of_the_Widow_of_Zarephath.jpg",
+  "originalSize": [
+    2296,
+    2873
+  ],
+  "originalSha1": "719155d012a9c0d16564b2db968959620c0b6a89",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/089.Elijah_Raises_the_Son_of_the_Widow_of_Zarephath.jpg/1920px-089.Elijah_Raises_the_Son_of_the_Widow_of_Zarephath.jpg",
+  "renditionSha256": "fcce216f464da971be3af214d8f73c6c53fcef67fb01b8dd1d75b7c8c47529d9",
+  "commonsUploaded": "2010-06-26T08:44:59Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_094.webp",
+      "width": 1080,
+      "height": 1352,
+      "sha256": "6c9dcbf4d4c05f9a6d0616c81321bb5ecf1624233c70db5ebea451ddc73eb2aa"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_094.webp",
+      "width": 360,
+      "height": 451,
+      "sha256": "9ee6463e50a143d79134f290111fe8e7d6352c95028db6c7ed3c26ad7fe6fcc8"
+    }
+  }
+}

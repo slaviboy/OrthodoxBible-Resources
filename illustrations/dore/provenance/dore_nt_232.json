@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_232",
+  "plate": 232,
+  "title": "Paul Preaches to the Thessalonians",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94131988).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131988%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/26/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131988%29.jpg",
+  "originalSize": [
+    4705,
+    6297
+  ],
+  "originalSha1": "dcbfbf21f8297f06d7d8aa5be0cc54486f691252",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131988%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131988%29.jpg",
+  "renditionSha256": "b6122fbe25032e43bdb8392c1a4de6b2d9ce67b46fb596ce345f962110223cd3",
+  "commonsUploaded": "2023-04-13T14:54:57Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/320/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    400,
+    808,
+    3176,
+    4184
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_232.webp",
+      "width": 1080,
+      "height": 1313,
+      "sha256": "313da86cb51549293ed10549c998ec4c4bcb29739ac7029fa473633bcd017fbd"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_232.webp",
+      "width": 360,
+      "height": 438,
+      "sha256": "bee44d64049cb4c19a9bbc4b5142acc0bc31649a725a80704006db435f9b44e6"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_158",
+  "plate": 158,
+  "title": "The Courage of a Mother",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:150.The Courage of a Mother.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A150.The_Courage_of_a_Mother.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/61/150.The_Courage_of_a_Mother.jpg",
+  "originalSize": [
+    2334,
+    2915
+  ],
+  "originalSha1": "bc93968c3b73035ebf1537c6b85d25f79c164611",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/150.The_Courage_of_a_Mother.jpg/1920px-150.The_Courage_of_a_Mother.jpg",
+  "renditionSha256": "a9f15a0fb9fe6016a23dd91fa1e54a5a308eeacb22230c2b4ab80fd37cf22d2d",
+  "commonsUploaded": "2013-01-21T01:32:50Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_158.webp",
+      "width": 1080,
+      "height": 1349,
+      "sha256": "ebfce675e718d2cd4fb4d46749eabf27763d07556db917225bea17347c8afc49"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_158.webp",
+      "width": 360,
+      "height": 450,
+      "sha256": "e4bfe744e8c3e0fad0d500892b60b5d7dea3134cdecfb317771b78867829ec88"
+    }
+  }
+}

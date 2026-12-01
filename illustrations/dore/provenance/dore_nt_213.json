@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_213",
+  "plate": 213,
+  "title": "Jesus Is Nailed to the Cross",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94131739).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131739%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131739%29.jpg",
+  "originalSize": [
+    4640,
+    6303
+  ],
+  "originalSha1": "8b76597b796f7cd26db61e02b55d7d6a3f71c8b9",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131739%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131739%29.jpg",
+  "renditionSha256": "04f47201d39a13b6b789f3387c0a086135d4ae1efa539401425da410f8260dd7",
+  "commonsUploaded": "2023-04-13T14:48:48Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/266/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    328,
+    808,
+    3104,
+    4248
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_213.webp",
+      "width": 1080,
+      "height": 1338,
+      "sha256": "fb1a79ad95161daecbceb9006c5fbb42ad54732e0bcde6734a7064b338f2d674"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_213.webp",
+      "width": 360,
+      "height": 446,
+      "sha256": "652144bfcaf004a9e1a6fd5443151a5cd2c0ad599e7dd03dd32600c533e8e2f5"
+    }
+  }
+}

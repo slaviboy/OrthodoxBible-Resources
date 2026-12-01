@@ -1,0 +1,41 @@
+{
+  "assetId": "dore_nt_197",
+  "plate": 197,
+  "title": "The Resurrection of Lazarus",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Nowy Testament (1892), Polona via Commons",
+  "commonsTitle": "File:Nowy Testament Pana naszego Jezusa Chrystusa 1892 (94131686).jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3ANowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131686%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/72/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131686%29.jpg",
+  "originalSize": [
+    4705,
+    6311
+  ],
+  "originalSha1": "0921ef50fb09e7e5cd0b8cbc44f370cf7667e8da",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131686%29.jpg/3840px-Nowy_Testament_Pana_naszego_Jezusa_Chrystusa_1892_%2894131686%29.jpg",
+  "renditionSha256": "3c3730eb5c8a42dd48e5a4d8efe3f0c68d8f23d39e14e5b83a0cb08128631787",
+  "commonsUploaded": "2023-04-13T14:46:17Z",
+  "license": "Public domain",
+  "credit": "This file comes from Polona Digital Library and is available under the URL: https://polona.pl/item/nowy-testament-pana-naszego-jezusa-chrystusa-podlug-tekstu-lacinskiego-wulgaty-przeklad,ODk3ODM0NDQ/244/",
+  "processing": "Engraving cropped out of the page scan (crop box in pixels of the rendition, found automatically), converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": [
+    392,
+    792,
+    3088,
+    4128
+  ],
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_nt_197.webp",
+      "width": 1080,
+      "height": 1336,
+      "sha256": "48268e3697b7cc41119a976e8d71f1d9e7e7a09ed755fabdc1123fdac9db44cc"
+    },
+    "360": {
+      "file": "thumbs/dore_nt_197.webp",
+      "width": 360,
+      "height": 445,
+      "sha256": "9614a4833a3bfeb41935de8cd4ba4f20dd3b1d0a46dd389330b46993d8afbaf3"
+    }
+  }
+}

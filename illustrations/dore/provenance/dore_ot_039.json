@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_039",
+  "plate": 39,
+  "title": "Moses Comes Down from Mount Sinai",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:039.Moses Comes Down from Mount Sinai.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A039.Moses_Comes_Down_from_Mount_Sinai.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/06/039.Moses_Comes_Down_from_Mount_Sinai.jpg",
+  "originalSize": [
+    2292,
+    2911
+  ],
+  "originalSha1": "7a7bf7a7a6dc05fd8d44dd481d28ed54f5c0b792",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/039.Moses_Comes_Down_from_Mount_Sinai.jpg/1920px-039.Moses_Comes_Down_from_Mount_Sinai.jpg",
+  "renditionSha256": "f22f5cf28e88c3766e97eb68436c3b456972fd3c18a36f3ad71576b864dd15fb",
+  "commonsUploaded": "2010-07-10T15:29:05Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_039.webp",
+      "width": 1080,
+      "height": 1372,
+      "sha256": "2204d27a7f80953693083cd1de213f8fa873dbefd5b603ac323eb8cacf372e6f"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_039.webp",
+      "width": 360,
+      "height": 457,
+      "sha256": "f1f8735932af78b0bf5ff18d911e3474cafc7e29f29c6dfedfe1f5fde3c047af"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "assetId": "dore_ot_142",
+  "plate": 142,
+  "title": "The Justification of Susanna",
+  "artist": "Gustave Doré (1832–1883)",
+  "set": "Doré's English Bible (Commons)",
+  "commonsTitle": "File:134.The Justification of Susanna.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File%3A134.The_Justification_of_Susanna.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/134.The_Justification_of_Susanna.jpg",
+  "originalSize": [
+    2346,
+    2910
+  ],
+  "originalSha1": "78f58ecc99ccd304047c5879ce0013dc2d2190c3",
+  "renditionUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/134.The_Justification_of_Susanna.jpg/1920px-134.The_Justification_of_Susanna.jpg",
+  "renditionSha256": "6627d4962aa1d18833c73754747c534a83e77777a8dc9b80b4e7855eee71381a",
+  "commonsUploaded": "2010-06-22T17:46:31Z",
+  "license": "Public domain",
+  "credit": "Doré's English Bible",
+  "processing": "converted to neutral grey with 0.5 % auto-contrast, resized, WebP quality 82.",
+  "cropBox": null,
+  "derivatives": {
+    "1080": {
+      "file": "images/dore_ot_142.webp",
+      "width": 1080,
+      "height": 1340,
+      "sha256": "de03a942f3afc260267f23e98d97987ddc56872928d66757343e61e2cca953bc"
+    },
+    "360": {
+      "file": "thumbs/dore_ot_142.webp",
+      "width": 360,
+      "height": 447,
+      "sha256": "b3229c50164fdb3ab55615c063c9ad8b9a0bef2de121c2a070b895a649c84cb0"
+    }
+  }
+}
