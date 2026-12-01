@@ -9,19 +9,20 @@ batch only when its size and SHA-256 are exactly those of the index it ships (`r
 
 | Folder | Content |
 |---|---|
-| `bibles/` | Six Bible editions as verified packs (`.obpack`: a ZIP with `pack-manifest.json` holding each file's SHA-256, `edition.json`, `books.json`, `verses.jsonl`, `headings.jsonl`, `footnotes.jsonl`) |
+| `bibles/` | Seven Bible editions as verified packs (`.obpack`: a ZIP with `pack-manifest.json` holding each file's SHA-256, `edition.json`, `books.json`, `verses.jsonl`, `headings.jsonl`, `footnotes.jsonl`) |
 | `commentary/` | St. John Chrysostom, *Homilies on the Gospel of St. Matthew* (`.obcomm`) |
 | `illustrations/dore/images/` | 237 of Gustave Doré's 241 Bible engravings, WebP, 1080 px wide |
 | `illustrations/dore/thumbs/` | The same plates, 360 px wide |
 | `illustrations/dore/provenance/` | One record per plate: the Wikimedia Commons file, its original's URL, size and SHA-1, the rendition used and its SHA-256, the licence as Commons states it, the crop and the processing, and each image's SHA-256 |
 | `release.json` | The index of the current release: every batch's name, size, SHA-256, kind and files |
 
-## Release `content-v1`
+## Release `content-v2`
 
 | Batch | Holds | Size |
 |---|---|---|
 | `bible-bg-synodal.zip` | Библия (Синодално издание) | 2.0 MB |
-| `bible-ru-synodal-ebible.zip` | Синодальный перевод (1876) | 1.7 MB |
+| `bible-ru-synodal.zip` | Синодальный перевод (1876), 77 книг | 2.1 MB |
+| `bible-cu-elizabeth.zip` | Елизаветинская Библия (1757), церковнославянский | 1.9 MB |
 | `bible-grc-patriarchal-1904.zip` | Η Καινή Διαθήκη – Πατριαρχικό Κείμενο (1904) | 0.5 MB |
 | `bible-grc-lxx-omn.zip` | Η Παλαιά Διαθήκη κατά τους Ο΄ | 1.7 MB |
 | `bible-en-webbe.zip` | World English Bible, British Edition, with Deuterocanon | 2.0 MB |
@@ -35,6 +36,10 @@ Each plate is in its batch twice: `<id>_1080.webp` and `<id>_360.webp`. A ZIP ho
 uncompressed (the files inside are compressed already), in a fixed order with fixed times, so building it again gives
 the same bytes. A release is never changed once an app version names it; new content gets a new tag.
 
+`content-v2` adds the complete Russian Synodal translation (77 books, in place of eBible.org's 66-book text) and the
+Church Slavonic Elizabeth Bible; its other batches are byte for byte those of `content-v1`, which stays published
+for app versions that name it.
+
 ## Rights and attribution
 
 ### Bible texts
@@ -42,7 +47,8 @@ the same bytes. A release is never changed once an app version names it; new con
 | Edition | Status | Attribution |
 |---|---|---|
 | Библия (Синодално издание) | **Not public domain.** © Светият Синод на Българската православна църква – Българска патриаршия. Used with exact attribution under the Synod's notice (below). | Библия (Синодално издание). Източник: Българска патриаршия – https://www.bg-patriarshia.bg |
-| Синодальный перевод (1876) | Public domain (eBible.org) | Синодальный перевод (1876). Цифровая версия: eBible.org, общественное достояние. |
+| Синодальный перевод (1876), 77 книг | Public domain: the translation of 1876; the digital text of the Russian Bible Society in CrossWire's RusSynodal module 1.9.1 ("Distribution License: Public Domain"), taken from getBible.net | Синодальный перевод (1876). Цифровая версия: Российское библейское общество / CrossWire (RusSynodal), общественное достояние; через getBible.net. |
+| Елизаветинская Библия (1757) | Public domain: printed 1751 and 1756–1757; rusbible.ru's digital text in CrossWire's CSlElizabeth module 1.5.2 ("Distribution License: Public Domain"), taken from getBible.net. In civil script; 3 Maccabees, 3 Ezra and Psalm 71:20 are missing from the source | Елизаветинская Библия (1757). Цифровая версия: rusbible.ru / CrossWire (CSlElizabeth), общественное достояние; через getBible.net. |
 | Η Καινή Διαθήκη – Πατριαρχικό Κείμενο (1904) | Public domain (eBible.org) | Η Καινή Διαθήκη, Πατριαρχικό Κείμενο (1904). Ψηφιακή έκδοση: eBible.org, κοινό κτήμα. |
 | Η Παλαιά Διαθήκη κατά τους Ο΄ | Public domain, ℗ Orthodox Media Network, published as is (eBible.org) | Η Παλαιά Διαθήκη κατά τους Ο΄. Ψηφιακή έκδοση: Orthodox Media Network (eBible.org), κοινό κτήμα. |
 | World English Bible, British Edition, with Deuterocanon | Public domain; "World English Bible" is a trademark, so the text is published unaltered | World English Bible, British Edition (public domain), eBible.org. |

@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
-  "tag": "content-v1",
-  "baseUrl": "https://github.com/slaviboy/OrthodoxBible-Resources/releases/download/content-v1/",
+  "tag": "content-v2",
+  "baseUrl": "https://github.com/slaviboy/OrthodoxBible-Resources/releases/download/content-v2/",
   "assets": [
     {
       "name": "bible-bg-synodal.zip",
@@ -10,6 +10,15 @@
       "kind": "edition",
       "files": [
         "bg-synodal.obpack"
+      ]
+    },
+    {
+      "name": "bible-cu-elizabeth.zip",
+      "size": 1869091,
+      "sha256": "a4beb481f6090bf53dc64a9ee9b085bc917c5c37c6e7191e6ea458462db96bb3",
+      "kind": "edition",
+      "files": [
+        "cu-elizabeth.obpack"
       ]
     },
     {
@@ -49,12 +58,12 @@
       ]
     },
     {
-      "name": "bible-ru-synodal-ebible.zip",
-      "size": 1714772,
-      "sha256": "49ffdb88e7e540e6f706cff3e320f05899b2551d5bae0251e61162d73bd2a4ef",
+      "name": "bible-ru-synodal.zip",
+      "size": 2050221,
+      "sha256": "135e247683c24b0b9a50669c7dbb02674c39d830817f706600b935264287bd67",
       "kind": "edition",
       "files": [
-        "ru-synodal-ebible.obpack"
+        "ru-synodal.obpack"
       ]
     },
     {
