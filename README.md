@@ -9,20 +9,21 @@ batch only when its size and SHA-256 are exactly those of the index it ships (`r
 
 | Folder | Content |
 |---|---|
-| `bibles/` | Seven Bible editions as verified packs (`.obpack`: a ZIP with `pack-manifest.json` holding each file's SHA-256, `edition.json`, `books.json`, `verses.jsonl`, `headings.jsonl`, `footnotes.jsonl`) |
+| `bibles/` | Twenty Bible editions as verified packs (`.obpack`: a ZIP with `pack-manifest.json` holding each file's SHA-256, `edition.json`, `books.json`, `verses.jsonl`, `headings.jsonl`, `footnotes.jsonl`) |
 | `commentary/` | St. John Chrysostom, *Homilies on the Gospel of St. Matthew* (`.obcomm`) |
 | `illustrations/dore/images/` | 237 of Gustave Doré's 241 Bible engravings, WebP, 1080 px wide |
 | `illustrations/dore/thumbs/` | The same plates, 360 px wide |
 | `illustrations/dore/provenance/` | One record per plate: the Wikimedia Commons file, its original's URL, size and SHA-1, the rendition used and its SHA-256, the licence as Commons states it, the crop and the processing, and each image's SHA-256 |
 | `release.json` | The index of the current release: every batch's name, size, SHA-256, kind and files |
 
-## Release `content-v2`
+## Release `content-v3`
 
 | Batch | Holds | Size |
 |---|---|---|
 | `bible-bg-synodal.zip` | Библия (Синодално издание) | 2.0 MB |
 | `bible-ru-synodal.zip` | Синодальный перевод (1876), 77 книг | 2.1 MB |
 | `bible-cu-elizabeth.zip` | Елизаветинская Библия (1757), церковнославянский | 1.9 MB |
+| `bible-fr-darby.zip` … `bible-pl-gdanska.zip` | Thirteen non-official Bibles in further languages (below) | 1.5–2.3 MB each |
 | `bible-grc-patriarchal-1904.zip` | Η Καινή Διαθήκη – Πατριαρχικό Κείμενο (1904) | 0.5 MB |
 | `bible-grc-lxx-omn.zip` | Η Παλαιά Διαθήκη κατά τους Ο΄ | 1.7 MB |
 | `bible-en-webbe.zip` | World English Bible, British Edition, with Deuterocanon | 2.0 MB |
@@ -36,9 +37,32 @@ Each plate is in its batch twice: `<id>_1080.webp` and `<id>_360.webp`. A ZIP ho
 uncompressed (the files inside are compressed already), in a fixed order with fixed times, so building it again gives
 the same bytes. A release is never changed once an app version names it; new content gets a new tag.
 
-`content-v2` adds the complete Russian Synodal translation (77 books, in place of eBible.org's 66-book text) and the
+`content-v3` adds thirteen Bibles in further languages, marked in the app as non-official translations not
+approved by an Orthodox Church, and an `official` flag in the editions' metadata (which rebuilt the five official
+packs). `content-v2` added the complete Russian Synodal translation (77 books, in place of eBible.org's 66-book text) and the
 Church Slavonic Elizabeth Bible; its other batches are byte for byte those of `content-v1`, which stays published
-for app versions that name it.
+for app versions that name it, as does `content-v2`.
+
+## Non-official editions
+
+Public-domain Bibles in languages the Orthodox editions above do not cover. None is an official text of an Orthodox
+Church and none is approved by one; the app says so wherever editions are listed.
+
+| Batch | Edition | Source | Status |
+|---|---|---|---|
+| `bible-fr-darby.zip` | La Sainte Bible (J. N. Darby, 1885), French | eBible.org `frajnd` | Public domain |
+| `bible-it-diodati.zip` | La Sacra Bibbia (Diodati, 1885 revision), Italian | eBible.org `ita1885` | Public domain |
+| `bible-es-rv1909.zip` | Santa Biblia – Reina-Valera 1909, Spanish | eBible.org `spaRV1909` | Public domain |
+| `bible-de-luther-1912.zip` | Lutherbibel 1912, German | eBible.org `deu1912` | Public domain |
+| `bible-de-luther-1545.zip` | Lutherbibel 1545, German | CrossWire via getBible.net `luther1545` | Public domain |
+| `bible-ar-vandyck.zip` | Van Dyck Bible (1865), Arabic | eBible.org `arb-vd` | Public domain |
+| `bible-cs-kralicka.zip` | Bible kralická (1613), Czech | eBible.org `ces1613` | Public domain |
+| `bible-da-1931.zip` | Bibelen (OT 1931, NT 1907), Danish | CrossWire via getBible.net `danish` | Public domain |
+| `bible-nl-statenvertaling.zip` | Statenvertaling with the apocrypha (1637), Dutch | CrossWire via getBible.net `statenvertalinga` | Public domain |
+| `bible-fi-1776.zip` | Biblia (1776), Finnish | CrossWire via getBible.net `finnish1776` | Public domain |
+| `bible-hu-karoli.zip` | Károli Biblia (revised), Hungarian | CrossWire via getBible.net `karoli` | Public domain |
+| `bible-nb-1930.zip` | Bibelen 1930 (Det Norske Bibelselskap), Norwegian | CrossWire via getBible.net `bibelselskap` | Public domain |
+| `bible-pl-gdanska.zip` | Biblia Gdańska (1881), Polish | CrossWire via getBible.net `polgdanska` | Public domain |
 
 ## Rights and attribution
 
