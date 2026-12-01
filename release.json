@@ -113,8 +113,8 @@
     },
     {
       "name": "bible-grc-lxx-brenton.zip",
-      "size": 1784326,
-      "sha256": "5d7f79c38692817b4eb195f55ef3f1a03bb92c1bb16a9e2328967cd83de486c5",
+      "size": 1784402,
+      "sha256": "63e9d254156d7f571ba22d1b107f120499fbfb6927c27608d981087cf309496f",
       "kind": "edition",
       "files": [
         "grc-lxx-brenton.obpack"
@@ -122,8 +122,8 @@
     },
     {
       "name": "bible-grc-lxx-omn.zip",
-      "size": 1732340,
-      "sha256": "93637c68e5408803664a5670ddfc6b645e60a8f724fd02b9997b1f29582b92ea",
+      "size": 1732411,
+      "sha256": "64f0bd26159ed68dd93c32276e38829e619ac4438f9f477f73f553670852c65b",
       "kind": "edition",
       "files": [
         "grc-lxx-omn.obpack"
